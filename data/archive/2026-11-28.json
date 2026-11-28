@@ -1,0 +1,294 @@
+{
+ "date": "2026-11-28",
+ "source": "bank",
+ "levels": {
+  "basic": {
+   "theme": "Revisão: Família e possessivos",
+   "words": [
+    {
+     "en": "sister",
+     "pt": "irmã",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "wife",
+     "pt": "esposa",
+     "ipa": "",
+     "example": "This is my brother's wife.",
+     "example_pt": "Esta é a esposa do meu irmão."
+    },
+    {
+     "en": "husband",
+     "pt": "marido",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "brother",
+     "pt": "irmão",
+     "ipa": "",
+     "example": "This is my brother's wife.",
+     "example_pt": "Esta é a esposa do meu irmão."
+    },
+    {
+     "en": "daughter",
+     "pt": "filha",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "This is my brother's wife.",
+    "pt": "Esta é a esposa do meu irmão.",
+    "when": "Falar da família e de posse (my, your, 's)."
+   },
+   "idiom": {
+    "en": "Get the hang of it",
+    "pt": "Pegar o jeito",
+    "example": "Driving is hard at first, but you'll get the hang of it."
+   },
+   "grammar_tip": {
+    "title": "Family & possessives",
+    "explanation_pt": "my, your, his, her, its, our, their.",
+    "examples": [
+     "This is my brother's wife.",
+     "Do you have any children?",
+     "Her parents live in Rio."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "This is my brother's wife.",
+    "Do you have any children?",
+    "Her parents live in Rio.",
+    "I'm an only child.",
+    "Our family is small."
+   ],
+   "quiz": [
+    {
+     "q": "'O carro do João' =",
+     "o": [
+      "the car of João",
+      "João's car",
+      "João car's"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "She ___ two kids.",
+     "o": [
+      "have",
+      "has",
+      "is"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Família e possessivos' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Family & possessives'.",
+   "culture_fact": ""
+  },
+  "intermediate": {
+   "theme": "Revisão: Trabalho e entrevista de emprego",
+   "words": [
+    {
+     "en": "weakness",
+     "pt": "ponto fraco",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "team",
+     "pt": "equipe",
+     "ipa": "",
+     "example": "I'm responsible for managing a team of five.",
+     "example_pt": "Sou responsável por gerenciar uma equipe de cinco pessoas."
+    },
+    {
+     "en": "job",
+     "pt": "emprego",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "manager",
+     "pt": "gerente",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "skills",
+     "pt": "habilidades",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "Tell me about yourself.",
+    "pt": "Fale sobre você.",
+    "when": "Falar da sua profissão e responder perguntas de entrevista."
+   },
+   "idiom": {
+    "en": "Hang in there",
+    "pt": "Aguenta firme",
+    "example": "Exams are almost over. Hang in there!"
+   },
+   "grammar_tip": {
+    "title": "Work & job interviews",
+    "explanation_pt": "'I'm in charge of…' / 'I'm responsible for…' / 'I work in/at/for…'.",
+    "examples": [
+     "Tell me about yourself.",
+     "I'm responsible for managing a team of five.",
+     "My biggest strength is problem-solving."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "Tell me about yourself.",
+    "I'm responsible for managing a team of five.",
+    "My biggest strength is problem-solving.",
+    "I work well under pressure.",
+    "Where do you see yourself in five years?"
+   ],
+   "quiz": [
+    {
+     "q": "'Prazo' =",
+     "o": [
+      "deadline",
+      "dateline",
+      "timeline"
+     ],
+     "a": 0,
+     "explain": ""
+    },
+    {
+     "q": "'I'm in charge of' significa:",
+     "o": [
+      "estou cobrando",
+      "sou responsável por",
+      "estou carregando"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Trabalho e entrevista de emprego' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Work & job interviews'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: Discurso indireto",
+   "words": [
+    {
+     "en": "explained",
+     "pt": "explicou",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "said",
+     "pt": "disse",
+     "ipa": "",
+     "example": "She said she was running late.",
+     "example_pt": "Ela disse que estava atrasada."
+    },
+    {
+     "en": "mentioned",
+     "pt": "mencionou",
+     "ipa": "",
+     "example": "My boss mentioned that the project had changed.",
+     "example_pt": "Meu chefe mencionou que o projeto tinha mudado."
+    },
+    {
+     "en": "told",
+     "pt": "contou/disse a",
+     "ipa": "",
+     "example": "He told me he would call.",
+     "example_pt": "Ele me disse que ligaria."
+    },
+    {
+     "en": "warned",
+     "pt": "avisou",
+     "ipa": "",
+     "example": "She warned me not to go.",
+     "example_pt": "Ela me avisou para não ir."
+    }
+   ],
+   "phrase": {
+    "en": "She said she was running late.",
+    "pt": "Ela disse que estava atrasada.",
+    "when": "Relatar o que outras pessoas disseram."
+   },
+   "idiom": {
+    "en": "No worries",
+    "pt": "Sem problemas",
+    "example": "— Sorry I'm late! — No worries."
+   },
+   "grammar_tip": {
+    "title": "Reported speech",
+    "explanation_pt": "Recua um tempo: 'I'm tired' → She said (that) she was tired.",
+    "examples": [
+     "She said she was running late.",
+     "He told me he would call.",
+     "They asked where I worked."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "She said she was running late.",
+    "He told me he would call.",
+    "They asked where I worked.",
+    "My boss mentioned that the project had changed.",
+    "She warned me not to go."
+   ],
+   "quiz": [
+    {
+     "q": "'I can swim.' → He said he ___ swim.",
+     "o": [
+      "can",
+      "could",
+      "can to"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "She ___ me the truth.",
+     "o": [
+      "said",
+      "told",
+      "say"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Discurso indireto' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Reported speech'.",
+   "culture_fact": ""
+  }
+ }
+}

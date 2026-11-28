@@ -1,63 +1,63 @@
 {
- "date": "2026-11-27",
+ "date": "2026-11-28",
  "source": "bank",
  "levels": {
   "basic": {
-   "theme": "Revisão: Cores, objetos e this/that",
+   "theme": "Revisão: Família e possessivos",
    "words": [
     {
-     "en": "old",
-     "pt": "velho",
+     "en": "sister",
+     "pt": "irmã",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "white",
-     "pt": "branco",
+     "en": "wife",
+     "pt": "esposa",
+     "ipa": "",
+     "example": "This is my brother's wife.",
+     "example_pt": "Esta é a esposa do meu irmão."
+    },
+    {
+     "en": "husband",
+     "pt": "marido",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "cheap",
-     "pt": "barato",
+     "en": "brother",
+     "pt": "irmão",
      "ipa": "",
-     "example": "These apples are cheap.",
-     "example_pt": "Estas maçãs são baratas."
+     "example": "This is my brother's wife.",
+     "example_pt": "Esta é a esposa do meu irmão."
     },
     {
-     "en": "new",
-     "pt": "novo",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
-    },
-    {
-     "en": "green",
-     "pt": "verde",
+     "en": "daughter",
+     "pt": "filha",
      "ipa": "",
      "example": "",
      "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "What is this? — It's a phone.",
-    "pt": "O que é isto? — É um telefone.",
-    "when": "Descrever objetos e apontar coisas perto/longe."
+    "en": "This is my brother's wife.",
+    "pt": "Esta é a esposa do meu irmão.",
+    "when": "Falar da família e de posse (my, your, 's)."
    },
    "idiom": {
-    "en": "Under the weather",
-    "pt": "Indisposto",
-    "example": "I'm a bit under the weather today."
+    "en": "Get the hang of it",
+    "pt": "Pegar o jeito",
+    "example": "Driving is hard at first, but you'll get the hang of it."
    },
    "grammar_tip": {
-    "title": "Colors, things & this/that",
-    "explanation_pt": "THIS/THESE = perto; THAT/THOSE = longe.",
+    "title": "Family & possessives",
+    "explanation_pt": "my, your, his, her, its, our, their.",
     "examples": [
-     "What is this? — It's a phone.",
-     "Those shoes are black.",
-     "I like this blue shirt."
+     "This is my brother's wife.",
+     "Do you have any children?",
+     "Her parents live in Rio."
     ]
    },
    "story": {
@@ -66,94 +66,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "What is this? — It's a phone.",
-    "Those shoes are black.",
-    "I like this blue shirt.",
-    "Is that your bag?",
-    "These apples are cheap."
+    "This is my brother's wife.",
+    "Do you have any children?",
+    "Her parents live in Rio.",
+    "I'm an only child.",
+    "Our family is small."
    ],
    "quiz": [
     {
-     "q": "'Um carro vermelho' =",
+     "q": "'O carro do João' =",
      "o": [
-      "a car red",
-      "a red car",
-      "red a car"
+      "the car of João",
+      "João's car",
+      "João car's"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "Plural de 'that':",
+     "q": "She ___ two kids.",
      "o": [
-      "thats",
-      "these",
-      "those"
+      "have",
+      "has",
+      "is"
      ],
-     "a": 2,
+     "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Cores, objetos e this/that' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Colors, things & this/that'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Família e possessivos' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Family & possessives'.",
    "culture_fact": ""
   },
   "intermediate": {
-   "theme": "Revisão: Condicionais 0, 1 e 2",
+   "theme": "Revisão: Trabalho e entrevista de emprego",
    "words": [
     {
-     "en": "choice",
-     "pt": "escolha",
+     "en": "weakness",
+     "pt": "ponto fraco",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "imagine",
-     "pt": "imaginar",
+     "en": "team",
+     "pt": "equipe",
+     "ipa": "",
+     "example": "I'm responsible for managing a team of five.",
+     "example_pt": "Sou responsável por gerenciar uma equipe de cinco pessoas."
+    },
+    {
+     "en": "job",
+     "pt": "emprego",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "win",
-     "pt": "ganhar",
+     "en": "manager",
+     "pt": "gerente",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "unless",
-     "pt": "a menos que",
-     "ipa": "",
-     "example": "Unless you study, you won't pass.",
-     "example_pt": "A menos que estude, você não vai passar."
-    },
-    {
-     "en": "otherwise",
-     "pt": "caso contrário",
+     "en": "skills",
+     "pt": "habilidades",
      "ipa": "",
      "example": "",
      "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "If it rains, I'll stay home.",
-    "pt": "Se chover, vou ficar em casa.",
-    "when": "Falar de verdades, possibilidades reais e hipóteses."
+    "en": "Tell me about yourself.",
+    "pt": "Fale sobre você.",
+    "when": "Falar da sua profissão e responder perguntas de entrevista."
    },
    "idiom": {
-    "en": "Better late than never",
-    "pt": "Antes tarde do que nunca",
-    "example": "You started English at 40? Better late than never!"
+    "en": "Hang in there",
+    "pt": "Aguenta firme",
+    "example": "Exams are almost over. Hang in there!"
    },
    "grammar_tip": {
-    "title": "Zero, first & second conditionals",
-    "explanation_pt": "Zero: If + presente, presente (verdades): 'If you heat ice, it melts'.",
+    "title": "Work & job interviews",
+    "explanation_pt": "'I'm in charge of…' / 'I'm responsible for…' / 'I work in/at/for…'.",
     "examples": [
-     "If it rains, I'll stay home.",
-     "If I had more time, I would learn to play the piano.",
-     "If I were you, I'd accept the offer."
+     "Tell me about yourself.",
+     "I'm responsible for managing a team of five.",
+     "My biggest strength is problem-solving."
     ]
    },
    "story": {
@@ -162,132 +162,132 @@
     "translation_pt": ""
    },
    "dictation": [
-    "If it rains, I'll stay home.",
-    "If I had more time, I would learn to play the piano.",
-    "If I were you, I'd accept the offer.",
-    "Unless you study, you won't pass.",
-    "What would you do if you were rich?"
+    "Tell me about yourself.",
+    "I'm responsible for managing a team of five.",
+    "My biggest strength is problem-solving.",
+    "I work well under pressure.",
+    "Where do you see yourself in five years?"
    ],
    "quiz": [
     {
-     "q": "If I ___ rich, I would buy a boat.",
+     "q": "'Prazo' =",
      "o": [
-      "am",
-      "was/were",
-      "will be"
-     ],
-     "a": 1,
-     "explain": ""
-    },
-    {
-     "q": "If you study, you ___ pass.",
-     "o": [
-      "would",
-      "will",
-      "would have"
-     ],
-     "a": 1,
-     "explain": ""
-    }
-   ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Condicionais 0, 1 e 2' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Zero, first & second conditionals'.",
-   "culture_fact": ""
-  },
-  "advanced": {
-   "theme": "Revisão: Voz passiva",
-   "words": [
-    {
-     "en": "invented",
-     "pt": "inventado",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
-    },
-    {
-     "en": "produced",
-     "pt": "produzido",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
-    },
-    {
-     "en": "built",
-     "pt": "construído",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
-    },
-    {
-     "en": "founded",
-     "pt": "fundado",
-     "ipa": "",
-     "example": "The company was founded in 2010.",
-     "example_pt": "A empresa foi fundada em 2010."
-    },
-    {
-     "en": "required",
-     "pt": "exigido",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
-    }
-   ],
-   "phrase": {
-    "en": "The company was founded in 2010.",
-    "pt": "A empresa foi fundada em 2010.",
-    "when": "Usar a voz passiva em notícias, processos e textos formais."
-   },
-   "idiom": {
-    "en": "Once in a blue moon",
-    "pt": "Muito raramente",
-    "example": "I eat fast food once in a blue moon."
-   },
-   "grammar_tip": {
-    "title": "The passive voice",
-    "explanation_pt": "to be + particípio: 'The house was built in 1990'.",
-    "examples": [
-     "The company was founded in 2010.",
-     "English is spoken all over the world.",
-     "The meeting has been cancelled."
-    ]
-   },
-   "story": {
-    "title": "",
-    "text": "",
-    "translation_pt": ""
-   },
-   "dictation": [
-    "The company was founded in 2010.",
-    "English is spoken all over the world.",
-    "The meeting has been cancelled.",
-    "My car was stolen last night.",
-    "You will be contacted soon."
-   ],
-   "quiz": [
-    {
-     "q": "The book ___ in 1899.",
-     "o": [
-      "wrote",
-      "was written",
-      "has write"
-     ],
-     "a": 1,
-     "explain": ""
-    },
-    {
-     "q": "The meeting ___ cancelled.",
-     "o": [
-      "has been",
-      "has",
-      "was be"
+      "deadline",
+      "dateline",
+      "timeline"
      ],
      "a": 0,
      "explain": ""
+    },
+    {
+     "q": "'I'm in charge of' significa:",
+     "o": [
+      "estou cobrando",
+      "sou responsável por",
+      "estou carregando"
+     ],
+     "a": 1,
+     "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Voz passiva' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'The passive voice'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Trabalho e entrevista de emprego' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Work & job interviews'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: Discurso indireto",
+   "words": [
+    {
+     "en": "explained",
+     "pt": "explicou",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "said",
+     "pt": "disse",
+     "ipa": "",
+     "example": "She said she was running late.",
+     "example_pt": "Ela disse que estava atrasada."
+    },
+    {
+     "en": "mentioned",
+     "pt": "mencionou",
+     "ipa": "",
+     "example": "My boss mentioned that the project had changed.",
+     "example_pt": "Meu chefe mencionou que o projeto tinha mudado."
+    },
+    {
+     "en": "told",
+     "pt": "contou/disse a",
+     "ipa": "",
+     "example": "He told me he would call.",
+     "example_pt": "Ele me disse que ligaria."
+    },
+    {
+     "en": "warned",
+     "pt": "avisou",
+     "ipa": "",
+     "example": "She warned me not to go.",
+     "example_pt": "Ela me avisou para não ir."
+    }
+   ],
+   "phrase": {
+    "en": "She said she was running late.",
+    "pt": "Ela disse que estava atrasada.",
+    "when": "Relatar o que outras pessoas disseram."
+   },
+   "idiom": {
+    "en": "No worries",
+    "pt": "Sem problemas",
+    "example": "— Sorry I'm late! — No worries."
+   },
+   "grammar_tip": {
+    "title": "Reported speech",
+    "explanation_pt": "Recua um tempo: 'I'm tired' → She said (that) she was tired.",
+    "examples": [
+     "She said she was running late.",
+     "He told me he would call.",
+     "They asked where I worked."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "She said she was running late.",
+    "He told me he would call.",
+    "They asked where I worked.",
+    "My boss mentioned that the project had changed.",
+    "She warned me not to go."
+   ],
+   "quiz": [
+    {
+     "q": "'I can swim.' → He said he ___ swim.",
+     "o": [
+      "can",
+      "could",
+      "can to"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "She ___ me the truth.",
+     "o": [
+      "said",
+      "told",
+      "say"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Discurso indireto' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Reported speech'.",
    "culture_fact": ""
   }
  }
