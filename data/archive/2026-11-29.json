@@ -1,0 +1,294 @@
+{
+ "date": "2026-11-29",
+ "source": "bank",
+ "levels": {
+  "basic": {
+   "theme": "Revisão: Rotina: presente simples",
+   "words": [
+    {
+     "en": "study",
+     "pt": "estudar",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "always",
+     "pt": "sempre",
+     "ipa": "",
+     "example": "He always takes the bus.",
+     "example_pt": "Ele sempre pega o ônibus."
+    },
+    {
+     "en": "get up",
+     "pt": "levantar",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "wake up",
+     "pt": "acordar",
+     "ipa": "",
+     "example": "I usually wake up at seven.",
+     "example_pt": "Eu geralmente acordo às sete."
+    },
+    {
+     "en": "cook",
+     "pt": "cozinhar",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "I usually wake up at seven.",
+    "pt": "Eu geralmente acordo às sete.",
+    "when": "Descrever hábitos e rotina."
+   },
+   "idiom": {
+    "en": "On the same page",
+    "pt": "Na mesma página",
+    "example": "Let's talk to make sure we're on the same page."
+   },
+   "grammar_tip": {
+    "title": "Daily routine: simple present",
+    "explanation_pt": "I/you/we/they work · he/she/it works (+s!).",
+    "examples": [
+     "I usually wake up at seven.",
+     "She doesn't drink coffee.",
+     "Do you work on Saturdays?"
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "I usually wake up at seven.",
+    "She doesn't drink coffee.",
+    "Do you work on Saturdays?",
+    "He always takes the bus.",
+    "What do you do? — I'm a nurse."
+   ],
+   "quiz": [
+    {
+     "q": "He ___ in a bank.",
+     "o": [
+      "work",
+      "works",
+      "working"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "___ she like pizza?",
+     "o": [
+      "Do",
+      "Does",
+      "Is"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Rotina: presente simples' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Daily routine: simple present'.",
+   "culture_fact": ""
+  },
+  "intermediate": {
+   "theme": "Revisão: Contar histórias: past continuous",
+   "words": [
+    {
+     "en": "scared",
+     "pt": "assustado",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "suddenly",
+     "pt": "de repente",
+     "ipa": "",
+     "example": "Suddenly, the lights went out.",
+     "example_pt": "De repente, as luzes se apagaram."
+    },
+    {
+     "en": "in the end",
+     "pt": "no final",
+     "ipa": "",
+     "example": "I was walking home when it started to rain.",
+     "example_pt": "Eu estava voltando para casa quando começou a chover."
+    },
+    {
+     "en": "then",
+     "pt": "então",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "while",
+     "pt": "enquanto",
+     "ipa": "",
+     "example": "While she was sleeping, someone called.",
+     "example_pt": "Enquanto ela dormia, alguém ligou."
+    }
+   ],
+   "phrase": {
+    "en": "I was walking home when it started to rain.",
+    "pt": "Eu estava voltando para casa quando começou a chover.",
+    "when": "Narrar histórias com cenário e interrupções."
+   },
+   "idiom": {
+    "en": "Piece of cake",
+    "pt": "Moleza",
+    "example": "The test was a piece of cake."
+   },
+   "grammar_tip": {
+    "title": "Storytelling: past continuous",
+    "explanation_pt": "was/were + ING = ação em andamento no passado: 'I was sleeping'.",
+    "examples": [
+     "I was walking home when it started to rain.",
+     "While she was sleeping, someone called.",
+     "Suddenly, the lights went out."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "I was walking home when it started to rain.",
+    "While she was sleeping, someone called.",
+    "Suddenly, the lights went out.",
+    "What were you doing at 10 pm?",
+    "In the end, everything worked out."
+   ],
+   "quiz": [
+    {
+     "q": "I ___ TV when you called.",
+     "o": [
+      "watched",
+      "was watching",
+      "am watching"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'De repente' =",
+     "o": [
+      "suddenly",
+      "slowly",
+      "already"
+     ],
+     "a": 0,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Contar histórias: past continuous' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Storytelling: past continuous'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: 3º condicional, wish e arrependimentos",
+   "words": [
+    {
+     "en": "wish",
+     "pt": "desejar",
+     "ipa": "",
+     "example": "I wish I had more free time.",
+     "example_pt": "Queria ter mais tempo livre."
+    },
+    {
+     "en": "could have",
+     "pt": "poderia ter",
+     "ipa": "",
+     "example": "I could have done better.",
+     "example_pt": "Eu poderia ter feito melhor."
+    },
+    {
+     "en": "if only",
+     "pt": "se ao menos",
+     "ipa": "",
+     "example": "If I had known, I would have helped.",
+     "example_pt": "Se eu soubesse, teria ajudado."
+    },
+    {
+     "en": "would have",
+     "pt": "teria",
+     "ipa": "",
+     "example": "If I had known, I would have helped.",
+     "example_pt": "Se eu soubesse, teria ajudado."
+    },
+    {
+     "en": "chance",
+     "pt": "chance",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "If I had known, I would have helped.",
+    "pt": "Se eu soubesse, teria ajudado.",
+    "when": "Falar de passado hipotético e arrependimentos."
+   },
+   "idiom": {
+    "en": "Break a leg",
+    "pt": "Boa sorte (antes de apresentação)",
+    "example": "You have an interview today? Break a leg!"
+   },
+   "grammar_tip": {
+    "title": "Third conditional & wish",
+    "explanation_pt": "3º: If + past perfect, would have + particípio: 'If I had studied, I would have passed'.",
+    "examples": [
+     "If I had known, I would have helped.",
+     "I wish I had more free time.",
+     "You should have told me earlier."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "If I had known, I would have helped.",
+    "I wish I had more free time.",
+    "You should have told me earlier.",
+    "I could have done better.",
+    "If only I had listened!"
+   ],
+   "quiz": [
+    {
+     "q": "If I had left earlier, I ___ the train.",
+     "o": [
+      "would catch",
+      "would have caught",
+      "will catch"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "I wish I ___ taller. (presente)",
+     "o": [
+      "am",
+      "were",
+      "will be"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema '3º condicional, wish e arrependimentos' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Third conditional & wish'.",
+   "culture_fact": ""
+  }
+ }
+}
