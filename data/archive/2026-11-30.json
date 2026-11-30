@@ -1,0 +1,294 @@
+{
+ "date": "2026-11-30",
+ "source": "bank",
+ "levels": {
+  "basic": {
+   "theme": "Revisão: Horas, dias e meses",
+   "words": [
+    {
+     "en": "month",
+     "pt": "mês",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "birthday",
+     "pt": "aniversário",
+     "ipa": "",
+     "example": "My birthday is in May.",
+     "example_pt": "Meu aniversário é em maio."
+    },
+    {
+     "en": "tomorrow",
+     "pt": "amanhã",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "Monday",
+     "pt": "segunda-feira",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "weekend",
+     "pt": "fim de semana",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "What time is it? — It's half past three.",
+    "pt": "Que horas são? — Três e meia.",
+    "when": "Dizer horas, datas e usar in/on/at."
+   },
+   "idiom": {
+    "en": "Once in a blue moon",
+    "pt": "Muito raramente",
+    "example": "I eat fast food once in a blue moon."
+   },
+   "grammar_tip": {
+    "title": "Time, days & months",
+    "explanation_pt": "AT + horas (at 5 pm), ON + dias/datas (on Monday), IN + meses/anos/partes do dia (in July, in the morning).",
+    "examples": [
+     "What time is it? — It's half past three.",
+     "My birthday is in May.",
+     "See you on Friday at eight."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "What time is it? — It's half past three.",
+    "My birthday is in May.",
+    "See you on Friday at eight.",
+    "I study in the evening.",
+    "What's the date today?"
+   ],
+   "quiz": [
+    {
+     "q": "___ Monday",
+     "o": [
+      "in",
+      "on",
+      "at"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "8:45 =",
+     "o": [
+      "quarter past eight",
+      "quarter to nine",
+      "half past eight"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Horas, dias e meses' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Time, days & months'.",
+   "culture_fact": ""
+  },
+  "intermediate": {
+   "theme": "Revisão: Gerúndio x infinitivo",
+   "words": [
+    {
+     "en": "hope",
+     "pt": "esperar (desejo)",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "enjoy",
+     "pt": "curtir/gostar",
+     "ipa": "",
+     "example": "I enjoy learning languages.",
+     "example_pt": "Eu curto aprender idiomas."
+    },
+    {
+     "en": "mind",
+     "pt": "se importar",
+     "ipa": "",
+     "example": "Would you mind closing the door?",
+     "example_pt": "Você se importaria de fechar a porta?"
+    },
+    {
+     "en": "avoid",
+     "pt": "evitar",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "decide",
+     "pt": "decidir",
+     "ipa": "",
+     "example": "I decided to change jobs.",
+     "example_pt": "Decidi mudar de emprego."
+    }
+   ],
+   "phrase": {
+    "en": "I enjoy learning languages.",
+    "pt": "Eu curto aprender idiomas.",
+    "when": "Saber quando usar -ING ou TO depois de verbos."
+   },
+   "idiom": {
+    "en": "Let's call it a day",
+    "pt": "Vamos encerrar por hoje",
+    "example": "We've worked enough. Let's call it a day."
+   },
+   "grammar_tip": {
+    "title": "Gerunds vs infinitives",
+    "explanation_pt": "+ ING: enjoy, avoid, finish, mind, keep, suggest ('I enjoy reading').",
+    "examples": [
+     "I enjoy learning languages.",
+     "Would you mind closing the door?",
+     "I decided to change jobs."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "I enjoy learning languages.",
+    "Would you mind closing the door?",
+    "I decided to change jobs.",
+    "I'm looking forward to seeing you.",
+    "I used to play soccer."
+   ],
+   "quiz": [
+    {
+     "q": "I enjoy ___.",
+     "o": [
+      "to swim",
+      "swimming",
+      "swim"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "She decided ___.",
+     "o": [
+      "to leave",
+      "leaving",
+      "leave"
+     ],
+     "a": 0,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Gerúndio x infinitivo' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Gerunds vs infinitives'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: Past perfect e perfect continuous",
+   "words": [
+    {
+     "en": "recently",
+     "pt": "recentemente",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "before",
+     "pt": "antes",
+     "ipa": "",
+     "example": "She had never seen snow before.",
+     "example_pt": "Ela nunca tinha visto neve."
+    },
+    {
+     "en": "by the time",
+     "pt": "quando / até o momento em que",
+     "ipa": "",
+     "example": "By the time we arrived, the movie had already started.",
+     "example_pt": "Quando chegamos, o filme já tinha começado."
+    },
+    {
+     "en": "after",
+     "pt": "depois",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "how long",
+     "pt": "há quanto tempo",
+     "ipa": "",
+     "example": "How long have you been waiting?",
+     "example_pt": "Há quanto tempo você está esperando?"
+    }
+   ],
+   "phrase": {
+    "en": "By the time we arrived, the movie had already started.",
+    "pt": "Quando chegamos, o filme já tinha começado.",
+    "when": "Mostrar a ordem dos eventos e a duração."
+   },
+   "idiom": {
+    "en": "It's up to you",
+    "pt": "Você que sabe / depende de você",
+    "example": "Pizza or sushi? It's up to you."
+   },
+   "grammar_tip": {
+    "title": "Perfect tenses",
+    "explanation_pt": "Past perfect (had + particípio) = passado do passado: 'When I arrived, the film had started'.",
+    "examples": [
+     "By the time we arrived, the movie had already started.",
+     "I've been learning English for six months.",
+     "She had never seen snow before."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "By the time we arrived, the movie had already started.",
+    "I've been learning English for six months.",
+    "She had never seen snow before.",
+    "How long have you been waiting?",
+    "So far, so good."
+   ],
+   "quiz": [
+    {
+     "q": "I ___ for two hours. (e ainda estou)",
+     "o": [
+      "studied",
+      "have been studying",
+      "had studied"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "When I got there, she ___.",
+     "o": [
+      "had left",
+      "has left",
+      "leaves"
+     ],
+     "a": 0,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Past perfect e perfect continuous' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Perfect tenses'.",
+   "culture_fact": ""
+  }
+ }
+}

@@ -1,63 +1,63 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "source": "bank",
  "levels": {
   "basic": {
-   "theme": "Revisão: Rotina: presente simples",
+   "theme": "Revisão: Horas, dias e meses",
    "words": [
     {
-     "en": "study",
-     "pt": "estudar",
+     "en": "month",
+     "pt": "mês",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "always",
-     "pt": "sempre",
+     "en": "birthday",
+     "pt": "aniversário",
      "ipa": "",
-     "example": "He always takes the bus.",
-     "example_pt": "Ele sempre pega o ônibus."
+     "example": "My birthday is in May.",
+     "example_pt": "Meu aniversário é em maio."
     },
     {
-     "en": "get up",
-     "pt": "levantar",
+     "en": "tomorrow",
+     "pt": "amanhã",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "wake up",
-     "pt": "acordar",
+     "en": "Monday",
+     "pt": "segunda-feira",
      "ipa": "",
-     "example": "I usually wake up at seven.",
-     "example_pt": "Eu geralmente acordo às sete."
+     "example": "",
+     "example_pt": ""
     },
     {
-     "en": "cook",
-     "pt": "cozinhar",
+     "en": "weekend",
+     "pt": "fim de semana",
      "ipa": "",
      "example": "",
      "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "I usually wake up at seven.",
-    "pt": "Eu geralmente acordo às sete.",
-    "when": "Descrever hábitos e rotina."
+    "en": "What time is it? — It's half past three.",
+    "pt": "Que horas são? — Três e meia.",
+    "when": "Dizer horas, datas e usar in/on/at."
    },
    "idiom": {
-    "en": "On the same page",
-    "pt": "Na mesma página",
-    "example": "Let's talk to make sure we're on the same page."
+    "en": "Once in a blue moon",
+    "pt": "Muito raramente",
+    "example": "I eat fast food once in a blue moon."
    },
    "grammar_tip": {
-    "title": "Daily routine: simple present",
-    "explanation_pt": "I/you/we/they work · he/she/it works (+s!).",
+    "title": "Time, days & months",
+    "explanation_pt": "AT + horas (at 5 pm), ON + dias/datas (on Monday), IN + meses/anos/partes do dia (in July, in the morning).",
     "examples": [
-     "I usually wake up at seven.",
-     "She doesn't drink coffee.",
-     "Do you work on Saturdays?"
+     "What time is it? — It's half past three.",
+     "My birthday is in May.",
+     "See you on Friday at eight."
     ]
    },
    "story": {
@@ -66,94 +66,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "I usually wake up at seven.",
-    "She doesn't drink coffee.",
-    "Do you work on Saturdays?",
-    "He always takes the bus.",
-    "What do you do? — I'm a nurse."
+    "What time is it? — It's half past three.",
+    "My birthday is in May.",
+    "See you on Friday at eight.",
+    "I study in the evening.",
+    "What's the date today?"
    ],
    "quiz": [
     {
-     "q": "He ___ in a bank.",
+     "q": "___ Monday",
      "o": [
-      "work",
-      "works",
-      "working"
+      "in",
+      "on",
+      "at"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "___ she like pizza?",
+     "q": "8:45 =",
      "o": [
-      "Do",
-      "Does",
-      "Is"
+      "quarter past eight",
+      "quarter to nine",
+      "half past eight"
      ],
      "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Rotina: presente simples' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Daily routine: simple present'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Horas, dias e meses' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Time, days & months'.",
    "culture_fact": ""
   },
   "intermediate": {
-   "theme": "Revisão: Contar histórias: past continuous",
+   "theme": "Revisão: Gerúndio x infinitivo",
    "words": [
     {
-     "en": "scared",
-     "pt": "assustado",
+     "en": "hope",
+     "pt": "esperar (desejo)",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "suddenly",
-     "pt": "de repente",
+     "en": "enjoy",
+     "pt": "curtir/gostar",
      "ipa": "",
-     "example": "Suddenly, the lights went out.",
-     "example_pt": "De repente, as luzes se apagaram."
+     "example": "I enjoy learning languages.",
+     "example_pt": "Eu curto aprender idiomas."
     },
     {
-     "en": "in the end",
-     "pt": "no final",
+     "en": "mind",
+     "pt": "se importar",
      "ipa": "",
-     "example": "I was walking home when it started to rain.",
-     "example_pt": "Eu estava voltando para casa quando começou a chover."
+     "example": "Would you mind closing the door?",
+     "example_pt": "Você se importaria de fechar a porta?"
     },
     {
-     "en": "then",
-     "pt": "então",
+     "en": "avoid",
+     "pt": "evitar",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "while",
-     "pt": "enquanto",
+     "en": "decide",
+     "pt": "decidir",
      "ipa": "",
-     "example": "While she was sleeping, someone called.",
-     "example_pt": "Enquanto ela dormia, alguém ligou."
+     "example": "I decided to change jobs.",
+     "example_pt": "Decidi mudar de emprego."
     }
    ],
    "phrase": {
-    "en": "I was walking home when it started to rain.",
-    "pt": "Eu estava voltando para casa quando começou a chover.",
-    "when": "Narrar histórias com cenário e interrupções."
+    "en": "I enjoy learning languages.",
+    "pt": "Eu curto aprender idiomas.",
+    "when": "Saber quando usar -ING ou TO depois de verbos."
    },
    "idiom": {
-    "en": "Piece of cake",
-    "pt": "Moleza",
-    "example": "The test was a piece of cake."
+    "en": "Let's call it a day",
+    "pt": "Vamos encerrar por hoje",
+    "example": "We've worked enough. Let's call it a day."
    },
    "grammar_tip": {
-    "title": "Storytelling: past continuous",
-    "explanation_pt": "was/were + ING = ação em andamento no passado: 'I was sleeping'.",
+    "title": "Gerunds vs infinitives",
+    "explanation_pt": "+ ING: enjoy, avoid, finish, mind, keep, suggest ('I enjoy reading').",
     "examples": [
-     "I was walking home when it started to rain.",
-     "While she was sleeping, someone called.",
-     "Suddenly, the lights went out."
+     "I enjoy learning languages.",
+     "Would you mind closing the door?",
+     "I decided to change jobs."
     ]
    },
    "story": {
@@ -162,94 +162,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "I was walking home when it started to rain.",
-    "While she was sleeping, someone called.",
-    "Suddenly, the lights went out.",
-    "What were you doing at 10 pm?",
-    "In the end, everything worked out."
+    "I enjoy learning languages.",
+    "Would you mind closing the door?",
+    "I decided to change jobs.",
+    "I'm looking forward to seeing you.",
+    "I used to play soccer."
    ],
    "quiz": [
     {
-     "q": "I ___ TV when you called.",
+     "q": "I enjoy ___.",
      "o": [
-      "watched",
-      "was watching",
-      "am watching"
+      "to swim",
+      "swimming",
+      "swim"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "'De repente' =",
+     "q": "She decided ___.",
      "o": [
-      "suddenly",
-      "slowly",
-      "already"
+      "to leave",
+      "leaving",
+      "leave"
      ],
      "a": 0,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Contar histórias: past continuous' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Storytelling: past continuous'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Gerúndio x infinitivo' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Gerunds vs infinitives'.",
    "culture_fact": ""
   },
   "advanced": {
-   "theme": "Revisão: 3º condicional, wish e arrependimentos",
+   "theme": "Revisão: Past perfect e perfect continuous",
    "words": [
     {
-     "en": "wish",
-     "pt": "desejar",
-     "ipa": "",
-     "example": "I wish I had more free time.",
-     "example_pt": "Queria ter mais tempo livre."
-    },
-    {
-     "en": "could have",
-     "pt": "poderia ter",
-     "ipa": "",
-     "example": "I could have done better.",
-     "example_pt": "Eu poderia ter feito melhor."
-    },
-    {
-     "en": "if only",
-     "pt": "se ao menos",
-     "ipa": "",
-     "example": "If I had known, I would have helped.",
-     "example_pt": "Se eu soubesse, teria ajudado."
-    },
-    {
-     "en": "would have",
-     "pt": "teria",
-     "ipa": "",
-     "example": "If I had known, I would have helped.",
-     "example_pt": "Se eu soubesse, teria ajudado."
-    },
-    {
-     "en": "chance",
-     "pt": "chance",
+     "en": "recently",
+     "pt": "recentemente",
      "ipa": "",
      "example": "",
      "example_pt": ""
+    },
+    {
+     "en": "before",
+     "pt": "antes",
+     "ipa": "",
+     "example": "She had never seen snow before.",
+     "example_pt": "Ela nunca tinha visto neve."
+    },
+    {
+     "en": "by the time",
+     "pt": "quando / até o momento em que",
+     "ipa": "",
+     "example": "By the time we arrived, the movie had already started.",
+     "example_pt": "Quando chegamos, o filme já tinha começado."
+    },
+    {
+     "en": "after",
+     "pt": "depois",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "how long",
+     "pt": "há quanto tempo",
+     "ipa": "",
+     "example": "How long have you been waiting?",
+     "example_pt": "Há quanto tempo você está esperando?"
     }
    ],
    "phrase": {
-    "en": "If I had known, I would have helped.",
-    "pt": "Se eu soubesse, teria ajudado.",
-    "when": "Falar de passado hipotético e arrependimentos."
+    "en": "By the time we arrived, the movie had already started.",
+    "pt": "Quando chegamos, o filme já tinha começado.",
+    "when": "Mostrar a ordem dos eventos e a duração."
    },
    "idiom": {
-    "en": "Break a leg",
-    "pt": "Boa sorte (antes de apresentação)",
-    "example": "You have an interview today? Break a leg!"
+    "en": "It's up to you",
+    "pt": "Você que sabe / depende de você",
+    "example": "Pizza or sushi? It's up to you."
    },
    "grammar_tip": {
-    "title": "Third conditional & wish",
-    "explanation_pt": "3º: If + past perfect, would have + particípio: 'If I had studied, I would have passed'.",
+    "title": "Perfect tenses",
+    "explanation_pt": "Past perfect (had + particípio) = passado do passado: 'When I arrived, the film had started'.",
     "examples": [
-     "If I had known, I would have helped.",
-     "I wish I had more free time.",
-     "You should have told me earlier."
+     "By the time we arrived, the movie had already started.",
+     "I've been learning English for six months.",
+     "She had never seen snow before."
     ]
    },
    "story": {
@@ -258,36 +258,36 @@
     "translation_pt": ""
    },
    "dictation": [
-    "If I had known, I would have helped.",
-    "I wish I had more free time.",
-    "You should have told me earlier.",
-    "I could have done better.",
-    "If only I had listened!"
+    "By the time we arrived, the movie had already started.",
+    "I've been learning English for six months.",
+    "She had never seen snow before.",
+    "How long have you been waiting?",
+    "So far, so good."
    ],
    "quiz": [
     {
-     "q": "If I had left earlier, I ___ the train.",
+     "q": "I ___ for two hours. (e ainda estou)",
      "o": [
-      "would catch",
-      "would have caught",
-      "will catch"
+      "studied",
+      "have been studying",
+      "had studied"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "I wish I ___ taller. (presente)",
+     "q": "When I got there, she ___.",
      "o": [
-      "am",
-      "were",
-      "will be"
+      "had left",
+      "has left",
+      "leaves"
      ],
-     "a": 1,
+     "a": 0,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema '3º condicional, wish e arrependimentos' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Third conditional & wish'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Past perfect e perfect continuous' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Perfect tenses'.",
    "culture_fact": ""
   }
  }
