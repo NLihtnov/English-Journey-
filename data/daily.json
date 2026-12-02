@@ -1,63 +1,63 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-02",
  "source": "bank",
  "levels": {
   "basic": {
-   "theme": "Revisão: Horas, dias e meses",
+   "theme": "Revisão: Casa e there is / there are",
    "words": [
     {
-     "en": "month",
-     "pt": "mês",
+     "en": "bedroom",
+     "pt": "quarto",
+     "ipa": "",
+     "example": "There is a big window in my bedroom.",
+     "example_pt": "Tem uma janela grande no meu quarto."
+    },
+    {
+     "en": "kitchen",
+     "pt": "cozinha",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "birthday",
-     "pt": "aniversário",
-     "ipa": "",
-     "example": "My birthday is in May.",
-     "example_pt": "Meu aniversário é em maio."
-    },
-    {
-     "en": "tomorrow",
-     "pt": "amanhã",
+     "en": "under",
+     "pt": "embaixo de",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "Monday",
-     "pt": "segunda-feira",
+     "en": "door",
+     "pt": "porta",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "weekend",
-     "pt": "fim de semana",
+     "en": "window",
+     "pt": "janela",
      "ipa": "",
-     "example": "",
-     "example_pt": ""
+     "example": "There is a big window in my bedroom.",
+     "example_pt": "Tem uma janela grande no meu quarto."
     }
    ],
    "phrase": {
-    "en": "What time is it? — It's half past three.",
-    "pt": "Que horas são? — Três e meia.",
-    "when": "Dizer horas, datas e usar in/on/at."
+    "en": "There is a big window in my bedroom.",
+    "pt": "Tem uma janela grande no meu quarto.",
+    "when": "Descrever sua casa e onde as coisas estão."
    },
    "idiom": {
-    "en": "Once in a blue moon",
-    "pt": "Muito raramente",
-    "example": "I eat fast food once in a blue moon."
+    "en": "Break a leg",
+    "pt": "Boa sorte (antes de apresentação)",
+    "example": "You have an interview today? Break a leg!"
    },
    "grammar_tip": {
-    "title": "Time, days & months",
-    "explanation_pt": "AT + horas (at 5 pm), ON + dias/datas (on Monday), IN + meses/anos/partes do dia (in July, in the morning).",
+    "title": "Home & there is/are",
+    "explanation_pt": "THERE IS + singular, THERE ARE + plural (= 'tem/há').",
     "examples": [
-     "What time is it? — It's half past three.",
-     "My birthday is in May.",
-     "See you on Friday at eight."
+     "There is a big window in my bedroom.",
+     "There are two chairs next to the table.",
+     "Is there a bathroom here?"
     ]
    },
    "story": {
@@ -66,94 +66,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "What time is it? — It's half past three.",
-    "My birthday is in May.",
-    "See you on Friday at eight.",
-    "I study in the evening.",
-    "What's the date today?"
+    "There is a big window in my bedroom.",
+    "There are two chairs next to the table.",
+    "Is there a bathroom here?",
+    "The keys are on the table.",
+    "My apartment has three rooms."
    ],
    "quiz": [
     {
-     "q": "___ Monday",
+     "q": "___ two cats in the garden.",
      "o": [
-      "in",
-      "on",
-      "at"
+      "There is",
+      "There are",
+      "Have"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "8:45 =",
+     "q": "'Embaixo da cama' =",
      "o": [
-      "quarter past eight",
-      "quarter to nine",
-      "half past eight"
+      "on the bed",
+      "under the bed",
+      "behind the bed"
      ],
      "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Horas, dias e meses' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Time, days & months'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Casa e there is / there are' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Home & there is/are'.",
    "culture_fact": ""
   },
   "intermediate": {
-   "theme": "Revisão: Gerúndio x infinitivo",
+   "theme": "Revisão: Passado do to be: was / were",
    "words": [
     {
-     "en": "hope",
-     "pt": "esperar (desejo)",
+     "en": "party",
+     "pt": "festa",
+     "ipa": "",
+     "example": "The party was really fun.",
+     "example_pt": "A festa foi muito divertida."
+    },
+    {
+     "en": "ago",
+     "pt": "atrás",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "enjoy",
-     "pt": "curtir/gostar",
+     "en": "fun",
+     "pt": "divertido",
      "ipa": "",
-     "example": "I enjoy learning languages.",
-     "example_pt": "Eu curto aprender idiomas."
+     "example": "The party was really fun.",
+     "example_pt": "A festa foi muito divertida."
     },
     {
-     "en": "mind",
-     "pt": "se importar",
-     "ipa": "",
-     "example": "Would you mind closing the door?",
-     "example_pt": "Você se importaria de fechar a porta?"
-    },
-    {
-     "en": "avoid",
-     "pt": "evitar",
+     "en": "at home",
+     "pt": "em casa",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "decide",
-     "pt": "decidir",
+     "en": "boring",
+     "pt": "chato",
      "ipa": "",
-     "example": "I decided to change jobs.",
-     "example_pt": "Decidi mudar de emprego."
+     "example": "",
+     "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "I enjoy learning languages.",
-    "pt": "Eu curto aprender idiomas.",
-    "when": "Saber quando usar -ING ou TO depois de verbos."
+    "en": "Where were you last night?",
+    "pt": "Onde você estava ontem à noite?",
+    "when": "Falar de onde estava e como foi."
    },
    "idiom": {
-    "en": "Let's call it a day",
-    "pt": "Vamos encerrar por hoje",
-    "example": "We've worked enough. Let's call it a day."
+    "en": "Speak of the devil",
+    "pt": "Falando no diabo",
+    "example": "Speak of the devil! We were just talking about you."
    },
    "grammar_tip": {
-    "title": "Gerunds vs infinitives",
-    "explanation_pt": "+ ING: enjoy, avoid, finish, mind, keep, suggest ('I enjoy reading').",
+    "title": "Past of to be",
+    "explanation_pt": "I/he/she/it WAS · you/we/they WERE.",
     "examples": [
-     "I enjoy learning languages.",
-     "Would you mind closing the door?",
-     "I decided to change jobs."
+     "Where were you last night?",
+     "I was born in 1995.",
+     "The party was really fun."
     ]
    },
    "story": {
@@ -162,94 +162,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "I enjoy learning languages.",
-    "Would you mind closing the door?",
-    "I decided to change jobs.",
-    "I'm looking forward to seeing you.",
-    "I used to play soccer."
+    "Where were you last night?",
+    "I was born in 1995.",
+    "The party was really fun.",
+    "There were a lot of people.",
+    "It wasn't my fault."
    ],
    "quiz": [
     {
-     "q": "I enjoy ___.",
+     "q": "They ___ at the beach yesterday.",
      "o": [
-      "to swim",
-      "swimming",
-      "swim"
+      "was",
+      "were",
+      "are"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "She decided ___.",
+     "q": "'Eu nasci em…' =",
      "o": [
-      "to leave",
-      "leaving",
-      "leave"
+      "I born in…",
+      "I was born in…",
+      "I am born in…"
      ],
-     "a": 0,
+     "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Gerúndio x infinitivo' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Gerunds vs infinitives'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Passado do to be: was / were' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Past of to be'.",
    "culture_fact": ""
   },
   "advanced": {
-   "theme": "Revisão: Past perfect e perfect continuous",
+   "theme": "Revisão: Inglês profissional: e-mails e reuniões",
    "words": [
     {
-     "en": "recently",
-     "pt": "recentemente",
+     "en": "follow up",
+     "pt": "dar seguimento",
+     "ipa": "",
+     "example": "I'm just following up on my last email.",
+     "example_pt": "Estou retomando meu último e-mail."
+    },
+    {
+     "en": "update",
+     "pt": "atualização",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "before",
-     "pt": "antes",
-     "ipa": "",
-     "example": "She had never seen snow before.",
-     "example_pt": "Ela nunca tinha visto neve."
-    },
-    {
-     "en": "by the time",
-     "pt": "quando / até o momento em que",
-     "ipa": "",
-     "example": "By the time we arrived, the movie had already started.",
-     "example_pt": "Quando chegamos, o filme já tinha começado."
-    },
-    {
-     "en": "after",
-     "pt": "depois",
+     "en": "feedback",
+     "pt": "retorno",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "how long",
-     "pt": "há quanto tempo",
+     "en": "stakeholder",
+     "pt": "parte interessada",
      "ipa": "",
-     "example": "How long have you been waiting?",
-     "example_pt": "Há quanto tempo você está esperando?"
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "ASAP",
+     "pt": "o quanto antes",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "By the time we arrived, the movie had already started.",
-    "pt": "Quando chegamos, o filme já tinha começado.",
-    "when": "Mostrar a ordem dos eventos e a duração."
+    "en": "Please find attached the report.",
+    "pt": "Segue em anexo o relatório.",
+    "when": "Escrever e-mails, participar e conduzir reuniões."
    },
    "idiom": {
-    "en": "It's up to you",
-    "pt": "Você que sabe / depende de você",
-    "example": "Pizza or sushi? It's up to you."
+    "en": "Hang in there",
+    "pt": "Aguenta firme",
+    "example": "Exams are almost over. Hang in there!"
    },
    "grammar_tip": {
-    "title": "Perfect tenses",
-    "explanation_pt": "Past perfect (had + particípio) = passado do passado: 'When I arrived, the film had started'.",
+    "title": "Business English",
+    "explanation_pt": "Abrir e-mail: 'I hope this email finds you well' / 'I'm writing to…'.",
     "examples": [
-     "By the time we arrived, the movie had already started.",
-     "I've been learning English for six months.",
-     "She had never seen snow before."
+     "Please find attached the report.",
+     "I'm just following up on my last email.",
+     "Could we schedule a call for Thursday?"
     ]
    },
    "story": {
@@ -258,36 +258,36 @@
     "translation_pt": ""
    },
    "dictation": [
-    "By the time we arrived, the movie had already started.",
-    "I've been learning English for six months.",
-    "She had never seen snow before.",
-    "How long have you been waiting?",
-    "So far, so good."
+    "Please find attached the report.",
+    "I'm just following up on my last email.",
+    "Could we schedule a call for Thursday?",
+    "Sorry to interrupt, can I add something?",
+    "Let's circle back to this next week."
    ],
    "quiz": [
     {
-     "q": "I ___ for two hours. (e ainda estou)",
+     "q": "'Segue em anexo' =",
      "o": [
-      "studied",
-      "have been studying",
-      "had studied"
+      "Follow attached",
+      "Please find attached",
+      "Attached go"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "When I got there, she ___.",
+     "q": "'Follow up' significa:",
      "o": [
-      "had left",
-      "has left",
-      "leaves"
+      "seguir alguém",
+      "dar seguimento",
+      "subir"
      ],
-     "a": 0,
+     "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Past perfect e perfect continuous' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Perfect tenses'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Inglês profissional: e-mails e reuniões' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Business English'.",
    "culture_fact": ""
   }
  }

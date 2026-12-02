@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-02",
+ "source": "bank",
+ "levels": {
+  "basic": {
+   "theme": "Revisão: Casa e there is / there are",
+   "words": [
+    {
+     "en": "bedroom",
+     "pt": "quarto",
+     "ipa": "",
+     "example": "There is a big window in my bedroom.",
+     "example_pt": "Tem uma janela grande no meu quarto."
+    },
+    {
+     "en": "kitchen",
+     "pt": "cozinha",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "under",
+     "pt": "embaixo de",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "door",
+     "pt": "porta",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "window",
+     "pt": "janela",
+     "ipa": "",
+     "example": "There is a big window in my bedroom.",
+     "example_pt": "Tem uma janela grande no meu quarto."
+    }
+   ],
+   "phrase": {
+    "en": "There is a big window in my bedroom.",
+    "pt": "Tem uma janela grande no meu quarto.",
+    "when": "Descrever sua casa e onde as coisas estão."
+   },
+   "idiom": {
+    "en": "Break a leg",
+    "pt": "Boa sorte (antes de apresentação)",
+    "example": "You have an interview today? Break a leg!"
+   },
+   "grammar_tip": {
+    "title": "Home & there is/are",
+    "explanation_pt": "THERE IS + singular, THERE ARE + plural (= 'tem/há').",
+    "examples": [
+     "There is a big window in my bedroom.",
+     "There are two chairs next to the table.",
+     "Is there a bathroom here?"
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "There is a big window in my bedroom.",
+    "There are two chairs next to the table.",
+    "Is there a bathroom here?",
+    "The keys are on the table.",
+    "My apartment has three rooms."
+   ],
+   "quiz": [
+    {
+     "q": "___ two cats in the garden.",
+     "o": [
+      "There is",
+      "There are",
+      "Have"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'Embaixo da cama' =",
+     "o": [
+      "on the bed",
+      "under the bed",
+      "behind the bed"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Casa e there is / there are' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Home & there is/are'.",
+   "culture_fact": ""
+  },
+  "intermediate": {
+   "theme": "Revisão: Passado do to be: was / were",
+   "words": [
+    {
+     "en": "party",
+     "pt": "festa",
+     "ipa": "",
+     "example": "The party was really fun.",
+     "example_pt": "A festa foi muito divertida."
+    },
+    {
+     "en": "ago",
+     "pt": "atrás",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "fun",
+     "pt": "divertido",
+     "ipa": "",
+     "example": "The party was really fun.",
+     "example_pt": "A festa foi muito divertida."
+    },
+    {
+     "en": "at home",
+     "pt": "em casa",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "boring",
+     "pt": "chato",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "Where were you last night?",
+    "pt": "Onde você estava ontem à noite?",
+    "when": "Falar de onde estava e como foi."
+   },
+   "idiom": {
+    "en": "Speak of the devil",
+    "pt": "Falando no diabo",
+    "example": "Speak of the devil! We were just talking about you."
+   },
+   "grammar_tip": {
+    "title": "Past of to be",
+    "explanation_pt": "I/he/she/it WAS · you/we/they WERE.",
+    "examples": [
+     "Where were you last night?",
+     "I was born in 1995.",
+     "The party was really fun."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "Where were you last night?",
+    "I was born in 1995.",
+    "The party was really fun.",
+    "There were a lot of people.",
+    "It wasn't my fault."
+   ],
+   "quiz": [
+    {
+     "q": "They ___ at the beach yesterday.",
+     "o": [
+      "was",
+      "were",
+      "are"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'Eu nasci em…' =",
+     "o": [
+      "I born in…",
+      "I was born in…",
+      "I am born in…"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Passado do to be: was / were' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Past of to be'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: Inglês profissional: e-mails e reuniões",
+   "words": [
+    {
+     "en": "follow up",
+     "pt": "dar seguimento",
+     "ipa": "",
+     "example": "I'm just following up on my last email.",
+     "example_pt": "Estou retomando meu último e-mail."
+    },
+    {
+     "en": "update",
+     "pt": "atualização",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "feedback",
+     "pt": "retorno",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "stakeholder",
+     "pt": "parte interessada",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "ASAP",
+     "pt": "o quanto antes",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "Please find attached the report.",
+    "pt": "Segue em anexo o relatório.",
+    "when": "Escrever e-mails, participar e conduzir reuniões."
+   },
+   "idiom": {
+    "en": "Hang in there",
+    "pt": "Aguenta firme",
+    "example": "Exams are almost over. Hang in there!"
+   },
+   "grammar_tip": {
+    "title": "Business English",
+    "explanation_pt": "Abrir e-mail: 'I hope this email finds you well' / 'I'm writing to…'.",
+    "examples": [
+     "Please find attached the report.",
+     "I'm just following up on my last email.",
+     "Could we schedule a call for Thursday?"
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "Please find attached the report.",
+    "I'm just following up on my last email.",
+    "Could we schedule a call for Thursday?",
+    "Sorry to interrupt, can I add something?",
+    "Let's circle back to this next week."
+   ],
+   "quiz": [
+    {
+     "q": "'Segue em anexo' =",
+     "o": [
+      "Follow attached",
+      "Please find attached",
+      "Attached go"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'Follow up' significa:",
+     "o": [
+      "seguir alguém",
+      "dar seguimento",
+      "subir"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Inglês profissional: e-mails e reuniões' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Business English'.",
+   "culture_fact": ""
+  }
+ }
+}
