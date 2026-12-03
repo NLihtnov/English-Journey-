@@ -1,63 +1,63 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "source": "bank",
  "levels": {
   "basic": {
-   "theme": "Revisão: Casa e there is / there are",
+   "theme": "Revisão: Can / can't: habilidades e pedidos",
    "words": [
     {
-     "en": "bedroom",
-     "pt": "quarto",
-     "ipa": "",
-     "example": "There is a big window in my bedroom.",
-     "example_pt": "Tem uma janela grande no meu quarto."
-    },
-    {
-     "en": "kitchen",
-     "pt": "cozinha",
+     "en": "sing",
+     "pt": "cantar",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "under",
-     "pt": "embaixo de",
+     "en": "well",
+     "pt": "bem",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "door",
-     "pt": "porta",
+     "en": "play",
+     "pt": "jogar/tocar",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "window",
-     "pt": "janela",
+     "en": "speak",
+     "pt": "falar",
      "ipa": "",
-     "example": "There is a big window in my bedroom.",
-     "example_pt": "Tem uma janela grande no meu quarto."
+     "example": "I can speak a little English.",
+     "example_pt": "Eu falo um pouco de inglês."
+    },
+    {
+     "en": "close",
+     "pt": "fechar",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "There is a big window in my bedroom.",
-    "pt": "Tem uma janela grande no meu quarto.",
-    "when": "Descrever sua casa e onde as coisas estão."
+    "en": "I can speak a little English.",
+    "pt": "Eu falo um pouco de inglês.",
+    "when": "Falar de habilidades, permissões e fazer pedidos."
    },
    "idiom": {
-    "en": "Break a leg",
-    "pt": "Boa sorte (antes de apresentação)",
-    "example": "You have an interview today? Break a leg!"
+    "en": "It's up to you",
+    "pt": "Você que sabe / depende de você",
+    "example": "Pizza or sushi? It's up to you."
    },
    "grammar_tip": {
-    "title": "Home & there is/are",
-    "explanation_pt": "THERE IS + singular, THERE ARE + plural (= 'tem/há').",
+    "title": "Can & can't",
+    "explanation_pt": "CAN + verbo base, igual para todas as pessoas: 'She can swim'.",
     "examples": [
-     "There is a big window in my bedroom.",
-     "There are two chairs next to the table.",
-     "Is there a bathroom here?"
+     "I can speak a little English.",
+     "Can you help me, please?",
+     "She can't drive."
     ]
    },
    "story": {
@@ -66,94 +66,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "There is a big window in my bedroom.",
-    "There are two chairs next to the table.",
-    "Is there a bathroom here?",
-    "The keys are on the table.",
-    "My apartment has three rooms."
+    "I can speak a little English.",
+    "Can you help me, please?",
+    "She can't drive.",
+    "Could you open the window?",
+    "Can I sit here?"
    ],
    "quiz": [
     {
-     "q": "___ two cats in the garden.",
+     "q": "He ___ play the guitar.",
      "o": [
-      "There is",
-      "There are",
-      "Have"
+      "cans",
+      "can",
+      "can to"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "'Embaixo da cama' =",
+     "q": "Pedido mais educado:",
      "o": [
-      "on the bed",
-      "under the bed",
-      "behind the bed"
+      "Can you…?",
+      "Could you…?",
+      "You help?"
      ],
      "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Casa e there is / there are' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Home & there is/are'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Can / can't: habilidades e pedidos' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Can & can't'.",
    "culture_fact": ""
   },
   "intermediate": {
-   "theme": "Revisão: Passado do to be: was / were",
+   "theme": "Revisão: Passado simples: verbos regulares",
    "words": [
     {
-     "en": "party",
-     "pt": "festa",
-     "ipa": "",
-     "example": "The party was really fun.",
-     "example_pt": "A festa foi muito divertida."
-    },
-    {
-     "en": "ago",
-     "pt": "atrás",
+     "en": "worked",
+     "pt": "trabalhou",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "fun",
-     "pt": "divertido",
-     "ipa": "",
-     "example": "The party was really fun.",
-     "example_pt": "A festa foi muito divertida."
-    },
-    {
-     "en": "at home",
-     "pt": "em casa",
+     "en": "finished",
+     "pt": "terminou",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "boring",
-     "pt": "chato",
+     "en": "watched",
+     "pt": "assistiu",
+     "ipa": "",
+     "example": "I watched a movie last night.",
+     "example_pt": "Eu assisti a um filme ontem à noite."
+    },
+    {
+     "en": "played",
+     "pt": "jogou",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "visited",
+     "pt": "visitou",
      "ipa": "",
      "example": "",
      "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "Where were you last night?",
-    "pt": "Onde você estava ontem à noite?",
-    "when": "Falar de onde estava e como foi."
+    "en": "I watched a movie last night.",
+    "pt": "Eu assisti a um filme ontem à noite.",
+    "when": "Contar ações terminadas no passado."
    },
    "idiom": {
-    "en": "Speak of the devil",
-    "pt": "Falando no diabo",
-    "example": "Speak of the devil! We were just talking about you."
+    "en": "Easier said than done",
+    "pt": "Falar é fácil",
+    "example": "Wake up at 5 am every day? Easier said than done."
    },
    "grammar_tip": {
-    "title": "Past of to be",
-    "explanation_pt": "I/he/she/it WAS · you/we/they WERE.",
+    "title": "Past simple: regular verbs",
+    "explanation_pt": "Regulares: +ED (worked, played, studied).",
     "examples": [
-     "Where were you last night?",
-     "I was born in 1995.",
-     "The party was really fun."
+     "I watched a movie last night.",
+     "Did you call your mother?",
+     "We didn't finish the project."
     ]
    },
    "story": {
@@ -162,94 +162,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "Where were you last night?",
-    "I was born in 1995.",
-    "The party was really fun.",
-    "There were a lot of people.",
-    "It wasn't my fault."
+    "I watched a movie last night.",
+    "Did you call your mother?",
+    "We didn't finish the project.",
+    "She started a new job last month.",
+    "I tried, but it didn't work."
    ],
    "quiz": [
     {
-     "q": "They ___ at the beach yesterday.",
+     "q": "___ you work yesterday?",
      "o": [
-      "was",
-      "were",
-      "are"
+      "Do",
+      "Did",
+      "Were"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "'Eu nasci em…' =",
+     "q": "'wanted' termina com som de:",
      "o": [
-      "I born in…",
-      "I was born in…",
-      "I am born in…"
+      "/t/",
+      "/d/",
+      "/ɪd/"
      ],
-     "a": 1,
+     "a": 2,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Passado do to be: was / were' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Past of to be'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Passado simples: verbos regulares' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Past simple: regular verbs'.",
    "culture_fact": ""
   },
   "advanced": {
-   "theme": "Revisão: Inglês profissional: e-mails e reuniões",
+   "theme": "Revisão: Idioms e expressões do dia a dia",
    "words": [
     {
-     "en": "follow up",
-     "pt": "dar seguimento",
+     "en": "under the weather",
+     "pt": "indisposto",
      "ipa": "",
-     "example": "I'm just following up on my last email.",
-     "example_pt": "Estou retomando meu último e-mail."
+     "example": "I'm feeling a bit under the weather.",
+     "example_pt": "Estou um pouco indisposto."
     },
     {
-     "en": "update",
-     "pt": "atualização",
+     "en": "no big deal",
+     "pt": "nada demais",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "feedback",
-     "pt": "retorno",
+     "en": "call it a day",
+     "pt": "encerrar por hoje",
+     "ipa": "",
+     "example": "Let's call it a day.",
+     "example_pt": "Vamos encerrar por hoje."
+    },
+    {
+     "en": "break the ice",
+     "pt": "quebrar o gelo",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "stakeholder",
-     "pt": "parte interessada",
+     "en": "piece of cake",
+     "pt": "moleza",
      "ipa": "",
-     "example": "",
-     "example_pt": ""
-    },
-    {
-     "en": "ASAP",
-     "pt": "o quanto antes",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
+     "example": "The test was a piece of cake.",
+     "example_pt": "A prova foi moleza."
     }
    ],
    "phrase": {
-    "en": "Please find attached the report.",
-    "pt": "Segue em anexo o relatório.",
-    "when": "Escrever e-mails, participar e conduzir reuniões."
+    "en": "The test was a piece of cake.",
+    "pt": "A prova foi moleza.",
+    "when": "Entender e usar as expressões idiomáticas mais frequentes."
    },
    "idiom": {
-    "en": "Hang in there",
-    "pt": "Aguenta firme",
-    "example": "Exams are almost over. Hang in there!"
+    "en": "Piece of cake",
+    "pt": "Moleza",
+    "example": "The test was a piece of cake."
    },
    "grammar_tip": {
-    "title": "Business English",
-    "explanation_pt": "Abrir e-mail: 'I hope this email finds you well' / 'I'm writing to…'.",
+    "title": "Idioms & everyday expressions",
+    "explanation_pt": "Idioms não se traduzem palavra por palavra.",
     "examples": [
-     "Please find attached the report.",
-     "I'm just following up on my last email.",
-     "Could we schedule a call for Thursday?"
+     "The test was a piece of cake.",
+     "I'm feeling a bit under the weather.",
+     "Let's call it a day."
     ]
    },
    "story": {
@@ -258,36 +258,36 @@
     "translation_pt": ""
    },
    "dictation": [
-    "Please find attached the report.",
-    "I'm just following up on my last email.",
-    "Could we schedule a call for Thursday?",
-    "Sorry to interrupt, can I add something?",
-    "Let's circle back to this next week."
+    "The test was a piece of cake.",
+    "I'm feeling a bit under the weather.",
+    "Let's call it a day.",
+    "You'll get the hang of it.",
+    "That phone costs an arm and a leg."
    ],
    "quiz": [
     {
-     "q": "'Segue em anexo' =",
+     "q": "'Piece of cake' =",
      "o": [
-      "Follow attached",
-      "Please find attached",
-      "Attached go"
+      "pedaço de bolo literal",
+      "moleza",
+      "festa"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "'Follow up' significa:",
+     "q": "'Let's call it a day' =",
      "o": [
-      "seguir alguém",
-      "dar seguimento",
-      "subir"
+      "vamos ligar amanhã",
+      "vamos encerrar por hoje",
+      "vamos dar nome ao dia"
      ],
      "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Inglês profissional: e-mails e reuniões' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Business English'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Idioms e expressões do dia a dia' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Idioms & everyday expressions'.",
    "culture_fact": ""
   }
  }

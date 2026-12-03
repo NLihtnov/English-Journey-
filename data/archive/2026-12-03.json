@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-03",
+ "source": "bank",
+ "levels": {
+  "basic": {
+   "theme": "Revisão: Can / can't: habilidades e pedidos",
+   "words": [
+    {
+     "en": "sing",
+     "pt": "cantar",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "well",
+     "pt": "bem",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "play",
+     "pt": "jogar/tocar",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "speak",
+     "pt": "falar",
+     "ipa": "",
+     "example": "I can speak a little English.",
+     "example_pt": "Eu falo um pouco de inglês."
+    },
+    {
+     "en": "close",
+     "pt": "fechar",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "I can speak a little English.",
+    "pt": "Eu falo um pouco de inglês.",
+    "when": "Falar de habilidades, permissões e fazer pedidos."
+   },
+   "idiom": {
+    "en": "It's up to you",
+    "pt": "Você que sabe / depende de você",
+    "example": "Pizza or sushi? It's up to you."
+   },
+   "grammar_tip": {
+    "title": "Can & can't",
+    "explanation_pt": "CAN + verbo base, igual para todas as pessoas: 'She can swim'.",
+    "examples": [
+     "I can speak a little English.",
+     "Can you help me, please?",
+     "She can't drive."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "I can speak a little English.",
+    "Can you help me, please?",
+    "She can't drive.",
+    "Could you open the window?",
+    "Can I sit here?"
+   ],
+   "quiz": [
+    {
+     "q": "He ___ play the guitar.",
+     "o": [
+      "cans",
+      "can",
+      "can to"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "Pedido mais educado:",
+     "o": [
+      "Can you…?",
+      "Could you…?",
+      "You help?"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Can / can't: habilidades e pedidos' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Can & can't'.",
+   "culture_fact": ""
+  },
+  "intermediate": {
+   "theme": "Revisão: Passado simples: verbos regulares",
+   "words": [
+    {
+     "en": "worked",
+     "pt": "trabalhou",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "finished",
+     "pt": "terminou",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "watched",
+     "pt": "assistiu",
+     "ipa": "",
+     "example": "I watched a movie last night.",
+     "example_pt": "Eu assisti a um filme ontem à noite."
+    },
+    {
+     "en": "played",
+     "pt": "jogou",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "visited",
+     "pt": "visitou",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "I watched a movie last night.",
+    "pt": "Eu assisti a um filme ontem à noite.",
+    "when": "Contar ações terminadas no passado."
+   },
+   "idiom": {
+    "en": "Easier said than done",
+    "pt": "Falar é fácil",
+    "example": "Wake up at 5 am every day? Easier said than done."
+   },
+   "grammar_tip": {
+    "title": "Past simple: regular verbs",
+    "explanation_pt": "Regulares: +ED (worked, played, studied).",
+    "examples": [
+     "I watched a movie last night.",
+     "Did you call your mother?",
+     "We didn't finish the project."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "I watched a movie last night.",
+    "Did you call your mother?",
+    "We didn't finish the project.",
+    "She started a new job last month.",
+    "I tried, but it didn't work."
+   ],
+   "quiz": [
+    {
+     "q": "___ you work yesterday?",
+     "o": [
+      "Do",
+      "Did",
+      "Were"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'wanted' termina com som de:",
+     "o": [
+      "/t/",
+      "/d/",
+      "/ɪd/"
+     ],
+     "a": 2,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Passado simples: verbos regulares' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Past simple: regular verbs'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: Idioms e expressões do dia a dia",
+   "words": [
+    {
+     "en": "under the weather",
+     "pt": "indisposto",
+     "ipa": "",
+     "example": "I'm feeling a bit under the weather.",
+     "example_pt": "Estou um pouco indisposto."
+    },
+    {
+     "en": "no big deal",
+     "pt": "nada demais",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "call it a day",
+     "pt": "encerrar por hoje",
+     "ipa": "",
+     "example": "Let's call it a day.",
+     "example_pt": "Vamos encerrar por hoje."
+    },
+    {
+     "en": "break the ice",
+     "pt": "quebrar o gelo",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "piece of cake",
+     "pt": "moleza",
+     "ipa": "",
+     "example": "The test was a piece of cake.",
+     "example_pt": "A prova foi moleza."
+    }
+   ],
+   "phrase": {
+    "en": "The test was a piece of cake.",
+    "pt": "A prova foi moleza.",
+    "when": "Entender e usar as expressões idiomáticas mais frequentes."
+   },
+   "idiom": {
+    "en": "Piece of cake",
+    "pt": "Moleza",
+    "example": "The test was a piece of cake."
+   },
+   "grammar_tip": {
+    "title": "Idioms & everyday expressions",
+    "explanation_pt": "Idioms não se traduzem palavra por palavra.",
+    "examples": [
+     "The test was a piece of cake.",
+     "I'm feeling a bit under the weather.",
+     "Let's call it a day."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "The test was a piece of cake.",
+    "I'm feeling a bit under the weather.",
+    "Let's call it a day.",
+    "You'll get the hang of it.",
+    "That phone costs an arm and a leg."
+   ],
+   "quiz": [
+    {
+     "q": "'Piece of cake' =",
+     "o": [
+      "pedaço de bolo literal",
+      "moleza",
+      "festa"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'Let's call it a day' =",
+     "o": [
+      "vamos ligar amanhã",
+      "vamos encerrar por hoje",
+      "vamos dar nome ao dia"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Idioms e expressões do dia a dia' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Idioms & everyday expressions'.",
+   "culture_fact": ""
+  }
+ }
+}
