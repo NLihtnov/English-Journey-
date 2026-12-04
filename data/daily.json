@@ -1,63 +1,63 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "bank",
  "levels": {
   "basic": {
-   "theme": "Revisão: Can / can't: habilidades e pedidos",
+   "theme": "Revisão: Presente contínuo",
    "words": [
     {
-     "en": "sing",
-     "pt": "cantar",
+     "en": "wait",
+     "pt": "esperar",
+     "ipa": "",
+     "example": "I'm waiting for the bus.",
+     "example_pt": "Estou esperando o ônibus."
+    },
+    {
+     "en": "now",
+     "pt": "agora",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "well",
-     "pt": "bem",
+     "en": "look for",
+     "pt": "procurar",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "play",
-     "pt": "jogar/tocar",
+     "en": "rain",
+     "pt": "chover",
      "ipa": "",
-     "example": "",
-     "example_pt": ""
+     "example": "It's raining a lot today.",
+     "example_pt": "Está chovendo muito hoje."
     },
     {
-     "en": "speak",
-     "pt": "falar",
-     "ipa": "",
-     "example": "I can speak a little English.",
-     "example_pt": "Eu falo um pouco de inglês."
-    },
-    {
-     "en": "close",
-     "pt": "fechar",
+     "en": "wear",
+     "pt": "vestir/usar",
      "ipa": "",
      "example": "",
      "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "I can speak a little English.",
-    "pt": "Eu falo um pouco de inglês.",
-    "when": "Falar de habilidades, permissões e fazer pedidos."
+    "en": "What are you doing? — I'm cooking.",
+    "pt": "O que você está fazendo? — Cozinhando.",
+    "when": "Falar do que está acontecendo agora e planos próximos."
    },
    "idiom": {
-    "en": "It's up to you",
-    "pt": "Você que sabe / depende de você",
-    "example": "Pizza or sushi? It's up to you."
+    "en": "Better late than never",
+    "pt": "Antes tarde do que nunca",
+    "example": "You started English at 40? Better late than never!"
    },
    "grammar_tip": {
-    "title": "Can & can't",
-    "explanation_pt": "CAN + verbo base, igual para todas as pessoas: 'She can swim'.",
+    "title": "Present continuous",
+    "explanation_pt": "am/is/are + verbo-ING: 'I'm studying now'.",
     "examples": [
-     "I can speak a little English.",
-     "Can you help me, please?",
-     "She can't drive."
+     "What are you doing? — I'm cooking.",
+     "It's raining a lot today.",
+     "I'm waiting for the bus."
     ]
    },
    "story": {
@@ -66,94 +66,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "I can speak a little English.",
-    "Can you help me, please?",
-    "She can't drive.",
-    "Could you open the window?",
-    "Can I sit here?"
+    "What are you doing? — I'm cooking.",
+    "It's raining a lot today.",
+    "I'm waiting for the bus.",
+    "She's working from home this week.",
+    "Are you listening to me?"
    ],
    "quiz": [
     {
-     "q": "He ___ play the guitar.",
+     "q": "Look! It ___.",
      "o": [
-      "cans",
-      "can",
-      "can to"
+      "snows",
+      "is snowing",
+      "snow"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "Pedido mais educado:",
+     "q": "Correta:",
      "o": [
-      "Can you…?",
-      "Could you…?",
-      "You help?"
+      "I'm wanting coffee.",
+      "I want coffee.",
+      "I wanting coffee."
      ],
      "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Can / can't: habilidades e pedidos' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Can & can't'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Presente contínuo' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Present continuous'.",
    "culture_fact": ""
   },
   "intermediate": {
-   "theme": "Revisão: Passado simples: verbos regulares",
+   "theme": "Revisão: Passado simples: irregulares",
    "words": [
     {
-     "en": "worked",
-     "pt": "trabalhou",
+     "en": "made",
+     "pt": "fez",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "finished",
-     "pt": "terminou",
+     "en": "saw",
+     "pt": "viu",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "watched",
-     "pt": "assistiu",
-     "ipa": "",
-     "example": "I watched a movie last night.",
-     "example_pt": "Eu assisti a um filme ontem à noite."
-    },
-    {
-     "en": "played",
-     "pt": "jogou",
+     "en": "came",
+     "pt": "veio",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "visited",
-     "pt": "visitou",
+     "en": "had",
+     "pt": "teve/comeu",
      "ipa": "",
-     "example": "",
-     "example_pt": ""
+     "example": "We had dinner at a new restaurant.",
+     "example_pt": "Jantamos num restaurante novo."
+    },
+    {
+     "en": "thought",
+     "pt": "pensou",
+     "ipa": "",
+     "example": "I thought it was easy.",
+     "example_pt": "Eu achei que era fácil."
     }
    ],
    "phrase": {
-    "en": "I watched a movie last night.",
-    "pt": "Eu assisti a um filme ontem à noite.",
-    "when": "Contar ações terminadas no passado."
+    "en": "I went to the beach on Sunday.",
+    "pt": "Fui à praia no domingo.",
+    "when": "Dominar os 30 verbos irregulares mais usados."
    },
    "idiom": {
-    "en": "Easier said than done",
-    "pt": "Falar é fácil",
-    "example": "Wake up at 5 am every day? Easier said than done."
+    "en": "Under the weather",
+    "pt": "Indisposto",
+    "example": "I'm a bit under the weather today."
    },
    "grammar_tip": {
-    "title": "Past simple: regular verbs",
-    "explanation_pt": "Regulares: +ED (worked, played, studied).",
+    "title": "Past simple: irregular verbs",
+    "explanation_pt": "Os mais comuns: go→went, have→had, do→did, make→made, get→got, see→saw, say→said, come→came, take→took, buy→bought.",
     "examples": [
-     "I watched a movie last night.",
-     "Did you call your mother?",
-     "We didn't finish the project."
+     "I went to the beach on Sunday.",
+     "We had dinner at a new restaurant.",
+     "Did you see the game?"
     ]
    },
    "story": {
@@ -162,94 +162,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "I watched a movie last night.",
-    "Did you call your mother?",
-    "We didn't finish the project.",
-    "She started a new job last month.",
-    "I tried, but it didn't work."
+    "I went to the beach on Sunday.",
+    "We had dinner at a new restaurant.",
+    "Did you see the game?",
+    "She bought a new phone.",
+    "I thought it was easy."
    ],
    "quiz": [
     {
-     "q": "___ you work yesterday?",
+     "q": "Passado de 'buy':",
      "o": [
-      "Do",
-      "Did",
-      "Were"
+      "buyed",
+      "bought",
+      "brought"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "'wanted' termina com som de:",
+     "q": "Did she ___ to the party?",
      "o": [
-      "/t/",
-      "/d/",
-      "/ɪd/"
+      "went",
+      "go",
+      "goes"
      ],
-     "a": 2,
+     "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Passado simples: verbos regulares' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Past simple: regular verbs'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Passado simples: irregulares' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Past simple: irregular verbs'.",
    "culture_fact": ""
   },
   "advanced": {
-   "theme": "Revisão: Idioms e expressões do dia a dia",
+   "theme": "Revisão: Collocations e vocabulário acadêmico",
    "words": [
     {
-     "en": "under the weather",
-     "pt": "indisposto",
+     "en": "take a risk",
+     "pt": "correr um risco",
      "ipa": "",
-     "example": "I'm feeling a bit under the weather.",
-     "example_pt": "Estou um pouco indisposto."
+     "example": "Sometimes you have to take a risk.",
+     "example_pt": "Às vezes é preciso correr riscos."
     },
     {
-     "en": "no big deal",
-     "pt": "nada demais",
+     "en": "approach",
+     "pt": "abordagem",
      "ipa": "",
-     "example": "",
-     "example_pt": ""
+     "example": "This approach led to a significant outcome.",
+     "example_pt": "Essa abordagem levou a um resultado significativo."
     },
     {
-     "en": "call it a day",
-     "pt": "encerrar por hoje",
+     "en": "heavy traffic",
+     "pt": "trânsito intenso",
      "ipa": "",
-     "example": "Let's call it a day.",
-     "example_pt": "Vamos encerrar por hoje."
+     "example": "There was heavy traffic on the way.",
+     "example_pt": "Havia trânsito intenso no caminho."
     },
     {
-     "en": "break the ice",
-     "pt": "quebrar o gelo",
+     "en": "outcome",
+     "pt": "resultado",
      "ipa": "",
-     "example": "",
-     "example_pt": ""
+     "example": "This approach led to a significant outcome.",
+     "example_pt": "Essa abordagem levou a um resultado significativo."
     },
     {
-     "en": "piece of cake",
-     "pt": "moleza",
+     "en": "make a decision",
+     "pt": "tomar uma decisão",
      "ipa": "",
-     "example": "The test was a piece of cake.",
-     "example_pt": "A prova foi moleza."
+     "example": "We need to make a decision by Friday.",
+     "example_pt": "Precisamos tomar uma decisão até sexta."
     }
    ],
    "phrase": {
-    "en": "The test was a piece of cake.",
-    "pt": "A prova foi moleza.",
-    "when": "Entender e usar as expressões idiomáticas mais frequentes."
+    "en": "We need to make a decision by Friday.",
+    "pt": "Precisamos tomar uma decisão até sexta.",
+    "when": "Soar natural combinando palavras como nativos."
    },
    "idiom": {
-    "en": "Piece of cake",
-    "pt": "Moleza",
-    "example": "The test was a piece of cake."
+    "en": "Let's call it a day",
+    "pt": "Vamos encerrar por hoje",
+    "example": "We've worked enough. Let's call it a day."
    },
    "grammar_tip": {
-    "title": "Idioms & everyday expressions",
-    "explanation_pt": "Idioms não se traduzem palavra por palavra.",
+    "title": "Collocations & academic vocabulary",
+    "explanation_pt": "Collocations: make a decision, do homework, take a risk, pay attention.",
     "examples": [
-     "The test was a piece of cake.",
-     "I'm feeling a bit under the weather.",
-     "Let's call it a day."
+     "We need to make a decision by Friday.",
+     "Sometimes you have to take a risk.",
+     "There was heavy traffic on the way."
     ]
    },
    "story": {
@@ -258,36 +258,36 @@
     "translation_pt": ""
    },
    "dictation": [
-    "The test was a piece of cake.",
-    "I'm feeling a bit under the weather.",
-    "Let's call it a day.",
-    "You'll get the hang of it.",
-    "That phone costs an arm and a leg."
+    "We need to make a decision by Friday.",
+    "Sometimes you have to take a risk.",
+    "There was heavy traffic on the way.",
+    "This approach led to a significant outcome.",
+    "The campaign aims to raise awareness."
    ],
    "quiz": [
     {
-     "q": "'Piece of cake' =",
+     "q": "Collocation correta:",
      "o": [
-      "pedaço de bolo literal",
-      "moleza",
-      "festa"
+      "do a decision",
+      "make a decision",
+      "take a decision of"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "'Let's call it a day' =",
+     "q": "Collocation correta:",
      "o": [
-      "vamos ligar amanhã",
-      "vamos encerrar por hoje",
-      "vamos dar nome ao dia"
+      "strong rain",
+      "heavy rain",
+      "big rain"
      ],
      "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Idioms e expressões do dia a dia' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Idioms & everyday expressions'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Collocations e vocabulário acadêmico' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Collocations & academic vocabulary'.",
    "culture_fact": ""
   }
  }

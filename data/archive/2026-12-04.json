@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-04",
+ "source": "bank",
+ "levels": {
+  "basic": {
+   "theme": "Revisão: Presente contínuo",
+   "words": [
+    {
+     "en": "wait",
+     "pt": "esperar",
+     "ipa": "",
+     "example": "I'm waiting for the bus.",
+     "example_pt": "Estou esperando o ônibus."
+    },
+    {
+     "en": "now",
+     "pt": "agora",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "look for",
+     "pt": "procurar",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "rain",
+     "pt": "chover",
+     "ipa": "",
+     "example": "It's raining a lot today.",
+     "example_pt": "Está chovendo muito hoje."
+    },
+    {
+     "en": "wear",
+     "pt": "vestir/usar",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "What are you doing? — I'm cooking.",
+    "pt": "O que você está fazendo? — Cozinhando.",
+    "when": "Falar do que está acontecendo agora e planos próximos."
+   },
+   "idiom": {
+    "en": "Better late than never",
+    "pt": "Antes tarde do que nunca",
+    "example": "You started English at 40? Better late than never!"
+   },
+   "grammar_tip": {
+    "title": "Present continuous",
+    "explanation_pt": "am/is/are + verbo-ING: 'I'm studying now'.",
+    "examples": [
+     "What are you doing? — I'm cooking.",
+     "It's raining a lot today.",
+     "I'm waiting for the bus."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "What are you doing? — I'm cooking.",
+    "It's raining a lot today.",
+    "I'm waiting for the bus.",
+    "She's working from home this week.",
+    "Are you listening to me?"
+   ],
+   "quiz": [
+    {
+     "q": "Look! It ___.",
+     "o": [
+      "snows",
+      "is snowing",
+      "snow"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "Correta:",
+     "o": [
+      "I'm wanting coffee.",
+      "I want coffee.",
+      "I wanting coffee."
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Presente contínuo' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Present continuous'.",
+   "culture_fact": ""
+  },
+  "intermediate": {
+   "theme": "Revisão: Passado simples: irregulares",
+   "words": [
+    {
+     "en": "made",
+     "pt": "fez",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "saw",
+     "pt": "viu",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "came",
+     "pt": "veio",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "had",
+     "pt": "teve/comeu",
+     "ipa": "",
+     "example": "We had dinner at a new restaurant.",
+     "example_pt": "Jantamos num restaurante novo."
+    },
+    {
+     "en": "thought",
+     "pt": "pensou",
+     "ipa": "",
+     "example": "I thought it was easy.",
+     "example_pt": "Eu achei que era fácil."
+    }
+   ],
+   "phrase": {
+    "en": "I went to the beach on Sunday.",
+    "pt": "Fui à praia no domingo.",
+    "when": "Dominar os 30 verbos irregulares mais usados."
+   },
+   "idiom": {
+    "en": "Under the weather",
+    "pt": "Indisposto",
+    "example": "I'm a bit under the weather today."
+   },
+   "grammar_tip": {
+    "title": "Past simple: irregular verbs",
+    "explanation_pt": "Os mais comuns: go→went, have→had, do→did, make→made, get→got, see→saw, say→said, come→came, take→took, buy→bought.",
+    "examples": [
+     "I went to the beach on Sunday.",
+     "We had dinner at a new restaurant.",
+     "Did you see the game?"
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "I went to the beach on Sunday.",
+    "We had dinner at a new restaurant.",
+    "Did you see the game?",
+    "She bought a new phone.",
+    "I thought it was easy."
+   ],
+   "quiz": [
+    {
+     "q": "Passado de 'buy':",
+     "o": [
+      "buyed",
+      "bought",
+      "brought"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "Did she ___ to the party?",
+     "o": [
+      "went",
+      "go",
+      "goes"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Passado simples: irregulares' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Past simple: irregular verbs'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: Collocations e vocabulário acadêmico",
+   "words": [
+    {
+     "en": "take a risk",
+     "pt": "correr um risco",
+     "ipa": "",
+     "example": "Sometimes you have to take a risk.",
+     "example_pt": "Às vezes é preciso correr riscos."
+    },
+    {
+     "en": "approach",
+     "pt": "abordagem",
+     "ipa": "",
+     "example": "This approach led to a significant outcome.",
+     "example_pt": "Essa abordagem levou a um resultado significativo."
+    },
+    {
+     "en": "heavy traffic",
+     "pt": "trânsito intenso",
+     "ipa": "",
+     "example": "There was heavy traffic on the way.",
+     "example_pt": "Havia trânsito intenso no caminho."
+    },
+    {
+     "en": "outcome",
+     "pt": "resultado",
+     "ipa": "",
+     "example": "This approach led to a significant outcome.",
+     "example_pt": "Essa abordagem levou a um resultado significativo."
+    },
+    {
+     "en": "make a decision",
+     "pt": "tomar uma decisão",
+     "ipa": "",
+     "example": "We need to make a decision by Friday.",
+     "example_pt": "Precisamos tomar uma decisão até sexta."
+    }
+   ],
+   "phrase": {
+    "en": "We need to make a decision by Friday.",
+    "pt": "Precisamos tomar uma decisão até sexta.",
+    "when": "Soar natural combinando palavras como nativos."
+   },
+   "idiom": {
+    "en": "Let's call it a day",
+    "pt": "Vamos encerrar por hoje",
+    "example": "We've worked enough. Let's call it a day."
+   },
+   "grammar_tip": {
+    "title": "Collocations & academic vocabulary",
+    "explanation_pt": "Collocations: make a decision, do homework, take a risk, pay attention.",
+    "examples": [
+     "We need to make a decision by Friday.",
+     "Sometimes you have to take a risk.",
+     "There was heavy traffic on the way."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "We need to make a decision by Friday.",
+    "Sometimes you have to take a risk.",
+    "There was heavy traffic on the way.",
+    "This approach led to a significant outcome.",
+    "The campaign aims to raise awareness."
+   ],
+   "quiz": [
+    {
+     "q": "Collocation correta:",
+     "o": [
+      "do a decision",
+      "make a decision",
+      "take a decision of"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "Collocation correta:",
+     "o": [
+      "strong rain",
+      "heavy rain",
+      "big rain"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Collocations e vocabulário acadêmico' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Collocations & academic vocabulary'.",
+   "culture_fact": ""
+  }
+ }
+}
