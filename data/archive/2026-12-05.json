@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-05",
+ "source": "bank",
+ "levels": {
+  "basic": {
+   "theme": "Revisão: Cidade e direções",
+   "words": [
+    {
+     "en": "turn right",
+     "pt": "vire à direita",
+     "ipa": "",
+     "example": "Go straight and turn left at the corner.",
+     "example_pt": "Siga reto e vire à esquerda na esquina."
+    },
+    {
+     "en": "street",
+     "pt": "rua",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "pharmacy",
+     "pt": "farmácia",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "go straight",
+     "pt": "siga reto",
+     "ipa": "",
+     "example": "Go straight and turn left at the corner.",
+     "example_pt": "Siga reto e vire à esquerda na esquina."
+    },
+    {
+     "en": "station",
+     "pt": "estação",
+     "ipa": "",
+     "example": "Excuse me, how do I get to the station?",
+     "example_pt": "Com licença, como chego à estação?"
+    }
+   ],
+   "phrase": {
+    "en": "Excuse me, how do I get to the station?",
+    "pt": "Com licença, como chego à estação?",
+    "when": "Perguntar e dar direções, nomear lugares."
+   },
+   "idiom": {
+    "en": "Hang in there",
+    "pt": "Aguenta firme",
+    "example": "Exams are almost over. Hang in there!"
+   },
+   "grammar_tip": {
+    "title": "Places & directions",
+    "explanation_pt": "Imperativo para direções: 'Turn left', 'Go straight', 'Take the second right'.",
+    "examples": [
+     "Excuse me, how do I get to the station?",
+     "Go straight and turn left at the corner.",
+     "Is it far from here?"
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "Excuse me, how do I get to the station?",
+    "Go straight and turn left at the corner.",
+    "Is it far from here?",
+    "It's next to the bank.",
+    "It's a ten-minute walk."
+   ],
+   "quiz": [
+    {
+     "q": "'Vire à direita' =",
+     "o": [
+      "Turn right",
+      "Go right",
+      "Return right"
+     ],
+     "a": 0,
+     "explain": ""
+    },
+    {
+     "q": "'São 5 minutos a pé' =",
+     "o": [
+      "It's five minutes of foot.",
+      "It's a five-minute walk.",
+      "It's five walk."
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Cidade e direções' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Places & directions'.",
+   "culture_fact": ""
+  },
+  "intermediate": {
+   "theme": "Revisão: Futuro: going to e will",
+   "words": [
+    {
+     "en": "probably",
+     "pt": "provavelmente",
+     "ipa": "",
+     "example": "It will probably rain tomorrow.",
+     "example_pt": "Provavelmente vai chover amanhã."
+    },
+    {
+     "en": "travel",
+     "pt": "viajar",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "next year",
+     "pt": "ano que vem",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "promise",
+     "pt": "prometer",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "maybe",
+     "pt": "talvez",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "I'm going to learn English this year.",
+    "pt": "Vou aprender inglês este ano.",
+    "when": "Falar de planos, previsões e decisões na hora."
+   },
+   "idiom": {
+    "en": "Get the hang of it",
+    "pt": "Pegar o jeito",
+    "example": "Driving is hard at first, but you'll get the hang of it."
+   },
+   "grammar_tip": {
+    "title": "Future: going to & will",
+    "explanation_pt": "GOING TO = plano já decidido: 'I'm going to travel in July'.",
+    "examples": [
+     "I'm going to learn English this year.",
+     "I'll call you later.",
+     "It will probably rain tomorrow."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "I'm going to learn English this year.",
+    "I'll call you later.",
+    "It will probably rain tomorrow.",
+    "What are you going to do this weekend?",
+    "Don't worry, I won't forget."
+   ],
+   "quiz": [
+    {
+     "q": "O telefone tocou. 'Eu atendo!' =",
+     "o": [
+      "I'm going to get it!",
+      "I'll get it!",
+      "I get it!"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'Gonna' significa:",
+     "o": [
+      "going to",
+      "got to",
+      "want to"
+     ],
+     "a": 0,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Futuro: going to e will' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Future: going to & will'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: Inversão, ênfase e estilo",
+   "words": [
+    {
+     "en": "indeed",
+     "pt": "de fato",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "it was … who",
+     "pt": "foi … quem",
+     "ipa": "",
+     "example": "Not only is it cheap, but it's also fast.",
+     "example_pt": "Não só é barato, como também é rápido."
+    },
+    {
+     "en": "never have I",
+     "pt": "nunca eu",
+     "ipa": "",
+     "example": "Never have I seen such a beautiful place.",
+     "example_pt": "Nunca vi um lugar tão bonito."
+    },
+    {
+     "en": "no sooner",
+     "pt": "mal… quando",
+     "ipa": "",
+     "example": "Not only is it cheap, but it's also fast.",
+     "example_pt": "Não só é barato, como também é rápido."
+    },
+    {
+     "en": "what I mean is",
+     "pt": "o que quero dizer é",
+     "ipa": "",
+     "example": "What I really need is a vacation.",
+     "example_pt": "O que eu realmente preciso é de férias."
+    }
+   ],
+   "phrase": {
+    "en": "Never have I seen such a beautiful place.",
+    "pt": "Nunca vi um lugar tão bonito.",
+    "when": "Usar estruturas avançadas para dar ênfase e variar o estilo."
+   },
+   "idiom": {
+    "en": "I'm all ears",
+    "pt": "Sou todo ouvidos",
+    "example": "Tell me what happened. I'm all ears."
+   },
+   "grammar_tip": {
+    "title": "Inversion, emphasis & style",
+    "explanation_pt": "Inversão negativa: 'Never have I seen…', 'Not only… but also…', 'Rarely do we…'.",
+    "examples": [
+     "Never have I seen such a beautiful place.",
+     "Not only is it cheap, but it's also fast.",
+     "What I really need is a vacation."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "Never have I seen such a beautiful place.",
+    "Not only is it cheap, but it's also fast.",
+    "What I really need is a vacation.",
+    "It was my mother who taught me to cook.",
+    "I do appreciate your help."
+   ],
+   "quiz": [
+    {
+     "q": "Never ___ such a mess.",
+     "o": [
+      "I have seen",
+      "have I seen",
+      "I saw"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'Foi ela quem ligou' =",
+     "o": [
+      "It was her who called.",
+      "Was she called.",
+      "She was who called."
+     ],
+     "a": 0,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Inversão, ênfase e estilo' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Inversion, emphasis & style'.",
+   "culture_fact": ""
+  }
+ }
+}

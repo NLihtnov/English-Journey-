@@ -1,63 +1,63 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "bank",
  "levels": {
   "basic": {
-   "theme": "Revisão: Presente contínuo",
+   "theme": "Revisão: Cidade e direções",
    "words": [
     {
-     "en": "wait",
-     "pt": "esperar",
+     "en": "turn right",
+     "pt": "vire à direita",
      "ipa": "",
-     "example": "I'm waiting for the bus.",
-     "example_pt": "Estou esperando o ônibus."
+     "example": "Go straight and turn left at the corner.",
+     "example_pt": "Siga reto e vire à esquerda na esquina."
     },
     {
-     "en": "now",
-     "pt": "agora",
+     "en": "street",
+     "pt": "rua",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "look for",
-     "pt": "procurar",
+     "en": "pharmacy",
+     "pt": "farmácia",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "rain",
-     "pt": "chover",
+     "en": "go straight",
+     "pt": "siga reto",
      "ipa": "",
-     "example": "It's raining a lot today.",
-     "example_pt": "Está chovendo muito hoje."
+     "example": "Go straight and turn left at the corner.",
+     "example_pt": "Siga reto e vire à esquerda na esquina."
     },
     {
-     "en": "wear",
-     "pt": "vestir/usar",
+     "en": "station",
+     "pt": "estação",
      "ipa": "",
-     "example": "",
-     "example_pt": ""
+     "example": "Excuse me, how do I get to the station?",
+     "example_pt": "Com licença, como chego à estação?"
     }
    ],
    "phrase": {
-    "en": "What are you doing? — I'm cooking.",
-    "pt": "O que você está fazendo? — Cozinhando.",
-    "when": "Falar do que está acontecendo agora e planos próximos."
+    "en": "Excuse me, how do I get to the station?",
+    "pt": "Com licença, como chego à estação?",
+    "when": "Perguntar e dar direções, nomear lugares."
    },
    "idiom": {
-    "en": "Better late than never",
-    "pt": "Antes tarde do que nunca",
-    "example": "You started English at 40? Better late than never!"
+    "en": "Hang in there",
+    "pt": "Aguenta firme",
+    "example": "Exams are almost over. Hang in there!"
    },
    "grammar_tip": {
-    "title": "Present continuous",
-    "explanation_pt": "am/is/are + verbo-ING: 'I'm studying now'.",
+    "title": "Places & directions",
+    "explanation_pt": "Imperativo para direções: 'Turn left', 'Go straight', 'Take the second right'.",
     "examples": [
-     "What are you doing? — I'm cooking.",
-     "It's raining a lot today.",
-     "I'm waiting for the bus."
+     "Excuse me, how do I get to the station?",
+     "Go straight and turn left at the corner.",
+     "Is it far from here?"
     ]
    },
    "story": {
@@ -66,94 +66,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "What are you doing? — I'm cooking.",
-    "It's raining a lot today.",
-    "I'm waiting for the bus.",
-    "She's working from home this week.",
-    "Are you listening to me?"
+    "Excuse me, how do I get to the station?",
+    "Go straight and turn left at the corner.",
+    "Is it far from here?",
+    "It's next to the bank.",
+    "It's a ten-minute walk."
    ],
    "quiz": [
     {
-     "q": "Look! It ___.",
+     "q": "'Vire à direita' =",
      "o": [
-      "snows",
-      "is snowing",
-      "snow"
+      "Turn right",
+      "Go right",
+      "Return right"
      ],
-     "a": 1,
+     "a": 0,
      "explain": ""
     },
     {
-     "q": "Correta:",
+     "q": "'São 5 minutos a pé' =",
      "o": [
-      "I'm wanting coffee.",
-      "I want coffee.",
-      "I wanting coffee."
+      "It's five minutes of foot.",
+      "It's a five-minute walk.",
+      "It's five walk."
      ],
      "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Presente contínuo' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Present continuous'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Cidade e direções' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Places & directions'.",
    "culture_fact": ""
   },
   "intermediate": {
-   "theme": "Revisão: Passado simples: irregulares",
+   "theme": "Revisão: Futuro: going to e will",
    "words": [
     {
-     "en": "made",
-     "pt": "fez",
+     "en": "probably",
+     "pt": "provavelmente",
+     "ipa": "",
+     "example": "It will probably rain tomorrow.",
+     "example_pt": "Provavelmente vai chover amanhã."
+    },
+    {
+     "en": "travel",
+     "pt": "viajar",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "saw",
-     "pt": "viu",
+     "en": "next year",
+     "pt": "ano que vem",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "came",
-     "pt": "veio",
+     "en": "promise",
+     "pt": "prometer",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "had",
-     "pt": "teve/comeu",
+     "en": "maybe",
+     "pt": "talvez",
      "ipa": "",
-     "example": "We had dinner at a new restaurant.",
-     "example_pt": "Jantamos num restaurante novo."
-    },
-    {
-     "en": "thought",
-     "pt": "pensou",
-     "ipa": "",
-     "example": "I thought it was easy.",
-     "example_pt": "Eu achei que era fácil."
+     "example": "",
+     "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "I went to the beach on Sunday.",
-    "pt": "Fui à praia no domingo.",
-    "when": "Dominar os 30 verbos irregulares mais usados."
+    "en": "I'm going to learn English this year.",
+    "pt": "Vou aprender inglês este ano.",
+    "when": "Falar de planos, previsões e decisões na hora."
    },
    "idiom": {
-    "en": "Under the weather",
-    "pt": "Indisposto",
-    "example": "I'm a bit under the weather today."
+    "en": "Get the hang of it",
+    "pt": "Pegar o jeito",
+    "example": "Driving is hard at first, but you'll get the hang of it."
    },
    "grammar_tip": {
-    "title": "Past simple: irregular verbs",
-    "explanation_pt": "Os mais comuns: go→went, have→had, do→did, make→made, get→got, see→saw, say→said, come→came, take→took, buy→bought.",
+    "title": "Future: going to & will",
+    "explanation_pt": "GOING TO = plano já decidido: 'I'm going to travel in July'.",
     "examples": [
-     "I went to the beach on Sunday.",
-     "We had dinner at a new restaurant.",
-     "Did you see the game?"
+     "I'm going to learn English this year.",
+     "I'll call you later.",
+     "It will probably rain tomorrow."
     ]
    },
    "story": {
@@ -162,94 +162,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "I went to the beach on Sunday.",
-    "We had dinner at a new restaurant.",
-    "Did you see the game?",
-    "She bought a new phone.",
-    "I thought it was easy."
+    "I'm going to learn English this year.",
+    "I'll call you later.",
+    "It will probably rain tomorrow.",
+    "What are you going to do this weekend?",
+    "Don't worry, I won't forget."
    ],
    "quiz": [
     {
-     "q": "Passado de 'buy':",
+     "q": "O telefone tocou. 'Eu atendo!' =",
      "o": [
-      "buyed",
-      "bought",
-      "brought"
+      "I'm going to get it!",
+      "I'll get it!",
+      "I get it!"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "Did she ___ to the party?",
+     "q": "'Gonna' significa:",
      "o": [
-      "went",
-      "go",
-      "goes"
+      "going to",
+      "got to",
+      "want to"
      ],
-     "a": 1,
+     "a": 0,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Passado simples: irregulares' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Past simple: irregular verbs'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Futuro: going to e will' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Future: going to & will'.",
    "culture_fact": ""
   },
   "advanced": {
-   "theme": "Revisão: Collocations e vocabulário acadêmico",
+   "theme": "Revisão: Inversão, ênfase e estilo",
    "words": [
     {
-     "en": "take a risk",
-     "pt": "correr um risco",
+     "en": "indeed",
+     "pt": "de fato",
      "ipa": "",
-     "example": "Sometimes you have to take a risk.",
-     "example_pt": "Às vezes é preciso correr riscos."
+     "example": "",
+     "example_pt": ""
     },
     {
-     "en": "approach",
-     "pt": "abordagem",
+     "en": "it was … who",
+     "pt": "foi … quem",
      "ipa": "",
-     "example": "This approach led to a significant outcome.",
-     "example_pt": "Essa abordagem levou a um resultado significativo."
+     "example": "Not only is it cheap, but it's also fast.",
+     "example_pt": "Não só é barato, como também é rápido."
     },
     {
-     "en": "heavy traffic",
-     "pt": "trânsito intenso",
+     "en": "never have I",
+     "pt": "nunca eu",
      "ipa": "",
-     "example": "There was heavy traffic on the way.",
-     "example_pt": "Havia trânsito intenso no caminho."
+     "example": "Never have I seen such a beautiful place.",
+     "example_pt": "Nunca vi um lugar tão bonito."
     },
     {
-     "en": "outcome",
-     "pt": "resultado",
+     "en": "no sooner",
+     "pt": "mal… quando",
      "ipa": "",
-     "example": "This approach led to a significant outcome.",
-     "example_pt": "Essa abordagem levou a um resultado significativo."
+     "example": "Not only is it cheap, but it's also fast.",
+     "example_pt": "Não só é barato, como também é rápido."
     },
     {
-     "en": "make a decision",
-     "pt": "tomar uma decisão",
+     "en": "what I mean is",
+     "pt": "o que quero dizer é",
      "ipa": "",
-     "example": "We need to make a decision by Friday.",
-     "example_pt": "Precisamos tomar uma decisão até sexta."
+     "example": "What I really need is a vacation.",
+     "example_pt": "O que eu realmente preciso é de férias."
     }
    ],
    "phrase": {
-    "en": "We need to make a decision by Friday.",
-    "pt": "Precisamos tomar uma decisão até sexta.",
-    "when": "Soar natural combinando palavras como nativos."
+    "en": "Never have I seen such a beautiful place.",
+    "pt": "Nunca vi um lugar tão bonito.",
+    "when": "Usar estruturas avançadas para dar ênfase e variar o estilo."
    },
    "idiom": {
-    "en": "Let's call it a day",
-    "pt": "Vamos encerrar por hoje",
-    "example": "We've worked enough. Let's call it a day."
+    "en": "I'm all ears",
+    "pt": "Sou todo ouvidos",
+    "example": "Tell me what happened. I'm all ears."
    },
    "grammar_tip": {
-    "title": "Collocations & academic vocabulary",
-    "explanation_pt": "Collocations: make a decision, do homework, take a risk, pay attention.",
+    "title": "Inversion, emphasis & style",
+    "explanation_pt": "Inversão negativa: 'Never have I seen…', 'Not only… but also…', 'Rarely do we…'.",
     "examples": [
-     "We need to make a decision by Friday.",
-     "Sometimes you have to take a risk.",
-     "There was heavy traffic on the way."
+     "Never have I seen such a beautiful place.",
+     "Not only is it cheap, but it's also fast.",
+     "What I really need is a vacation."
     ]
    },
    "story": {
@@ -258,36 +258,36 @@
     "translation_pt": ""
    },
    "dictation": [
-    "We need to make a decision by Friday.",
-    "Sometimes you have to take a risk.",
-    "There was heavy traffic on the way.",
-    "This approach led to a significant outcome.",
-    "The campaign aims to raise awareness."
+    "Never have I seen such a beautiful place.",
+    "Not only is it cheap, but it's also fast.",
+    "What I really need is a vacation.",
+    "It was my mother who taught me to cook.",
+    "I do appreciate your help."
    ],
    "quiz": [
     {
-     "q": "Collocation correta:",
+     "q": "Never ___ such a mess.",
      "o": [
-      "do a decision",
-      "make a decision",
-      "take a decision of"
+      "I have seen",
+      "have I seen",
+      "I saw"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "Collocation correta:",
+     "q": "'Foi ela quem ligou' =",
      "o": [
-      "strong rain",
-      "heavy rain",
-      "big rain"
+      "It was her who called.",
+      "Was she called.",
+      "She was who called."
      ],
-     "a": 1,
+     "a": 0,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Collocations e vocabulário acadêmico' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Collocations & academic vocabulary'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Inversão, ênfase e estilo' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Inversion, emphasis & style'.",
    "culture_fact": ""
   }
  }
