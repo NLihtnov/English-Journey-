@@ -1,63 +1,63 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "source": "bank",
  "levels": {
   "basic": {
-   "theme": "Revisão: Cidade e direções",
+   "theme": "Revisão: Sons do inglês e alfabeto",
    "words": [
     {
-     "en": "turn right",
-     "pt": "vire à direita",
+     "en": "spell",
+     "pt": "soletrar",
      "ipa": "",
-     "example": "Go straight and turn left at the corner.",
-     "example_pt": "Siga reto e vire à esquerda na esquina."
+     "example": "How do you spell your name?",
+     "example_pt": "Como se soletra o seu nome?"
     },
     {
-     "en": "street",
-     "pt": "rua",
+     "en": "letter",
+     "pt": "letra",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "pharmacy",
-     "pt": "farmácia",
+     "en": "repeat",
+     "pt": "repetir",
+     "ipa": "",
+     "example": "Can you repeat, please?",
+     "example_pt": "Pode repetir, por favor?"
+    },
+    {
+     "en": "again",
+     "pt": "de novo",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "go straight",
-     "pt": "siga reto",
+     "en": "slowly",
+     "pt": "devagar",
      "ipa": "",
-     "example": "Go straight and turn left at the corner.",
-     "example_pt": "Siga reto e vire à esquerda na esquina."
-    },
-    {
-     "en": "station",
-     "pt": "estação",
-     "ipa": "",
-     "example": "Excuse me, how do I get to the station?",
-     "example_pt": "Com licença, como chego à estação?"
+     "example": "Can you speak slowly?",
+     "example_pt": "Você pode falar devagar?"
     }
    ],
    "phrase": {
-    "en": "Excuse me, how do I get to the station?",
-    "pt": "Com licença, como chego à estação?",
-    "when": "Perguntar e dar direções, nomear lugares."
+    "en": "How do you spell your name?",
+    "pt": "Como se soletra o seu nome?",
+    "when": "Reconhecer o alfabeto, soletrar seu nome e perceber os sons que não existem em português (TH, R, vogais curtas/longas)."
    },
    "idiom": {
-    "en": "Hang in there",
-    "pt": "Aguenta firme",
-    "example": "Exams are almost over. Hang in there!"
+    "en": "Piece of cake",
+    "pt": "Moleza",
+    "example": "The test was a piece of cake."
    },
    "grammar_tip": {
-    "title": "Places & directions",
-    "explanation_pt": "Imperativo para direções: 'Turn left', 'Go straight', 'Take the second right'.",
+    "title": "Sounds & the alphabet",
+    "explanation_pt": "O alfabeto em inglês tem 26 letras, mas cerca de 44 sons.",
     "examples": [
-     "Excuse me, how do I get to the station?",
-     "Go straight and turn left at the corner.",
-     "Is it far from here?"
+     "How do you spell your name?",
+     "Can you repeat, please?",
+     "Can you speak slowly?"
     ]
    },
    "story": {
@@ -66,94 +66,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "Excuse me, how do I get to the station?",
-    "Go straight and turn left at the corner.",
-    "Is it far from here?",
-    "It's next to the bank.",
-    "It's a ten-minute walk."
+    "How do you spell your name?",
+    "Can you repeat, please?",
+    "Can you speak slowly?",
+    "What does this word mean?",
+    "I don't understand."
    ],
    "quiz": [
     {
-     "q": "'Vire à direita' =",
+     "q": "Como se pergunta 'Como se soletra?'",
      "o": [
-      "Turn right",
-      "Go right",
-      "Return right"
+      "How do you spell it?",
+      "How you write it?",
+      "What is spell?"
      ],
      "a": 0,
      "explain": ""
     },
     {
-     "q": "'São 5 minutos a pé' =",
+     "q": "Qual palavra tem o som TH?",
      "o": [
-      "It's five minutes of foot.",
-      "It's a five-minute walk.",
-      "It's five walk."
+      "think",
+      "tank",
+      "sink"
      ],
-     "a": 1,
+     "a": 0,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Cidade e direções' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Places & directions'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Sons do inglês e alfabeto' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Sounds & the alphabet'.",
    "culture_fact": ""
   },
   "intermediate": {
-   "theme": "Revisão: Futuro: going to e will",
+   "theme": "Revisão: Comparativos e superlativos",
    "words": [
     {
-     "en": "probably",
-     "pt": "provavelmente",
+     "en": "bigger",
+     "pt": "maior",
      "ipa": "",
-     "example": "It will probably rain tomorrow.",
-     "example_pt": "Provavelmente vai chover amanhã."
+     "example": "São Paulo is bigger than Rio.",
+     "example_pt": "São Paulo é maior que o Rio."
     },
     {
-     "en": "travel",
-     "pt": "viajar",
+     "en": "the best",
+     "pt": "o melhor",
+     "ipa": "",
+     "example": "This is the best pizza in town.",
+     "example_pt": "Esta é a melhor pizza da cidade."
+    },
+    {
+     "en": "than",
+     "pt": "do que",
+     "ipa": "",
+     "example": "São Paulo is bigger than Rio.",
+     "example_pt": "São Paulo é maior que o Rio."
+    },
+    {
+     "en": "beautiful",
+     "pt": "bonito",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "next year",
-     "pt": "ano que vem",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
-    },
-    {
-     "en": "promise",
-     "pt": "prometer",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
-    },
-    {
-     "en": "maybe",
-     "pt": "talvez",
+     "en": "better",
+     "pt": "melhor",
      "ipa": "",
      "example": "",
      "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "I'm going to learn English this year.",
-    "pt": "Vou aprender inglês este ano.",
-    "when": "Falar de planos, previsões e decisões na hora."
+    "en": "São Paulo is bigger than Rio.",
+    "pt": "São Paulo é maior que o Rio.",
+    "when": "Comparar pessoas, lugares e coisas."
    },
    "idiom": {
-    "en": "Get the hang of it",
-    "pt": "Pegar o jeito",
-    "example": "Driving is hard at first, but you'll get the hang of it."
+    "en": "On the same page",
+    "pt": "Na mesma página",
+    "example": "Let's talk to make sure we're on the same page."
    },
    "grammar_tip": {
-    "title": "Future: going to & will",
-    "explanation_pt": "GOING TO = plano já decidido: 'I'm going to travel in July'.",
+    "title": "Comparatives & superlatives",
+    "explanation_pt": "Curtos: +ER / the +EST (cheap → cheaper → the cheapest).",
     "examples": [
-     "I'm going to learn English this year.",
-     "I'll call you later.",
-     "It will probably rain tomorrow."
+     "São Paulo is bigger than Rio.",
+     "This is the best pizza in town.",
+     "English is easier than I thought."
     ]
    },
    "story": {
@@ -162,94 +162,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "I'm going to learn English this year.",
-    "I'll call you later.",
-    "It will probably rain tomorrow.",
-    "What are you going to do this weekend?",
-    "Don't worry, I won't forget."
+    "São Paulo is bigger than Rio.",
+    "This is the best pizza in town.",
+    "English is easier than I thought.",
+    "It's not as expensive as you think.",
+    "Today is worse than yesterday."
    ],
    "quiz": [
     {
-     "q": "O telefone tocou. 'Eu atendo!' =",
+     "q": "This car is ___ than mine.",
      "o": [
-      "I'm going to get it!",
-      "I'll get it!",
-      "I get it!"
+      "more fast",
+      "faster",
+      "fastest"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "'Gonna' significa:",
+     "q": "good → better → ___",
      "o": [
-      "going to",
-      "got to",
-      "want to"
+      "the goodest",
+      "the best",
+      "the better"
      ],
-     "a": 0,
+     "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Futuro: going to e will' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Future: going to & will'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Comparativos e superlativos' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Comparatives & superlatives'.",
    "culture_fact": ""
   },
   "advanced": {
-   "theme": "Revisão: Inversão, ênfase e estilo",
+   "theme": "Revisão: Sotaques e compreensão nativa",
    "words": [
     {
-     "en": "indeed",
-     "pt": "de fato",
+     "en": "cheers",
+     "pt": "valeu (UK)",
      "ipa": "",
-     "example": "",
-     "example_pt": ""
+     "example": "Cheers, mate!",
+     "example_pt": "Valeu, amigo!"
     },
     {
-     "en": "it was … who",
-     "pt": "foi … quem",
+     "en": "y'know",
+     "pt": "sabe (marcador)",
      "ipa": "",
-     "example": "Not only is it cheap, but it's also fast.",
-     "example_pt": "Não só é barato, como também é rápido."
+     "example": "It's, like, really far, y'know?",
+     "example_pt": "É, tipo, muito longe, sabe?"
     },
     {
-     "en": "never have I",
-     "pt": "nunca eu",
+     "en": "accent",
+     "pt": "sotaque",
      "ipa": "",
-     "example": "Never have I seen such a beautiful place.",
-     "example_pt": "Nunca vi um lugar tão bonito."
+     "example": "Where are you from? I can't place your accent.",
+     "example_pt": "De onde você é? Não consigo identificar seu sotaque."
     },
     {
-     "en": "no sooner",
-     "pt": "mal… quando",
+     "en": "lift",
+     "pt": "elevador (UK)",
      "ipa": "",
-     "example": "Not only is it cheap, but it's also fast.",
-     "example_pt": "Não só é barato, como também é rápido."
+     "example": "Let's take the lift.",
+     "example_pt": "Vamos pegar o elevador."
     },
     {
-     "en": "what I mean is",
-     "pt": "o que quero dizer é",
+     "en": "mate",
+     "pt": "amigo (UK/AU)",
      "ipa": "",
-     "example": "What I really need is a vacation.",
-     "example_pt": "O que eu realmente preciso é de férias."
+     "example": "Cheers, mate!",
+     "example_pt": "Valeu, amigo!"
     }
    ],
    "phrase": {
-    "en": "Never have I seen such a beautiful place.",
-    "pt": "Nunca vi um lugar tão bonito.",
-    "when": "Usar estruturas avançadas para dar ênfase e variar o estilo."
+    "en": "Cheers, mate!",
+    "pt": "Valeu, amigo!",
+    "when": "Entender inglês americano, britânico, australiano e não nativo."
    },
    "idiom": {
-    "en": "I'm all ears",
-    "pt": "Sou todo ouvidos",
-    "example": "Tell me what happened. I'm all ears."
+    "en": "Speak of the devil",
+    "pt": "Falando no diabo",
+    "example": "Speak of the devil! We were just talking about you."
    },
    "grammar_tip": {
-    "title": "Inversion, emphasis & style",
-    "explanation_pt": "Inversão negativa: 'Never have I seen…', 'Not only… but also…', 'Rarely do we…'.",
+    "title": "Accents & native listening",
+    "explanation_pt": "Americano: R pronunciado, flap T. Britânico (RP): R mudo no final, T claro.",
     "examples": [
-     "Never have I seen such a beautiful place.",
-     "Not only is it cheap, but it's also fast.",
-     "What I really need is a vacation."
+     "Cheers, mate!",
+     "I'm in the queue.",
+     "Let's take the lift."
     ]
    },
    "story": {
@@ -258,36 +258,36 @@
     "translation_pt": ""
    },
    "dictation": [
-    "Never have I seen such a beautiful place.",
-    "Not only is it cheap, but it's also fast.",
-    "What I really need is a vacation.",
-    "It was my mother who taught me to cook.",
-    "I do appreciate your help."
+    "Cheers, mate!",
+    "I'm in the queue.",
+    "Let's take the lift.",
+    "It's, like, really far, y'know?",
+    "Where are you from? I can't place your accent."
    ],
    "quiz": [
     {
-     "q": "Never ___ such a mess.",
+     "q": "'Lift' no Reino Unido =",
      "o": [
-      "I have seen",
-      "have I seen",
-      "I saw"
+      "carona",
+      "elevador",
+      "levantar peso"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "'Foi ela quem ligou' =",
+     "q": "No inglês britânico padrão, o R final em 'car':",
      "o": [
-      "It was her who called.",
-      "Was she called.",
-      "She was who called."
+      "é pronunciado forte",
+      "geralmente não é pronunciado",
+      "vira L"
      ],
-     "a": 0,
+     "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Inversão, ênfase e estilo' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Inversion, emphasis & style'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Sotaques e compreensão nativa' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Accents & native listening'.",
    "culture_fact": ""
   }
  }

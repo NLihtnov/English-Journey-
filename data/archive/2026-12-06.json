@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-06",
+ "source": "bank",
+ "levels": {
+  "basic": {
+   "theme": "Revisão: Sons do inglês e alfabeto",
+   "words": [
+    {
+     "en": "spell",
+     "pt": "soletrar",
+     "ipa": "",
+     "example": "How do you spell your name?",
+     "example_pt": "Como se soletra o seu nome?"
+    },
+    {
+     "en": "letter",
+     "pt": "letra",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "repeat",
+     "pt": "repetir",
+     "ipa": "",
+     "example": "Can you repeat, please?",
+     "example_pt": "Pode repetir, por favor?"
+    },
+    {
+     "en": "again",
+     "pt": "de novo",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "slowly",
+     "pt": "devagar",
+     "ipa": "",
+     "example": "Can you speak slowly?",
+     "example_pt": "Você pode falar devagar?"
+    }
+   ],
+   "phrase": {
+    "en": "How do you spell your name?",
+    "pt": "Como se soletra o seu nome?",
+    "when": "Reconhecer o alfabeto, soletrar seu nome e perceber os sons que não existem em português (TH, R, vogais curtas/longas)."
+   },
+   "idiom": {
+    "en": "Piece of cake",
+    "pt": "Moleza",
+    "example": "The test was a piece of cake."
+   },
+   "grammar_tip": {
+    "title": "Sounds & the alphabet",
+    "explanation_pt": "O alfabeto em inglês tem 26 letras, mas cerca de 44 sons.",
+    "examples": [
+     "How do you spell your name?",
+     "Can you repeat, please?",
+     "Can you speak slowly?"
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "How do you spell your name?",
+    "Can you repeat, please?",
+    "Can you speak slowly?",
+    "What does this word mean?",
+    "I don't understand."
+   ],
+   "quiz": [
+    {
+     "q": "Como se pergunta 'Como se soletra?'",
+     "o": [
+      "How do you spell it?",
+      "How you write it?",
+      "What is spell?"
+     ],
+     "a": 0,
+     "explain": ""
+    },
+    {
+     "q": "Qual palavra tem o som TH?",
+     "o": [
+      "think",
+      "tank",
+      "sink"
+     ],
+     "a": 0,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Sons do inglês e alfabeto' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Sounds & the alphabet'.",
+   "culture_fact": ""
+  },
+  "intermediate": {
+   "theme": "Revisão: Comparativos e superlativos",
+   "words": [
+    {
+     "en": "bigger",
+     "pt": "maior",
+     "ipa": "",
+     "example": "São Paulo is bigger than Rio.",
+     "example_pt": "São Paulo é maior que o Rio."
+    },
+    {
+     "en": "the best",
+     "pt": "o melhor",
+     "ipa": "",
+     "example": "This is the best pizza in town.",
+     "example_pt": "Esta é a melhor pizza da cidade."
+    },
+    {
+     "en": "than",
+     "pt": "do que",
+     "ipa": "",
+     "example": "São Paulo is bigger than Rio.",
+     "example_pt": "São Paulo é maior que o Rio."
+    },
+    {
+     "en": "beautiful",
+     "pt": "bonito",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "better",
+     "pt": "melhor",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "São Paulo is bigger than Rio.",
+    "pt": "São Paulo é maior que o Rio.",
+    "when": "Comparar pessoas, lugares e coisas."
+   },
+   "idiom": {
+    "en": "On the same page",
+    "pt": "Na mesma página",
+    "example": "Let's talk to make sure we're on the same page."
+   },
+   "grammar_tip": {
+    "title": "Comparatives & superlatives",
+    "explanation_pt": "Curtos: +ER / the +EST (cheap → cheaper → the cheapest).",
+    "examples": [
+     "São Paulo is bigger than Rio.",
+     "This is the best pizza in town.",
+     "English is easier than I thought."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "São Paulo is bigger than Rio.",
+    "This is the best pizza in town.",
+    "English is easier than I thought.",
+    "It's not as expensive as you think.",
+    "Today is worse than yesterday."
+   ],
+   "quiz": [
+    {
+     "q": "This car is ___ than mine.",
+     "o": [
+      "more fast",
+      "faster",
+      "fastest"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "good → better → ___",
+     "o": [
+      "the goodest",
+      "the best",
+      "the better"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Comparativos e superlativos' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Comparatives & superlatives'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: Sotaques e compreensão nativa",
+   "words": [
+    {
+     "en": "cheers",
+     "pt": "valeu (UK)",
+     "ipa": "",
+     "example": "Cheers, mate!",
+     "example_pt": "Valeu, amigo!"
+    },
+    {
+     "en": "y'know",
+     "pt": "sabe (marcador)",
+     "ipa": "",
+     "example": "It's, like, really far, y'know?",
+     "example_pt": "É, tipo, muito longe, sabe?"
+    },
+    {
+     "en": "accent",
+     "pt": "sotaque",
+     "ipa": "",
+     "example": "Where are you from? I can't place your accent.",
+     "example_pt": "De onde você é? Não consigo identificar seu sotaque."
+    },
+    {
+     "en": "lift",
+     "pt": "elevador (UK)",
+     "ipa": "",
+     "example": "Let's take the lift.",
+     "example_pt": "Vamos pegar o elevador."
+    },
+    {
+     "en": "mate",
+     "pt": "amigo (UK/AU)",
+     "ipa": "",
+     "example": "Cheers, mate!",
+     "example_pt": "Valeu, amigo!"
+    }
+   ],
+   "phrase": {
+    "en": "Cheers, mate!",
+    "pt": "Valeu, amigo!",
+    "when": "Entender inglês americano, britânico, australiano e não nativo."
+   },
+   "idiom": {
+    "en": "Speak of the devil",
+    "pt": "Falando no diabo",
+    "example": "Speak of the devil! We were just talking about you."
+   },
+   "grammar_tip": {
+    "title": "Accents & native listening",
+    "explanation_pt": "Americano: R pronunciado, flap T. Britânico (RP): R mudo no final, T claro.",
+    "examples": [
+     "Cheers, mate!",
+     "I'm in the queue.",
+     "Let's take the lift."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "Cheers, mate!",
+    "I'm in the queue.",
+    "Let's take the lift.",
+    "It's, like, really far, y'know?",
+    "Where are you from? I can't place your accent."
+   ],
+   "quiz": [
+    {
+     "q": "'Lift' no Reino Unido =",
+     "o": [
+      "carona",
+      "elevador",
+      "levantar peso"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "No inglês britânico padrão, o R final em 'car':",
+     "o": [
+      "é pronunciado forte",
+      "geralmente não é pronunciado",
+      "vira L"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Sotaques e compreensão nativa' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Accents & native listening'.",
+   "culture_fact": ""
+  }
+ }
+}
