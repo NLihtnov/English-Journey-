@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-07",
+ "source": "bank",
+ "levels": {
+  "basic": {
+   "theme": "Revisão: Cumprimentos e apresentações",
+   "words": [
+    {
+     "en": "sorry",
+     "pt": "desculpe",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "hello",
+     "pt": "olá",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "goodbye",
+     "pt": "tchau",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "hi",
+     "pt": "oi",
+     "ipa": "",
+     "example": "Hi, I'm Ana. What's your name?",
+     "example_pt": "Oi, sou a Ana. Qual é o seu nome?"
+    },
+    {
+     "en": "good evening",
+     "pt": "boa noite (chegando)",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "Hi, I'm Ana. What's your name?",
+    "pt": "Oi, sou a Ana. Qual é o seu nome?",
+    "when": "Cumprimentar, se apresentar e encerrar uma conversa curta."
+   },
+   "idiom": {
+    "en": "Let's call it a day",
+    "pt": "Vamos encerrar por hoje",
+    "example": "We've worked enough. Let's call it a day."
+   },
+   "grammar_tip": {
+    "title": "Greetings & introductions",
+    "explanation_pt": "Formal x informal: 'Good morning' (formal) / 'Hi', 'Hey' (informal).",
+    "examples": [
+     "Hi, I'm Ana. What's your name?",
+     "Nice to meet you.",
+     "How are you? — I'm fine, thanks. And you?"
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "Hi, I'm Ana. What's your name?",
+    "Nice to meet you.",
+    "How are you? — I'm fine, thanks. And you?",
+    "Where are you from? — I'm from Brazil.",
+    "See you later!"
+   ],
+   "quiz": [
+    {
+     "q": "Você vai dormir. Diz:",
+     "o": [
+      "Good evening",
+      "Good night",
+      "Good afternoon"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'Prazer em te conhecer' =",
+     "o": [
+      "Nice to meet you",
+      "Nice to see you again",
+      "Good to go"
+     ],
+     "a": 0,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Cumprimentos e apresentações' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Greetings & introductions'.",
+   "culture_fact": ""
+  },
+  "intermediate": {
+   "theme": "Revisão: Compras e dinheiro",
+   "words": [
+    {
+     "en": "receipt",
+     "pt": "recibo",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "price",
+     "pt": "preço",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "refund",
+     "pt": "reembolso",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "size",
+     "pt": "tamanho",
+     "ipa": "",
+     "example": "Do you have it in a smaller size?",
+     "example_pt": "Tem num tamanho menor?"
+    },
+    {
+     "en": "discount",
+     "pt": "desconto",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "How much is this jacket?",
+    "pt": "Quanto custa esta jaqueta?",
+    "when": "Comprar, perguntar preço, tamanho e trocar produtos."
+   },
+   "idiom": {
+    "en": "Once in a blue moon",
+    "pt": "Muito raramente",
+    "example": "I eat fast food once in a blue moon."
+   },
+   "grammar_tip": {
+    "title": "Shopping & money",
+    "explanation_pt": "How much (incontáveis/preço) x How many (contáveis).",
+    "examples": [
+     "How much is this jacket?",
+     "Can I try it on?",
+     "Do you have it in a smaller size?"
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "How much is this jacket?",
+    "Can I try it on?",
+    "Do you have it in a smaller size?",
+    "It's too expensive for me.",
+    "Can I pay by card?"
+   ],
+   "quiz": [
+    {
+     "q": "How ___ apples do you want?",
+     "o": [
+      "much",
+      "many",
+      "more"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'Grande demais' =",
+     "o": [
+      "too big",
+      "very big enough",
+      "big too"
+     ],
+     "a": 0,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Compras e dinheiro' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Shopping & money'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: Apresentações e falar em público",
+   "words": [
+    {
+     "en": "takeaway",
+     "pt": "lição principal",
+     "ipa": "",
+     "example": "The key takeaway is…",
+     "example_pt": "A principal lição é…"
+    },
+    {
+     "en": "highlight",
+     "pt": "destacar",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "key point",
+     "pt": "ponto principal",
+     "ipa": "",
+     "example": "The key takeaway is…",
+     "example_pt": "A principal lição é…"
+    },
+    {
+     "en": "audience",
+     "pt": "público",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "Q&A",
+     "pt": "perguntas e respostas",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "Today I'd like to talk about three things.",
+    "pt": "Hoje gostaria de falar sobre três coisas.",
+    "when": "Fazer apresentações claras e persuasivas em inglês."
+   },
+   "idiom": {
+    "en": "Easier said than done",
+    "pt": "Falar é fácil",
+    "example": "Wake up at 5 am every day? Easier said than done."
+   },
+   "grammar_tip": {
+    "title": "Presentations & public speaking",
+    "explanation_pt": "Estrutura: hook → roadmap ('Today I'll cover three points') → conteúdo → conclusão.",
+    "examples": [
+     "Today I'd like to talk about three things.",
+     "Let me give you an example.",
+     "Moving on to my next point…"
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "Today I'd like to talk about three things.",
+    "Let me give you an example.",
+    "Moving on to my next point…",
+    "The key takeaway is…",
+    "That's a great question. Let me get back to you on that."
+   ],
+   "quiz": [
+    {
+     "q": "'Takeaway' numa apresentação =",
+     "o": [
+      "comida para viagem",
+      "lição principal",
+      "pausa"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "Para concluir:",
+     "o": [
+      "To wrap up…",
+      "To wrap on…",
+      "To finish up me…"
+     ],
+     "a": 0,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Apresentações e falar em público' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Presentations & public speaking'.",
+   "culture_fact": ""
+  }
+ }
+}

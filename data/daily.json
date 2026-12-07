@@ -1,63 +1,63 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "bank",
  "levels": {
   "basic": {
-   "theme": "Revisão: Sons do inglês e alfabeto",
+   "theme": "Revisão: Cumprimentos e apresentações",
    "words": [
     {
-     "en": "spell",
-     "pt": "soletrar",
-     "ipa": "",
-     "example": "How do you spell your name?",
-     "example_pt": "Como se soletra o seu nome?"
-    },
-    {
-     "en": "letter",
-     "pt": "letra",
+     "en": "sorry",
+     "pt": "desculpe",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "repeat",
-     "pt": "repetir",
-     "ipa": "",
-     "example": "Can you repeat, please?",
-     "example_pt": "Pode repetir, por favor?"
-    },
-    {
-     "en": "again",
-     "pt": "de novo",
+     "en": "hello",
+     "pt": "olá",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "slowly",
-     "pt": "devagar",
+     "en": "goodbye",
+     "pt": "tchau",
      "ipa": "",
-     "example": "Can you speak slowly?",
-     "example_pt": "Você pode falar devagar?"
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "hi",
+     "pt": "oi",
+     "ipa": "",
+     "example": "Hi, I'm Ana. What's your name?",
+     "example_pt": "Oi, sou a Ana. Qual é o seu nome?"
+    },
+    {
+     "en": "good evening",
+     "pt": "boa noite (chegando)",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "How do you spell your name?",
-    "pt": "Como se soletra o seu nome?",
-    "when": "Reconhecer o alfabeto, soletrar seu nome e perceber os sons que não existem em português (TH, R, vogais curtas/longas)."
+    "en": "Hi, I'm Ana. What's your name?",
+    "pt": "Oi, sou a Ana. Qual é o seu nome?",
+    "when": "Cumprimentar, se apresentar e encerrar uma conversa curta."
    },
    "idiom": {
-    "en": "Piece of cake",
-    "pt": "Moleza",
-    "example": "The test was a piece of cake."
+    "en": "Let's call it a day",
+    "pt": "Vamos encerrar por hoje",
+    "example": "We've worked enough. Let's call it a day."
    },
    "grammar_tip": {
-    "title": "Sounds & the alphabet",
-    "explanation_pt": "O alfabeto em inglês tem 26 letras, mas cerca de 44 sons.",
+    "title": "Greetings & introductions",
+    "explanation_pt": "Formal x informal: 'Good morning' (formal) / 'Hi', 'Hey' (informal).",
     "examples": [
-     "How do you spell your name?",
-     "Can you repeat, please?",
-     "Can you speak slowly?"
+     "Hi, I'm Ana. What's your name?",
+     "Nice to meet you.",
+     "How are you? — I'm fine, thanks. And you?"
     ]
    },
    "story": {
@@ -66,94 +66,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "How do you spell your name?",
-    "Can you repeat, please?",
-    "Can you speak slowly?",
-    "What does this word mean?",
-    "I don't understand."
+    "Hi, I'm Ana. What's your name?",
+    "Nice to meet you.",
+    "How are you? — I'm fine, thanks. And you?",
+    "Where are you from? — I'm from Brazil.",
+    "See you later!"
    ],
    "quiz": [
     {
-     "q": "Como se pergunta 'Como se soletra?'",
+     "q": "Você vai dormir. Diz:",
      "o": [
-      "How do you spell it?",
-      "How you write it?",
-      "What is spell?"
+      "Good evening",
+      "Good night",
+      "Good afternoon"
      ],
-     "a": 0,
+     "a": 1,
      "explain": ""
     },
     {
-     "q": "Qual palavra tem o som TH?",
+     "q": "'Prazer em te conhecer' =",
      "o": [
-      "think",
-      "tank",
-      "sink"
+      "Nice to meet you",
+      "Nice to see you again",
+      "Good to go"
      ],
      "a": 0,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Sons do inglês e alfabeto' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Sounds & the alphabet'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Cumprimentos e apresentações' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Greetings & introductions'.",
    "culture_fact": ""
   },
   "intermediate": {
-   "theme": "Revisão: Comparativos e superlativos",
+   "theme": "Revisão: Compras e dinheiro",
    "words": [
     {
-     "en": "bigger",
-     "pt": "maior",
-     "ipa": "",
-     "example": "São Paulo is bigger than Rio.",
-     "example_pt": "São Paulo é maior que o Rio."
-    },
-    {
-     "en": "the best",
-     "pt": "o melhor",
-     "ipa": "",
-     "example": "This is the best pizza in town.",
-     "example_pt": "Esta é a melhor pizza da cidade."
-    },
-    {
-     "en": "than",
-     "pt": "do que",
-     "ipa": "",
-     "example": "São Paulo is bigger than Rio.",
-     "example_pt": "São Paulo é maior que o Rio."
-    },
-    {
-     "en": "beautiful",
-     "pt": "bonito",
+     "en": "receipt",
+     "pt": "recibo",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "better",
-     "pt": "melhor",
+     "en": "price",
+     "pt": "preço",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "refund",
+     "pt": "reembolso",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "size",
+     "pt": "tamanho",
+     "ipa": "",
+     "example": "Do you have it in a smaller size?",
+     "example_pt": "Tem num tamanho menor?"
+    },
+    {
+     "en": "discount",
+     "pt": "desconto",
      "ipa": "",
      "example": "",
      "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "São Paulo is bigger than Rio.",
-    "pt": "São Paulo é maior que o Rio.",
-    "when": "Comparar pessoas, lugares e coisas."
+    "en": "How much is this jacket?",
+    "pt": "Quanto custa esta jaqueta?",
+    "when": "Comprar, perguntar preço, tamanho e trocar produtos."
    },
    "idiom": {
-    "en": "On the same page",
-    "pt": "Na mesma página",
-    "example": "Let's talk to make sure we're on the same page."
+    "en": "Once in a blue moon",
+    "pt": "Muito raramente",
+    "example": "I eat fast food once in a blue moon."
    },
    "grammar_tip": {
-    "title": "Comparatives & superlatives",
-    "explanation_pt": "Curtos: +ER / the +EST (cheap → cheaper → the cheapest).",
+    "title": "Shopping & money",
+    "explanation_pt": "How much (incontáveis/preço) x How many (contáveis).",
     "examples": [
-     "São Paulo is bigger than Rio.",
-     "This is the best pizza in town.",
-     "English is easier than I thought."
+     "How much is this jacket?",
+     "Can I try it on?",
+     "Do you have it in a smaller size?"
     ]
    },
    "story": {
@@ -162,94 +162,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "São Paulo is bigger than Rio.",
-    "This is the best pizza in town.",
-    "English is easier than I thought.",
-    "It's not as expensive as you think.",
-    "Today is worse than yesterday."
+    "How much is this jacket?",
+    "Can I try it on?",
+    "Do you have it in a smaller size?",
+    "It's too expensive for me.",
+    "Can I pay by card?"
    ],
    "quiz": [
     {
-     "q": "This car is ___ than mine.",
+     "q": "How ___ apples do you want?",
      "o": [
-      "more fast",
-      "faster",
-      "fastest"
+      "much",
+      "many",
+      "more"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "good → better → ___",
+     "q": "'Grande demais' =",
      "o": [
-      "the goodest",
-      "the best",
-      "the better"
+      "too big",
+      "very big enough",
+      "big too"
      ],
-     "a": 1,
+     "a": 0,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Comparativos e superlativos' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Comparatives & superlatives'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Compras e dinheiro' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Shopping & money'.",
    "culture_fact": ""
   },
   "advanced": {
-   "theme": "Revisão: Sotaques e compreensão nativa",
+   "theme": "Revisão: Apresentações e falar em público",
    "words": [
     {
-     "en": "cheers",
-     "pt": "valeu (UK)",
+     "en": "takeaway",
+     "pt": "lição principal",
      "ipa": "",
-     "example": "Cheers, mate!",
-     "example_pt": "Valeu, amigo!"
+     "example": "The key takeaway is…",
+     "example_pt": "A principal lição é…"
     },
     {
-     "en": "y'know",
-     "pt": "sabe (marcador)",
+     "en": "highlight",
+     "pt": "destacar",
      "ipa": "",
-     "example": "It's, like, really far, y'know?",
-     "example_pt": "É, tipo, muito longe, sabe?"
+     "example": "",
+     "example_pt": ""
     },
     {
-     "en": "accent",
-     "pt": "sotaque",
+     "en": "key point",
+     "pt": "ponto principal",
      "ipa": "",
-     "example": "Where are you from? I can't place your accent.",
-     "example_pt": "De onde você é? Não consigo identificar seu sotaque."
+     "example": "The key takeaway is…",
+     "example_pt": "A principal lição é…"
     },
     {
-     "en": "lift",
-     "pt": "elevador (UK)",
+     "en": "audience",
+     "pt": "público",
      "ipa": "",
-     "example": "Let's take the lift.",
-     "example_pt": "Vamos pegar o elevador."
+     "example": "",
+     "example_pt": ""
     },
     {
-     "en": "mate",
-     "pt": "amigo (UK/AU)",
+     "en": "Q&A",
+     "pt": "perguntas e respostas",
      "ipa": "",
-     "example": "Cheers, mate!",
-     "example_pt": "Valeu, amigo!"
+     "example": "",
+     "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "Cheers, mate!",
-    "pt": "Valeu, amigo!",
-    "when": "Entender inglês americano, britânico, australiano e não nativo."
+    "en": "Today I'd like to talk about three things.",
+    "pt": "Hoje gostaria de falar sobre três coisas.",
+    "when": "Fazer apresentações claras e persuasivas em inglês."
    },
    "idiom": {
-    "en": "Speak of the devil",
-    "pt": "Falando no diabo",
-    "example": "Speak of the devil! We were just talking about you."
+    "en": "Easier said than done",
+    "pt": "Falar é fácil",
+    "example": "Wake up at 5 am every day? Easier said than done."
    },
    "grammar_tip": {
-    "title": "Accents & native listening",
-    "explanation_pt": "Americano: R pronunciado, flap T. Britânico (RP): R mudo no final, T claro.",
+    "title": "Presentations & public speaking",
+    "explanation_pt": "Estrutura: hook → roadmap ('Today I'll cover three points') → conteúdo → conclusão.",
     "examples": [
-     "Cheers, mate!",
-     "I'm in the queue.",
-     "Let's take the lift."
+     "Today I'd like to talk about three things.",
+     "Let me give you an example.",
+     "Moving on to my next point…"
     ]
    },
    "story": {
@@ -258,36 +258,36 @@
     "translation_pt": ""
    },
    "dictation": [
-    "Cheers, mate!",
-    "I'm in the queue.",
-    "Let's take the lift.",
-    "It's, like, really far, y'know?",
-    "Where are you from? I can't place your accent."
+    "Today I'd like to talk about three things.",
+    "Let me give you an example.",
+    "Moving on to my next point…",
+    "The key takeaway is…",
+    "That's a great question. Let me get back to you on that."
    ],
    "quiz": [
     {
-     "q": "'Lift' no Reino Unido =",
+     "q": "'Takeaway' numa apresentação =",
      "o": [
-      "carona",
-      "elevador",
-      "levantar peso"
+      "comida para viagem",
+      "lição principal",
+      "pausa"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "No inglês britânico padrão, o R final em 'car':",
+     "q": "Para concluir:",
      "o": [
-      "é pronunciado forte",
-      "geralmente não é pronunciado",
-      "vira L"
+      "To wrap up…",
+      "To wrap on…",
+      "To finish up me…"
      ],
-     "a": 1,
+     "a": 0,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Sotaques e compreensão nativa' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Accents & native listening'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Apresentações e falar em público' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Presentations & public speaking'.",
    "culture_fact": ""
   }
  }
