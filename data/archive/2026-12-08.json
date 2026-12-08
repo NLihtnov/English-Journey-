@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-08",
+ "source": "bank",
+ "levels": {
+  "basic": {
+   "theme": "Revisão: Verbo TO BE",
+   "words": [
+    {
+     "en": "student",
+     "pt": "estudante",
+     "ipa": "",
+     "example": "I am a student.",
+     "example_pt": "Eu sou estudante."
+    },
+    {
+     "en": "ready",
+     "pt": "pronto",
+     "ipa": "",
+     "example": "Are you ready?",
+     "example_pt": "Você está pronto?"
+    },
+    {
+     "en": "teacher",
+     "pt": "professor",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "busy",
+     "pt": "ocupado",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "friend",
+     "pt": "amigo",
+     "ipa": "",
+     "example": "We are friends.",
+     "example_pt": "Nós somos amigos."
+    }
+   ],
+   "phrase": {
+    "en": "I am a student.",
+    "pt": "Eu sou estudante.",
+    "when": "Usar am / is / are em afirmações, negações e perguntas."
+   },
+   "idiom": {
+    "en": "I'm all ears",
+    "pt": "Sou todo ouvidos",
+    "example": "Tell me what happened. I'm all ears."
+   },
+   "grammar_tip": {
+    "title": "The verb to be",
+    "explanation_pt": "I am (I'm) · you are (you're) · he/she/it is (he's) · we/they are (we're).",
+    "examples": [
+     "I am a student.",
+     "She is not tired.",
+     "Are you ready?"
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "I am a student.",
+    "She is not tired.",
+    "Are you ready?",
+    "It is very hot today.",
+    "We are friends."
+   ],
+   "quiz": [
+    {
+     "q": "They ___ from Brazil.",
+     "o": [
+      "is",
+      "are",
+      "am"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'Está frio' em inglês:",
+     "o": [
+      "Is cold.",
+      "It is cold.",
+      "Cold is."
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Verbo TO BE' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'The verb to be'.",
+   "culture_fact": ""
+  },
+  "intermediate": {
+   "theme": "Revisão: Viagem, aeroporto e hotel",
+   "words": [
+    {
+     "en": "check in",
+     "pt": "fazer check-in",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "luggage",
+     "pt": "bagagem",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "delay",
+     "pt": "atraso",
+     "ipa": "",
+     "example": "My flight was delayed.",
+     "example_pt": "Meu voo atrasou."
+    },
+    {
+     "en": "passport",
+     "pt": "passaporte",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "flight",
+     "pt": "voo",
+     "ipa": "",
+     "example": "My flight was delayed.",
+     "example_pt": "Meu voo atrasou."
+    }
+   ],
+   "phrase": {
+    "en": "I have a reservation under the name Silva.",
+    "pt": "Tenho uma reserva no nome Silva.",
+    "when": "Sobreviver em aeroporto, imigração e hotel."
+   },
+   "idiom": {
+    "en": "No worries",
+    "pt": "Sem problemas",
+    "example": "— Sorry I'm late! — No worries."
+   },
+   "grammar_tip": {
+    "title": "Travel, airport & hotel",
+    "explanation_pt": "Perguntas com WH: what, where, when, how long, how often.",
+    "examples": [
+     "I have a reservation under the name Silva.",
+     "What's the purpose of your visit? — Tourism.",
+     "My flight was delayed."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "I have a reservation under the name Silva.",
+    "What's the purpose of your visit? — Tourism.",
+    "My flight was delayed.",
+    "Where is gate twelve?",
+    "Is breakfast included?"
+   ],
+   "quiz": [
+    {
+     "q": "'Bagagem' =",
+     "o": [
+      "baggages",
+      "luggage",
+      "lugages"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'How long are you staying?' pergunta sobre:",
+     "o": [
+      "tempo de estadia",
+      "tamanho da mala",
+      "distância"
+     ],
+     "a": 0,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Viagem, aeroporto e hotel' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Travel, airport & hotel'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: Escrita avançada",
+   "words": [
+    {
+     "en": "in conclusion",
+     "pt": "em conclusão",
+     "ipa": "",
+     "example": "In conclusion, both sides have valid points.",
+     "example_pt": "Em conclusão, ambos os lados têm pontos válidos."
+    },
+    {
+     "en": "consequently",
+     "pt": "consequentemente",
+     "ipa": "",
+     "example": "Consequently, prices have risen.",
+     "example_pt": "Consequentemente, os preços subiram."
+    },
+    {
+     "en": "essay",
+     "pt": "ensaio/redação",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "proofread",
+     "pt": "revisar",
+     "ipa": "",
+     "example": "I'll proofread the draft tonight.",
+     "example_pt": "Vou revisar o rascunho hoje à noite."
+    },
+    {
+     "en": "thesis",
+     "pt": "tese",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "It could be argued that technology isolates people.",
+    "pt": "Pode-se argumentar que a tecnologia isola as pessoas.",
+    "when": "Escrever ensaios, relatórios e textos claros e coesos."
+   },
+   "idiom": {
+    "en": "Under the weather",
+    "pt": "Indisposto",
+    "example": "I'm a bit under the weather today."
+   },
+   "grammar_tip": {
+    "title": "Advanced writing",
+    "explanation_pt": "Parágrafo: topic sentence → suporte → exemplo → conclusão.",
+    "examples": [
+     "It could be argued that technology isolates people.",
+     "This evidence suggests a clear trend.",
+     "Consequently, prices have risen."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "It could be argued that technology isolates people.",
+    "This evidence suggests a clear trend.",
+    "Consequently, prices have risen.",
+    "In conclusion, both sides have valid points.",
+    "I'll proofread the draft tonight."
+   ],
+   "quiz": [
+    {
+     "q": "Mais formal:",
+     "o": [
+      "find out",
+      "discover",
+      "figure out"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'Consequently' =",
+     "o": [
+      "consequentemente",
+      "constantemente",
+      "conscientemente"
+     ],
+     "a": 0,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Escrita avançada' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Advanced writing'.",
+   "culture_fact": ""
+  }
+ }
+}

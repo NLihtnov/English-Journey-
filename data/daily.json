@@ -1,63 +1,63 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "source": "bank",
  "levels": {
   "basic": {
-   "theme": "Revisão: Cumprimentos e apresentações",
+   "theme": "Revisão: Verbo TO BE",
    "words": [
     {
-     "en": "sorry",
-     "pt": "desculpe",
+     "en": "student",
+     "pt": "estudante",
+     "ipa": "",
+     "example": "I am a student.",
+     "example_pt": "Eu sou estudante."
+    },
+    {
+     "en": "ready",
+     "pt": "pronto",
+     "ipa": "",
+     "example": "Are you ready?",
+     "example_pt": "Você está pronto?"
+    },
+    {
+     "en": "teacher",
+     "pt": "professor",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "hello",
-     "pt": "olá",
+     "en": "busy",
+     "pt": "ocupado",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "goodbye",
-     "pt": "tchau",
+     "en": "friend",
+     "pt": "amigo",
      "ipa": "",
-     "example": "",
-     "example_pt": ""
-    },
-    {
-     "en": "hi",
-     "pt": "oi",
-     "ipa": "",
-     "example": "Hi, I'm Ana. What's your name?",
-     "example_pt": "Oi, sou a Ana. Qual é o seu nome?"
-    },
-    {
-     "en": "good evening",
-     "pt": "boa noite (chegando)",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
+     "example": "We are friends.",
+     "example_pt": "Nós somos amigos."
     }
    ],
    "phrase": {
-    "en": "Hi, I'm Ana. What's your name?",
-    "pt": "Oi, sou a Ana. Qual é o seu nome?",
-    "when": "Cumprimentar, se apresentar e encerrar uma conversa curta."
+    "en": "I am a student.",
+    "pt": "Eu sou estudante.",
+    "when": "Usar am / is / are em afirmações, negações e perguntas."
    },
    "idiom": {
-    "en": "Let's call it a day",
-    "pt": "Vamos encerrar por hoje",
-    "example": "We've worked enough. Let's call it a day."
+    "en": "I'm all ears",
+    "pt": "Sou todo ouvidos",
+    "example": "Tell me what happened. I'm all ears."
    },
    "grammar_tip": {
-    "title": "Greetings & introductions",
-    "explanation_pt": "Formal x informal: 'Good morning' (formal) / 'Hi', 'Hey' (informal).",
+    "title": "The verb to be",
+    "explanation_pt": "I am (I'm) · you are (you're) · he/she/it is (he's) · we/they are (we're).",
     "examples": [
-     "Hi, I'm Ana. What's your name?",
-     "Nice to meet you.",
-     "How are you? — I'm fine, thanks. And you?"
+     "I am a student.",
+     "She is not tired.",
+     "Are you ready?"
     ]
    },
    "story": {
@@ -66,94 +66,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "Hi, I'm Ana. What's your name?",
-    "Nice to meet you.",
-    "How are you? — I'm fine, thanks. And you?",
-    "Where are you from? — I'm from Brazil.",
-    "See you later!"
+    "I am a student.",
+    "She is not tired.",
+    "Are you ready?",
+    "It is very hot today.",
+    "We are friends."
    ],
    "quiz": [
     {
-     "q": "Você vai dormir. Diz:",
+     "q": "They ___ from Brazil.",
      "o": [
-      "Good evening",
-      "Good night",
-      "Good afternoon"
+      "is",
+      "are",
+      "am"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "'Prazer em te conhecer' =",
+     "q": "'Está frio' em inglês:",
      "o": [
-      "Nice to meet you",
-      "Nice to see you again",
-      "Good to go"
+      "Is cold.",
+      "It is cold.",
+      "Cold is."
      ],
-     "a": 0,
+     "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Cumprimentos e apresentações' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Greetings & introductions'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Verbo TO BE' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'The verb to be'.",
    "culture_fact": ""
   },
   "intermediate": {
-   "theme": "Revisão: Compras e dinheiro",
+   "theme": "Revisão: Viagem, aeroporto e hotel",
    "words": [
     {
-     "en": "receipt",
-     "pt": "recibo",
+     "en": "check in",
+     "pt": "fazer check-in",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "price",
-     "pt": "preço",
+     "en": "luggage",
+     "pt": "bagagem",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "refund",
-     "pt": "reembolso",
+     "en": "delay",
+     "pt": "atraso",
+     "ipa": "",
+     "example": "My flight was delayed.",
+     "example_pt": "Meu voo atrasou."
+    },
+    {
+     "en": "passport",
+     "pt": "passaporte",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "size",
-     "pt": "tamanho",
+     "en": "flight",
+     "pt": "voo",
      "ipa": "",
-     "example": "Do you have it in a smaller size?",
-     "example_pt": "Tem num tamanho menor?"
-    },
-    {
-     "en": "discount",
-     "pt": "desconto",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
+     "example": "My flight was delayed.",
+     "example_pt": "Meu voo atrasou."
     }
    ],
    "phrase": {
-    "en": "How much is this jacket?",
-    "pt": "Quanto custa esta jaqueta?",
-    "when": "Comprar, perguntar preço, tamanho e trocar produtos."
+    "en": "I have a reservation under the name Silva.",
+    "pt": "Tenho uma reserva no nome Silva.",
+    "when": "Sobreviver em aeroporto, imigração e hotel."
    },
    "idiom": {
-    "en": "Once in a blue moon",
-    "pt": "Muito raramente",
-    "example": "I eat fast food once in a blue moon."
+    "en": "No worries",
+    "pt": "Sem problemas",
+    "example": "— Sorry I'm late! — No worries."
    },
    "grammar_tip": {
-    "title": "Shopping & money",
-    "explanation_pt": "How much (incontáveis/preço) x How many (contáveis).",
+    "title": "Travel, airport & hotel",
+    "explanation_pt": "Perguntas com WH: what, where, when, how long, how often.",
     "examples": [
-     "How much is this jacket?",
-     "Can I try it on?",
-     "Do you have it in a smaller size?"
+     "I have a reservation under the name Silva.",
+     "What's the purpose of your visit? — Tourism.",
+     "My flight was delayed."
     ]
    },
    "story": {
@@ -162,94 +162,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "How much is this jacket?",
-    "Can I try it on?",
-    "Do you have it in a smaller size?",
-    "It's too expensive for me.",
-    "Can I pay by card?"
+    "I have a reservation under the name Silva.",
+    "What's the purpose of your visit? — Tourism.",
+    "My flight was delayed.",
+    "Where is gate twelve?",
+    "Is breakfast included?"
    ],
    "quiz": [
     {
-     "q": "How ___ apples do you want?",
+     "q": "'Bagagem' =",
      "o": [
-      "much",
-      "many",
-      "more"
+      "baggages",
+      "luggage",
+      "lugages"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "'Grande demais' =",
+     "q": "'How long are you staying?' pergunta sobre:",
      "o": [
-      "too big",
-      "very big enough",
-      "big too"
+      "tempo de estadia",
+      "tamanho da mala",
+      "distância"
      ],
      "a": 0,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Compras e dinheiro' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Shopping & money'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Viagem, aeroporto e hotel' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Travel, airport & hotel'.",
    "culture_fact": ""
   },
   "advanced": {
-   "theme": "Revisão: Apresentações e falar em público",
+   "theme": "Revisão: Escrita avançada",
    "words": [
     {
-     "en": "takeaway",
-     "pt": "lição principal",
+     "en": "in conclusion",
+     "pt": "em conclusão",
      "ipa": "",
-     "example": "The key takeaway is…",
-     "example_pt": "A principal lição é…"
+     "example": "In conclusion, both sides have valid points.",
+     "example_pt": "Em conclusão, ambos os lados têm pontos válidos."
     },
     {
-     "en": "highlight",
-     "pt": "destacar",
+     "en": "consequently",
+     "pt": "consequentemente",
      "ipa": "",
-     "example": "",
-     "example_pt": ""
+     "example": "Consequently, prices have risen.",
+     "example_pt": "Consequentemente, os preços subiram."
     },
     {
-     "en": "key point",
-     "pt": "ponto principal",
-     "ipa": "",
-     "example": "The key takeaway is…",
-     "example_pt": "A principal lição é…"
-    },
-    {
-     "en": "audience",
-     "pt": "público",
+     "en": "essay",
+     "pt": "ensaio/redação",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "Q&A",
-     "pt": "perguntas e respostas",
+     "en": "proofread",
+     "pt": "revisar",
+     "ipa": "",
+     "example": "I'll proofread the draft tonight.",
+     "example_pt": "Vou revisar o rascunho hoje à noite."
+    },
+    {
+     "en": "thesis",
+     "pt": "tese",
      "ipa": "",
      "example": "",
      "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "Today I'd like to talk about three things.",
-    "pt": "Hoje gostaria de falar sobre três coisas.",
-    "when": "Fazer apresentações claras e persuasivas em inglês."
+    "en": "It could be argued that technology isolates people.",
+    "pt": "Pode-se argumentar que a tecnologia isola as pessoas.",
+    "when": "Escrever ensaios, relatórios e textos claros e coesos."
    },
    "idiom": {
-    "en": "Easier said than done",
-    "pt": "Falar é fácil",
-    "example": "Wake up at 5 am every day? Easier said than done."
+    "en": "Under the weather",
+    "pt": "Indisposto",
+    "example": "I'm a bit under the weather today."
    },
    "grammar_tip": {
-    "title": "Presentations & public speaking",
-    "explanation_pt": "Estrutura: hook → roadmap ('Today I'll cover three points') → conteúdo → conclusão.",
+    "title": "Advanced writing",
+    "explanation_pt": "Parágrafo: topic sentence → suporte → exemplo → conclusão.",
     "examples": [
-     "Today I'd like to talk about three things.",
-     "Let me give you an example.",
-     "Moving on to my next point…"
+     "It could be argued that technology isolates people.",
+     "This evidence suggests a clear trend.",
+     "Consequently, prices have risen."
     ]
    },
    "story": {
@@ -258,36 +258,36 @@
     "translation_pt": ""
    },
    "dictation": [
-    "Today I'd like to talk about three things.",
-    "Let me give you an example.",
-    "Moving on to my next point…",
-    "The key takeaway is…",
-    "That's a great question. Let me get back to you on that."
+    "It could be argued that technology isolates people.",
+    "This evidence suggests a clear trend.",
+    "Consequently, prices have risen.",
+    "In conclusion, both sides have valid points.",
+    "I'll proofread the draft tonight."
    ],
    "quiz": [
     {
-     "q": "'Takeaway' numa apresentação =",
+     "q": "Mais formal:",
      "o": [
-      "comida para viagem",
-      "lição principal",
-      "pausa"
+      "find out",
+      "discover",
+      "figure out"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "Para concluir:",
+     "q": "'Consequently' =",
      "o": [
-      "To wrap up…",
-      "To wrap on…",
-      "To finish up me…"
+      "consequentemente",
+      "constantemente",
+      "conscientemente"
      ],
      "a": 0,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Apresentações e falar em público' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Presentations & public speaking'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Escrita avançada' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Advanced writing'.",
    "culture_fact": ""
   }
  }
