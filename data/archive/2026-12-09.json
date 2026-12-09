@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-09",
+ "source": "bank",
+ "levels": {
+  "basic": {
+   "theme": "Revisão: Números, idade e telefone",
+   "words": [
+    {
+     "en": "one",
+     "pt": "um",
+     "ipa": "",
+     "example": "What's your phone number?",
+     "example_pt": "Qual é o seu telefone?"
+    },
+    {
+     "en": "twenty",
+     "pt": "vinte",
+     "ipa": "",
+     "example": "How old are you? — I'm twenty-five.",
+     "example_pt": "Quantos anos você tem? — Tenho 25."
+    },
+    {
+     "en": "two",
+     "pt": "dois",
+     "ipa": "",
+     "example": "I have two brothers.",
+     "example_pt": "Eu tenho dois irmãos."
+    },
+    {
+     "en": "age",
+     "pt": "idade",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "three",
+     "pt": "três",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "How old are you? — I'm twenty-five.",
+    "pt": "Quantos anos você tem? — Tenho 25.",
+    "when": "Contar até 100, dizer idade, telefone e preços simples."
+   },
+   "idiom": {
+    "en": "Speak of the devil",
+    "pt": "Falando no diabo",
+    "example": "Speak of the devil! We were just talking about you."
+   },
+   "grammar_tip": {
+    "title": "Numbers, age & phone",
+    "explanation_pt": "Idade usa TO BE: 'I am 30 (years old)' — nunca 'I have 30'.",
+    "examples": [
+     "How old are you? — I'm twenty-five.",
+     "What's your phone number?",
+     "How much is it? — It's ten dollars."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "How old are you? — I'm twenty-five.",
+    "What's your phone number?",
+    "How much is it? — It's ten dollars.",
+    "I have two brothers.",
+    "Fifteen, not fifty."
+   ],
+   "quiz": [
+    {
+     "q": "'Eu tenho 20 anos' =",
+     "o": [
+      "I have 20 years.",
+      "I am 20 years old.",
+      "I'm with 20."
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "Onde fica a sílaba forte em 'fifteen'?",
+     "o": [
+      "FIF-teen",
+      "fif-TEEN",
+      "igual"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Números, idade e telefone' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Numbers, age & phone'.",
+   "culture_fact": ""
+  },
+  "intermediate": {
+   "theme": "Revisão: Saúde, corpo e conselhos",
+   "words": [
+    {
+     "en": "headache",
+     "pt": "dor de cabeça",
+     "ipa": "",
+     "example": "I have a terrible headache.",
+     "example_pt": "Estou com uma dor de cabeça terrível."
+    },
+    {
+     "en": "medicine",
+     "pt": "remédio",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "cold",
+     "pt": "resfriado",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "fever",
+     "pt": "febre",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "appointment",
+     "pt": "consulta",
+     "ipa": "",
+     "example": "I'd like to make an appointment.",
+     "example_pt": "Gostaria de marcar uma consulta."
+    }
+   ],
+   "phrase": {
+    "en": "I don't feel well.",
+    "pt": "Não estou me sentindo bem.",
+    "when": "Dizer o que sente e dar conselhos com should."
+   },
+   "idiom": {
+    "en": "Break a leg",
+    "pt": "Boa sorte (antes de apresentação)",
+    "example": "You have an interview today? Break a leg!"
+   },
+   "grammar_tip": {
+    "title": "Health & advice",
+    "explanation_pt": "SHOULD + verbo base = conselho: 'You should rest'.",
+    "examples": [
+     "I don't feel well.",
+     "I have a terrible headache.",
+     "You should see a doctor."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "I don't feel well.",
+    "I have a terrible headache.",
+    "You should see a doctor.",
+    "My back hurts.",
+    "I'd like to make an appointment."
+   ],
+   "quiz": [
+    {
+     "q": "You ___ drink more water.",
+     "o": [
+      "should to",
+      "should",
+      "shoulds"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'Estou com febre' =",
+     "o": [
+      "I am fever.",
+      "I have a fever.",
+      "I feel fever."
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Saúde, corpo e conselhos' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Health & advice'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: Fluência: pensar em inglês",
+   "words": [
+    {
+     "en": "you know what I mean",
+     "pt": "sabe o que quero dizer",
+     "ipa": "",
+     "example": "It's a kind of tool you use to open bottles.",
+     "example_pt": "É um tipo de ferramenta que se usa para abrir garrafas."
+    },
+    {
+     "en": "basically",
+     "pt": "basicamente",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "fluent",
+     "pt": "fluente",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "roughly",
+     "pt": "aproximadamente",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "how can I put it",
+     "pt": "como posso dizer",
+     "ipa": "",
+     "example": "How can I put it… it's complicated.",
+     "example_pt": "Como posso dizer… é complicado."
+    }
+   ],
+   "phrase": {
+    "en": "How can I put it… it's complicated.",
+    "pt": "Como posso dizer… é complicado.",
+    "when": "Parar de traduzir mentalmente e manter o inglês para a vida."
+   },
+   "idiom": {
+    "en": "Get the hang of it",
+    "pt": "Pegar o jeito",
+    "example": "Driving is hard at first, but you'll get the hang of it."
+   },
+   "grammar_tip": {
+    "title": "Fluency: thinking in English",
+    "explanation_pt": "Fillers naturais para ganhar tempo: 'Well…', 'Let me think…', 'How can I put it…'.",
+    "examples": [
+     "How can I put it… it's complicated.",
+     "It's on the tip of my tongue.",
+     "It's a kind of tool you use to open bottles."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "How can I put it… it's complicated.",
+    "It's on the tip of my tongue.",
+    "It's a kind of tool you use to open bottles.",
+    "Let me think about that for a second.",
+    "You know what I mean?"
+   ],
+   "quiz": [
+    {
+     "q": "'Está na ponta da língua' =",
+     "o": [
+      "It's on the tip of my tongue.",
+      "It's in my mouth end.",
+      "It's my tongue point."
+     ],
+     "a": 0,
+     "explain": ""
+    },
+    {
+     "q": "Quando não sabe a palavra, o ideal é:",
+     "o": [
+      "parar de falar",
+      "parafrasear",
+      "falar em português"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Fluência: pensar em inglês' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Fluency: thinking in English'.",
+   "culture_fact": ""
+  }
+ }
+}
