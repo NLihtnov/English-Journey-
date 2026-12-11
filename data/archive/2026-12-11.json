@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-11",
+ "source": "bank",
+ "levels": {
+  "basic": {
+   "theme": "Revisão: Cores, objetos e this/that",
+   "words": [
+    {
+     "en": "big",
+     "pt": "grande",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "white",
+     "pt": "branco",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "cheap",
+     "pt": "barato",
+     "ipa": "",
+     "example": "These apples are cheap.",
+     "example_pt": "Estas maçãs são baratas."
+    },
+    {
+     "en": "new",
+     "pt": "novo",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "black",
+     "pt": "preto",
+     "ipa": "",
+     "example": "Those shoes are black.",
+     "example_pt": "Aqueles sapatos são pretos."
+    }
+   ],
+   "phrase": {
+    "en": "What is this? — It's a phone.",
+    "pt": "O que é isto? — É um telefone.",
+    "when": "Descrever objetos e apontar coisas perto/longe."
+   },
+   "idiom": {
+    "en": "Under the weather",
+    "pt": "Indisposto",
+    "example": "I'm a bit under the weather today."
+   },
+   "grammar_tip": {
+    "title": "Colors, things & this/that",
+    "explanation_pt": "THIS/THESE = perto; THAT/THOSE = longe.",
+    "examples": [
+     "What is this? — It's a phone.",
+     "Those shoes are black.",
+     "I like this blue shirt."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "What is this? — It's a phone.",
+    "Those shoes are black.",
+    "I like this blue shirt.",
+    "Is that your bag?",
+    "These apples are cheap."
+   ],
+   "quiz": [
+    {
+     "q": "'Um carro vermelho' =",
+     "o": [
+      "a car red",
+      "a red car",
+      "red a car"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "Plural de 'that':",
+     "o": [
+      "thats",
+      "these",
+      "those"
+     ],
+     "a": 2,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Cores, objetos e this/that' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Colors, things & this/that'.",
+   "culture_fact": ""
+  },
+  "intermediate": {
+   "theme": "Revisão: Phrasal verbs essenciais",
+   "words": [
+    {
+     "en": "find out",
+     "pt": "descobrir",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "pick up",
+     "pt": "buscar/pegar",
+     "ipa": "",
+     "example": "Can you pick me up at six?",
+     "example_pt": "Pode me buscar às seis?"
+    },
+    {
+     "en": "look for",
+     "pt": "procurar",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "give up",
+     "pt": "desistir",
+     "ipa": "",
+     "example": "Don't give up!",
+     "example_pt": "Não desista!"
+    },
+    {
+     "en": "come back",
+     "pt": "voltar",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "Don't give up!",
+    "pt": "Não desista!",
+    "when": "Usar os 20 phrasal verbs mais comuns da fala."
+   },
+   "idiom": {
+    "en": "Better late than never",
+    "pt": "Antes tarde do que nunca",
+    "example": "You started English at 40? Better late than never!"
+   },
+   "grammar_tip": {
+    "title": "Essential phrasal verbs",
+    "explanation_pt": "Verbo + partícula muda o sentido: give up (desistir), find out (descobrir).",
+    "examples": [
+     "Don't give up!",
+     "I found out the truth.",
+     "Can you pick me up at six?"
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "Don't give up!",
+    "I found out the truth.",
+    "Can you pick me up at six?",
+    "We ran out of coffee.",
+    "Let's hang out this weekend."
+   ],
+   "quiz": [
+    {
+     "q": "'Descobrir' =",
+     "o": [
+      "find out",
+      "find up",
+      "look out"
+     ],
+     "a": 0,
+     "explain": ""
+    },
+    {
+     "q": "Correta:",
+     "o": [
+      "Turn off it.",
+      "Turn it off.",
+      "Turn of it."
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Phrasal verbs essenciais' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Essential phrasal verbs'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: Discurso indireto",
+   "words": [
+    {
+     "en": "denied",
+     "pt": "negou",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "suggested",
+     "pt": "sugeriu",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "said",
+     "pt": "disse",
+     "ipa": "",
+     "example": "She said she was running late.",
+     "example_pt": "Ela disse que estava atrasada."
+    },
+    {
+     "en": "mentioned",
+     "pt": "mencionou",
+     "ipa": "",
+     "example": "My boss mentioned that the project had changed.",
+     "example_pt": "Meu chefe mencionou que o projeto tinha mudado."
+    },
+    {
+     "en": "explained",
+     "pt": "explicou",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "She said she was running late.",
+    "pt": "Ela disse que estava atrasada.",
+    "when": "Relatar o que outras pessoas disseram."
+   },
+   "idiom": {
+    "en": "Once in a blue moon",
+    "pt": "Muito raramente",
+    "example": "I eat fast food once in a blue moon."
+   },
+   "grammar_tip": {
+    "title": "Reported speech",
+    "explanation_pt": "Recua um tempo: 'I'm tired' → She said (that) she was tired.",
+    "examples": [
+     "She said she was running late.",
+     "He told me he would call.",
+     "They asked where I worked."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "She said she was running late.",
+    "He told me he would call.",
+    "They asked where I worked.",
+    "My boss mentioned that the project had changed.",
+    "She warned me not to go."
+   ],
+   "quiz": [
+    {
+     "q": "'I can swim.' → He said he ___ swim.",
+     "o": [
+      "can",
+      "could",
+      "can to"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "She ___ me the truth.",
+     "o": [
+      "said",
+      "told",
+      "say"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Discurso indireto' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Reported speech'.",
+   "culture_fact": ""
+  }
+ }
+}
