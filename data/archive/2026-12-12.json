@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-12",
+ "source": "bank",
+ "levels": {
+  "basic": {
+   "theme": "Revisão: Família e possessivos",
+   "words": [
+    {
+     "en": "cousin",
+     "pt": "primo(a)",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "husband",
+     "pt": "marido",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "mother",
+     "pt": "mãe",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "brother",
+     "pt": "irmão",
+     "ipa": "",
+     "example": "This is my brother's wife.",
+     "example_pt": "Esta é a esposa do meu irmão."
+    },
+    {
+     "en": "son",
+     "pt": "filho",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "This is my brother's wife.",
+    "pt": "Esta é a esposa do meu irmão.",
+    "when": "Falar da família e de posse (my, your, 's)."
+   },
+   "idiom": {
+    "en": "Get the hang of it",
+    "pt": "Pegar o jeito",
+    "example": "Driving is hard at first, but you'll get the hang of it."
+   },
+   "grammar_tip": {
+    "title": "Family & possessives",
+    "explanation_pt": "my, your, his, her, its, our, their.",
+    "examples": [
+     "This is my brother's wife.",
+     "Do you have any children?",
+     "Her parents live in Rio."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "This is my brother's wife.",
+    "Do you have any children?",
+    "Her parents live in Rio.",
+    "I'm an only child.",
+    "Our family is small."
+   ],
+   "quiz": [
+    {
+     "q": "'O carro do João' =",
+     "o": [
+      "the car of João",
+      "João's car",
+      "João car's"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "She ___ two kids.",
+     "o": [
+      "have",
+      "has",
+      "is"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Família e possessivos' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Family & possessives'.",
+   "culture_fact": ""
+  },
+  "intermediate": {
+   "theme": "Revisão: Modais: must, have to, might",
+   "words": [
+    {
+     "en": "have to",
+     "pt": "ter que",
+     "ipa": "",
+     "example": "I have to work tomorrow.",
+     "example_pt": "Tenho que trabalhar amanhã."
+    },
+    {
+     "en": "must",
+     "pt": "dever (forte)",
+     "ipa": "",
+     "example": "You mustn't smoke here.",
+     "example_pt": "Você não pode fumar aqui."
+    },
+    {
+     "en": "allowed",
+     "pt": "permitido",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "necessary",
+     "pt": "necessário",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "allowed to",
+     "pt": "ter permissão para",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "I have to work tomorrow.",
+    "pt": "Tenho que trabalhar amanhã.",
+    "when": "Expressar obrigação, proibição e possibilidade."
+   },
+   "idiom": {
+    "en": "Hang in there",
+    "pt": "Aguenta firme",
+    "example": "Exams are almost over. Hang in there!"
+   },
+   "grammar_tip": {
+    "title": "Modals of obligation & possibility",
+    "explanation_pt": "HAVE TO = obrigação externa; MUST = obrigação forte/pessoal ou regra escrita.",
+    "examples": [
+     "I have to work tomorrow.",
+     "You mustn't smoke here.",
+     "You don't have to come if you don't want to."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "I have to work tomorrow.",
+    "You mustn't smoke here.",
+    "You don't have to come if you don't want to.",
+    "It might be a good idea.",
+    "She must be exhausted."
+   ],
+   "quiz": [
+    {
+     "q": "'Você não precisa pagar' =",
+     "o": [
+      "You mustn't pay.",
+      "You don't have to pay.",
+      "You can't pay."
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "It ___ rain later. (talvez)",
+     "o": [
+      "might",
+      "must",
+      "has to"
+     ],
+     "a": 0,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Modais: must, have to, might' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Modals of obligation & possibility'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: 3º condicional, wish e arrependimentos",
+   "words": [
+    {
+     "en": "if only",
+     "pt": "se ao menos",
+     "ipa": "",
+     "example": "If I had known, I would have helped.",
+     "example_pt": "Se eu soubesse, teria ajudado."
+    },
+    {
+     "en": "lucky",
+     "pt": "sortudo",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "should have",
+     "pt": "deveria ter",
+     "ipa": "",
+     "example": "You should have told me earlier.",
+     "example_pt": "Você deveria ter me contado antes."
+    },
+    {
+     "en": "regret",
+     "pt": "arrependimento",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "wish",
+     "pt": "desejar",
+     "ipa": "",
+     "example": "I wish I had more free time.",
+     "example_pt": "Queria ter mais tempo livre."
+    }
+   ],
+   "phrase": {
+    "en": "If I had known, I would have helped.",
+    "pt": "Se eu soubesse, teria ajudado.",
+    "when": "Falar de passado hipotético e arrependimentos."
+   },
+   "idiom": {
+    "en": "No worries",
+    "pt": "Sem problemas",
+    "example": "— Sorry I'm late! — No worries."
+   },
+   "grammar_tip": {
+    "title": "Third conditional & wish",
+    "explanation_pt": "3º: If + past perfect, would have + particípio: 'If I had studied, I would have passed'.",
+    "examples": [
+     "If I had known, I would have helped.",
+     "I wish I had more free time.",
+     "You should have told me earlier."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "If I had known, I would have helped.",
+    "I wish I had more free time.",
+    "You should have told me earlier.",
+    "I could have done better.",
+    "If only I had listened!"
+   ],
+   "quiz": [
+    {
+     "q": "If I had left earlier, I ___ the train.",
+     "o": [
+      "would catch",
+      "would have caught",
+      "will catch"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "I wish I ___ taller. (presente)",
+     "o": [
+      "am",
+      "were",
+      "will be"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema '3º condicional, wish e arrependimentos' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Third conditional & wish'.",
+   "culture_fact": ""
+  }
+ }
+}
