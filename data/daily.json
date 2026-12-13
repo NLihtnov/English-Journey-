@@ -1,63 +1,63 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "source": "bank",
  "levels": {
   "basic": {
-   "theme": "Revisão: Família e possessivos",
+   "theme": "Revisão: Rotina: presente simples",
    "words": [
     {
-     "en": "cousin",
-     "pt": "primo(a)",
+     "en": "always",
+     "pt": "sempre",
+     "ipa": "",
+     "example": "He always takes the bus.",
+     "example_pt": "Ele sempre pega o ônibus."
+    },
+    {
+     "en": "cook",
+     "pt": "cozinhar",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "husband",
-     "pt": "marido",
+     "en": "work",
+     "pt": "trabalhar",
+     "ipa": "",
+     "example": "Do you work on Saturdays?",
+     "example_pt": "Você trabalha aos sábados?"
+    },
+    {
+     "en": "never",
+     "pt": "nunca",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "mother",
-     "pt": "mãe",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
-    },
-    {
-     "en": "brother",
-     "pt": "irmão",
-     "ipa": "",
-     "example": "This is my brother's wife.",
-     "example_pt": "Esta é a esposa do meu irmão."
-    },
-    {
-     "en": "son",
-     "pt": "filho",
+     "en": "have breakfast",
+     "pt": "tomar café da manhã",
      "ipa": "",
      "example": "",
      "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "This is my brother's wife.",
-    "pt": "Esta é a esposa do meu irmão.",
-    "when": "Falar da família e de posse (my, your, 's)."
+    "en": "I usually wake up at seven.",
+    "pt": "Eu geralmente acordo às sete.",
+    "when": "Descrever hábitos e rotina."
    },
    "idiom": {
-    "en": "Get the hang of it",
-    "pt": "Pegar o jeito",
-    "example": "Driving is hard at first, but you'll get the hang of it."
+    "en": "On the same page",
+    "pt": "Na mesma página",
+    "example": "Let's talk to make sure we're on the same page."
    },
    "grammar_tip": {
-    "title": "Family & possessives",
-    "explanation_pt": "my, your, his, her, its, our, their.",
+    "title": "Daily routine: simple present",
+    "explanation_pt": "I/you/we/they work · he/she/it works (+s!).",
     "examples": [
-     "This is my brother's wife.",
-     "Do you have any children?",
-     "Her parents live in Rio."
+     "I usually wake up at seven.",
+     "She doesn't drink coffee.",
+     "Do you work on Saturdays?"
     ]
    },
    "story": {
@@ -66,94 +66,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "This is my brother's wife.",
-    "Do you have any children?",
-    "Her parents live in Rio.",
-    "I'm an only child.",
-    "Our family is small."
+    "I usually wake up at seven.",
+    "She doesn't drink coffee.",
+    "Do you work on Saturdays?",
+    "He always takes the bus.",
+    "What do you do? — I'm a nurse."
    ],
    "quiz": [
     {
-     "q": "'O carro do João' =",
+     "q": "He ___ in a bank.",
      "o": [
-      "the car of João",
-      "João's car",
-      "João car's"
+      "work",
+      "works",
+      "working"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "She ___ two kids.",
+     "q": "___ she like pizza?",
      "o": [
-      "have",
-      "has",
-      "is"
+      "Do",
+      "Does",
+      "Is"
      ],
      "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Família e possessivos' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Family & possessives'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Rotina: presente simples' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Daily routine: simple present'.",
    "culture_fact": ""
   },
   "intermediate": {
-   "theme": "Revisão: Modais: must, have to, might",
+   "theme": "Revisão: Condicionais 0, 1 e 2",
    "words": [
     {
-     "en": "have to",
-     "pt": "ter que",
-     "ipa": "",
-     "example": "I have to work tomorrow.",
-     "example_pt": "Tenho que trabalhar amanhã."
-    },
-    {
-     "en": "must",
-     "pt": "dever (forte)",
-     "ipa": "",
-     "example": "You mustn't smoke here.",
-     "example_pt": "Você não pode fumar aqui."
-    },
-    {
-     "en": "allowed",
-     "pt": "permitido",
+     "en": "imagine",
+     "pt": "imaginar",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "necessary",
-     "pt": "necessário",
+     "en": "rich",
+     "pt": "rico",
+     "ipa": "",
+     "example": "What would you do if you were rich?",
+     "example_pt": "O que você faria se fosse rico?"
+    },
+    {
+     "en": "lottery",
+     "pt": "loteria",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "allowed to",
-     "pt": "ter permissão para",
+     "en": "unless",
+     "pt": "a menos que",
+     "ipa": "",
+     "example": "Unless you study, you won't pass.",
+     "example_pt": "A menos que estude, você não vai passar."
+    },
+    {
+     "en": "win",
+     "pt": "ganhar",
      "ipa": "",
      "example": "",
      "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "I have to work tomorrow.",
-    "pt": "Tenho que trabalhar amanhã.",
-    "when": "Expressar obrigação, proibição e possibilidade."
+    "en": "If it rains, I'll stay home.",
+    "pt": "Se chover, vou ficar em casa.",
+    "when": "Falar de verdades, possibilidades reais e hipóteses."
    },
    "idiom": {
-    "en": "Hang in there",
-    "pt": "Aguenta firme",
-    "example": "Exams are almost over. Hang in there!"
+    "en": "Piece of cake",
+    "pt": "Moleza",
+    "example": "The test was a piece of cake."
    },
    "grammar_tip": {
-    "title": "Modals of obligation & possibility",
-    "explanation_pt": "HAVE TO = obrigação externa; MUST = obrigação forte/pessoal ou regra escrita.",
+    "title": "Zero, first & second conditionals",
+    "explanation_pt": "Zero: If + presente, presente (verdades): 'If you heat ice, it melts'.",
     "examples": [
-     "I have to work tomorrow.",
-     "You mustn't smoke here.",
-     "You don't have to come if you don't want to."
+     "If it rains, I'll stay home.",
+     "If I had more time, I would learn to play the piano.",
+     "If I were you, I'd accept the offer."
     ]
    },
    "story": {
@@ -162,132 +162,132 @@
     "translation_pt": ""
    },
    "dictation": [
-    "I have to work tomorrow.",
-    "You mustn't smoke here.",
-    "You don't have to come if you don't want to.",
-    "It might be a good idea.",
-    "She must be exhausted."
+    "If it rains, I'll stay home.",
+    "If I had more time, I would learn to play the piano.",
+    "If I were you, I'd accept the offer.",
+    "Unless you study, you won't pass.",
+    "What would you do if you were rich?"
    ],
    "quiz": [
     {
-     "q": "'Você não precisa pagar' =",
+     "q": "If I ___ rich, I would buy a boat.",
      "o": [
-      "You mustn't pay.",
-      "You don't have to pay.",
-      "You can't pay."
+      "am",
+      "was/were",
+      "will be"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "It ___ rain later. (talvez)",
+     "q": "If you study, you ___ pass.",
      "o": [
-      "might",
-      "must",
-      "has to"
+      "would",
+      "will",
+      "would have"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Condicionais 0, 1 e 2' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Zero, first & second conditionals'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: Past perfect e perfect continuous",
+   "words": [
+    {
+     "en": "how long",
+     "pt": "há quanto tempo",
+     "ipa": "",
+     "example": "How long have you been waiting?",
+     "example_pt": "Há quanto tempo você está esperando?"
+    },
+    {
+     "en": "before",
+     "pt": "antes",
+     "ipa": "",
+     "example": "She had never seen snow before.",
+     "example_pt": "Ela nunca tinha visto neve."
+    },
+    {
+     "en": "after",
+     "pt": "depois",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "so far",
+     "pt": "até agora",
+     "ipa": "",
+     "example": "So far, so good.",
+     "example_pt": "Até agora, tudo bem."
+    },
+    {
+     "en": "had already",
+     "pt": "já tinha",
+     "ipa": "",
+     "example": "By the time we arrived, the movie had already started.",
+     "example_pt": "Quando chegamos, o filme já tinha começado."
+    }
+   ],
+   "phrase": {
+    "en": "By the time we arrived, the movie had already started.",
+    "pt": "Quando chegamos, o filme já tinha começado.",
+    "when": "Mostrar a ordem dos eventos e a duração."
+   },
+   "idiom": {
+    "en": "Break a leg",
+    "pt": "Boa sorte (antes de apresentação)",
+    "example": "You have an interview today? Break a leg!"
+   },
+   "grammar_tip": {
+    "title": "Perfect tenses",
+    "explanation_pt": "Past perfect (had + particípio) = passado do passado: 'When I arrived, the film had started'.",
+    "examples": [
+     "By the time we arrived, the movie had already started.",
+     "I've been learning English for six months.",
+     "She had never seen snow before."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "By the time we arrived, the movie had already started.",
+    "I've been learning English for six months.",
+    "She had never seen snow before.",
+    "How long have you been waiting?",
+    "So far, so good."
+   ],
+   "quiz": [
+    {
+     "q": "I ___ for two hours. (e ainda estou)",
+     "o": [
+      "studied",
+      "have been studying",
+      "had studied"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "When I got there, she ___.",
+     "o": [
+      "had left",
+      "has left",
+      "leaves"
      ],
      "a": 0,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Modais: must, have to, might' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Modals of obligation & possibility'.",
-   "culture_fact": ""
-  },
-  "advanced": {
-   "theme": "Revisão: 3º condicional, wish e arrependimentos",
-   "words": [
-    {
-     "en": "if only",
-     "pt": "se ao menos",
-     "ipa": "",
-     "example": "If I had known, I would have helped.",
-     "example_pt": "Se eu soubesse, teria ajudado."
-    },
-    {
-     "en": "lucky",
-     "pt": "sortudo",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
-    },
-    {
-     "en": "should have",
-     "pt": "deveria ter",
-     "ipa": "",
-     "example": "You should have told me earlier.",
-     "example_pt": "Você deveria ter me contado antes."
-    },
-    {
-     "en": "regret",
-     "pt": "arrependimento",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
-    },
-    {
-     "en": "wish",
-     "pt": "desejar",
-     "ipa": "",
-     "example": "I wish I had more free time.",
-     "example_pt": "Queria ter mais tempo livre."
-    }
-   ],
-   "phrase": {
-    "en": "If I had known, I would have helped.",
-    "pt": "Se eu soubesse, teria ajudado.",
-    "when": "Falar de passado hipotético e arrependimentos."
-   },
-   "idiom": {
-    "en": "No worries",
-    "pt": "Sem problemas",
-    "example": "— Sorry I'm late! — No worries."
-   },
-   "grammar_tip": {
-    "title": "Third conditional & wish",
-    "explanation_pt": "3º: If + past perfect, would have + particípio: 'If I had studied, I would have passed'.",
-    "examples": [
-     "If I had known, I would have helped.",
-     "I wish I had more free time.",
-     "You should have told me earlier."
-    ]
-   },
-   "story": {
-    "title": "",
-    "text": "",
-    "translation_pt": ""
-   },
-   "dictation": [
-    "If I had known, I would have helped.",
-    "I wish I had more free time.",
-    "You should have told me earlier.",
-    "I could have done better.",
-    "If only I had listened!"
-   ],
-   "quiz": [
-    {
-     "q": "If I had left earlier, I ___ the train.",
-     "o": [
-      "would catch",
-      "would have caught",
-      "will catch"
-     ],
-     "a": 1,
-     "explain": ""
-    },
-    {
-     "q": "I wish I ___ taller. (presente)",
-     "o": [
-      "am",
-      "were",
-      "will be"
-     ],
-     "a": 1,
-     "explain": ""
-    }
-   ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema '3º condicional, wish e arrependimentos' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Third conditional & wish'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Past perfect e perfect continuous' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Perfect tenses'.",
    "culture_fact": ""
   }
  }
