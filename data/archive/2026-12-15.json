@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-15",
+ "source": "bank",
+ "levels": {
+  "basic": {
+   "theme": "Revisão: Comida e pedidos",
+   "words": [
+    {
+     "en": "menu",
+     "pt": "cardápio",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "water",
+     "pt": "água",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "beans",
+     "pt": "feijão",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "delicious",
+     "pt": "delicioso",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "meat",
+     "pt": "carne",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "Can I have a coffee, please?",
+    "pt": "Pode me ver um café, por favor?",
+    "when": "Pedir em restaurante/café e falar do que gosta."
+   },
+   "idiom": {
+    "en": "No worries",
+    "pt": "Sem problemas",
+    "example": "— Sorry I'm late! — No worries."
+   },
+   "grammar_tip": {
+    "title": "Food & ordering",
+    "explanation_pt": "Pedido educado: 'Can I have…?' / 'I'd like…' (I would like).",
+    "examples": [
+     "Can I have a coffee, please?",
+     "I'd like the chicken with rice.",
+     "Could we have the bill, please?"
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "Can I have a coffee, please?",
+    "I'd like the chicken with rice.",
+    "Could we have the bill, please?",
+    "Do you have any vegetarian options?",
+    "For here or to go?"
+   ],
+   "quiz": [
+    {
+     "q": "Is there ___ milk?",
+     "o": [
+      "some",
+      "any",
+      "a"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "Forma mais educada:",
+     "o": [
+      "I want water.",
+      "Give me water.",
+      "Could I have some water?"
+     ],
+     "a": 2,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Comida e pedidos' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Food & ordering'.",
+   "culture_fact": ""
+  },
+  "intermediate": {
+   "theme": "Revisão: Contar histórias: past continuous",
+   "words": [
+    {
+     "en": "happen",
+     "pt": "acontecer",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "surprised",
+     "pt": "surpreso",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "when",
+     "pt": "quando",
+     "ipa": "",
+     "example": "I was walking home when it started to rain.",
+     "example_pt": "Eu estava voltando para casa quando começou a chover."
+    },
+    {
+     "en": "finally",
+     "pt": "finalmente",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "suddenly",
+     "pt": "de repente",
+     "ipa": "",
+     "example": "Suddenly, the lights went out.",
+     "example_pt": "De repente, as luzes se apagaram."
+    }
+   ],
+   "phrase": {
+    "en": "I was walking home when it started to rain.",
+    "pt": "Eu estava voltando para casa quando começou a chover.",
+    "when": "Narrar histórias com cenário e interrupções."
+   },
+   "idiom": {
+    "en": "I'm all ears",
+    "pt": "Sou todo ouvidos",
+    "example": "Tell me what happened. I'm all ears."
+   },
+   "grammar_tip": {
+    "title": "Storytelling: past continuous",
+    "explanation_pt": "was/were + ING = ação em andamento no passado: 'I was sleeping'.",
+    "examples": [
+     "I was walking home when it started to rain.",
+     "While she was sleeping, someone called.",
+     "Suddenly, the lights went out."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "I was walking home when it started to rain.",
+    "While she was sleeping, someone called.",
+    "Suddenly, the lights went out.",
+    "What were you doing at 10 pm?",
+    "In the end, everything worked out."
+   ],
+   "quiz": [
+    {
+     "q": "I ___ TV when you called.",
+     "o": [
+      "watched",
+      "was watching",
+      "am watching"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'De repente' =",
+     "o": [
+      "suddenly",
+      "slowly",
+      "already"
+     ],
+     "a": 0,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Contar histórias: past continuous' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Storytelling: past continuous'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: Inglês profissional: e-mails e reuniões",
+   "words": [
+    {
+     "en": "attached",
+     "pt": "em anexo",
+     "ipa": "",
+     "example": "Please find attached the report.",
+     "example_pt": "Segue em anexo o relatório."
+    },
+    {
+     "en": "budget",
+     "pt": "orçamento",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "ASAP",
+     "pt": "o quanto antes",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "proposal",
+     "pt": "proposta",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "update",
+     "pt": "atualização",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "Please find attached the report.",
+    "pt": "Segue em anexo o relatório.",
+    "when": "Escrever e-mails, participar e conduzir reuniões."
+   },
+   "idiom": {
+    "en": "Better late than never",
+    "pt": "Antes tarde do que nunca",
+    "example": "You started English at 40? Better late than never!"
+   },
+   "grammar_tip": {
+    "title": "Business English",
+    "explanation_pt": "Abrir e-mail: 'I hope this email finds you well' / 'I'm writing to…'.",
+    "examples": [
+     "Please find attached the report.",
+     "I'm just following up on my last email.",
+     "Could we schedule a call for Thursday?"
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "Please find attached the report.",
+    "I'm just following up on my last email.",
+    "Could we schedule a call for Thursday?",
+    "Sorry to interrupt, can I add something?",
+    "Let's circle back to this next week."
+   ],
+   "quiz": [
+    {
+     "q": "'Segue em anexo' =",
+     "o": [
+      "Follow attached",
+      "Please find attached",
+      "Attached go"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'Follow up' significa:",
+     "o": [
+      "seguir alguém",
+      "dar seguimento",
+      "subir"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Inglês profissional: e-mails e reuniões' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Business English'.",
+   "culture_fact": ""
+  }
+ }
+}
