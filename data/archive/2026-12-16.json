@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-16",
+ "source": "bank",
+ "levels": {
+  "basic": {
+   "theme": "Revisão: Casa e there is / there are",
+   "words": [
+    {
+     "en": "under",
+     "pt": "embaixo de",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "living room",
+     "pt": "sala",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "table",
+     "pt": "mesa",
+     "ipa": "",
+     "example": "There are two chairs next to the table.",
+     "example_pt": "Tem duas cadeiras ao lado da mesa."
+    },
+    {
+     "en": "chair",
+     "pt": "cadeira",
+     "ipa": "",
+     "example": "There are two chairs next to the table.",
+     "example_pt": "Tem duas cadeiras ao lado da mesa."
+    },
+    {
+     "en": "bedroom",
+     "pt": "quarto",
+     "ipa": "",
+     "example": "There is a big window in my bedroom.",
+     "example_pt": "Tem uma janela grande no meu quarto."
+    }
+   ],
+   "phrase": {
+    "en": "There is a big window in my bedroom.",
+    "pt": "Tem uma janela grande no meu quarto.",
+    "when": "Descrever sua casa e onde as coisas estão."
+   },
+   "idiom": {
+    "en": "Break a leg",
+    "pt": "Boa sorte (antes de apresentação)",
+    "example": "You have an interview today? Break a leg!"
+   },
+   "grammar_tip": {
+    "title": "Home & there is/are",
+    "explanation_pt": "THERE IS + singular, THERE ARE + plural (= 'tem/há').",
+    "examples": [
+     "There is a big window in my bedroom.",
+     "There are two chairs next to the table.",
+     "Is there a bathroom here?"
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "There is a big window in my bedroom.",
+    "There are two chairs next to the table.",
+    "Is there a bathroom here?",
+    "The keys are on the table.",
+    "My apartment has three rooms."
+   ],
+   "quiz": [
+    {
+     "q": "___ two cats in the garden.",
+     "o": [
+      "There is",
+      "There are",
+      "Have"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'Embaixo da cama' =",
+     "o": [
+      "on the bed",
+      "under the bed",
+      "behind the bed"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Casa e there is / there are' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Home & there is/are'.",
+   "culture_fact": ""
+  },
+  "intermediate": {
+   "theme": "Revisão: Gerúndio x infinitivo",
+   "words": [
+    {
+     "en": "decide",
+     "pt": "decidir",
+     "ipa": "",
+     "example": "I decided to change jobs.",
+     "example_pt": "Decidi mudar de emprego."
+    },
+    {
+     "en": "hope",
+     "pt": "esperar (desejo)",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "used to",
+     "pt": "costumava",
+     "ipa": "",
+     "example": "I used to play soccer.",
+     "example_pt": "Eu costumava jogar futebol."
+    },
+    {
+     "en": "avoid",
+     "pt": "evitar",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "suggest",
+     "pt": "sugerir",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "I enjoy learning languages.",
+    "pt": "Eu curto aprender idiomas.",
+    "when": "Saber quando usar -ING ou TO depois de verbos."
+   },
+   "idiom": {
+    "en": "Speak of the devil",
+    "pt": "Falando no diabo",
+    "example": "Speak of the devil! We were just talking about you."
+   },
+   "grammar_tip": {
+    "title": "Gerunds vs infinitives",
+    "explanation_pt": "+ ING: enjoy, avoid, finish, mind, keep, suggest ('I enjoy reading').",
+    "examples": [
+     "I enjoy learning languages.",
+     "Would you mind closing the door?",
+     "I decided to change jobs."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "I enjoy learning languages.",
+    "Would you mind closing the door?",
+    "I decided to change jobs.",
+    "I'm looking forward to seeing you.",
+    "I used to play soccer."
+   ],
+   "quiz": [
+    {
+     "q": "I enjoy ___.",
+     "o": [
+      "to swim",
+      "swimming",
+      "swim"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "She decided ___.",
+     "o": [
+      "to leave",
+      "leaving",
+      "leave"
+     ],
+     "a": 0,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Gerúndio x infinitivo' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Gerunds vs infinitives'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: Idioms e expressões do dia a dia",
+   "words": [
+    {
+     "en": "call it a day",
+     "pt": "encerrar por hoje",
+     "ipa": "",
+     "example": "Let's call it a day.",
+     "example_pt": "Vamos encerrar por hoje."
+    },
+    {
+     "en": "once in a blue moon",
+     "pt": "muito raramente",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "break the ice",
+     "pt": "quebrar o gelo",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "get the hang of",
+     "pt": "pegar o jeito",
+     "ipa": "",
+     "example": "You'll get the hang of it.",
+     "example_pt": "Você vai pegar o jeito."
+    },
+    {
+     "en": "piece of cake",
+     "pt": "moleza",
+     "ipa": "",
+     "example": "The test was a piece of cake.",
+     "example_pt": "A prova foi moleza."
+    }
+   ],
+   "phrase": {
+    "en": "The test was a piece of cake.",
+    "pt": "A prova foi moleza.",
+    "when": "Entender e usar as expressões idiomáticas mais frequentes."
+   },
+   "idiom": {
+    "en": "Hang in there",
+    "pt": "Aguenta firme",
+    "example": "Exams are almost over. Hang in there!"
+   },
+   "grammar_tip": {
+    "title": "Idioms & everyday expressions",
+    "explanation_pt": "Idioms não se traduzem palavra por palavra.",
+    "examples": [
+     "The test was a piece of cake.",
+     "I'm feeling a bit under the weather.",
+     "Let's call it a day."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "The test was a piece of cake.",
+    "I'm feeling a bit under the weather.",
+    "Let's call it a day.",
+    "You'll get the hang of it.",
+    "That phone costs an arm and a leg."
+   ],
+   "quiz": [
+    {
+     "q": "'Piece of cake' =",
+     "o": [
+      "pedaço de bolo literal",
+      "moleza",
+      "festa"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'Let's call it a day' =",
+     "o": [
+      "vamos ligar amanhã",
+      "vamos encerrar por hoje",
+      "vamos dar nome ao dia"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Idioms e expressões do dia a dia' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Idioms & everyday expressions'.",
+   "culture_fact": ""
+  }
+ }
+}
