@@ -1,63 +1,63 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "source": "bank",
  "levels": {
   "basic": {
-   "theme": "Revisão: Casa e there is / there are",
+   "theme": "Revisão: Can / can't: habilidades e pedidos",
    "words": [
     {
-     "en": "under",
-     "pt": "embaixo de",
+     "en": "speak",
+     "pt": "falar",
+     "ipa": "",
+     "example": "I can speak a little English.",
+     "example_pt": "Eu falo um pouco de inglês."
+    },
+    {
+     "en": "help",
+     "pt": "ajudar",
+     "ipa": "",
+     "example": "Can you help me, please?",
+     "example_pt": "Você pode me ajudar?"
+    },
+    {
+     "en": "well",
+     "pt": "bem",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "living room",
-     "pt": "sala",
+     "en": "drive",
+     "pt": "dirigir",
+     "ipa": "",
+     "example": "She can't drive.",
+     "example_pt": "Ela não sabe dirigir."
+    },
+    {
+     "en": "play",
+     "pt": "jogar/tocar",
      "ipa": "",
      "example": "",
      "example_pt": ""
-    },
-    {
-     "en": "table",
-     "pt": "mesa",
-     "ipa": "",
-     "example": "There are two chairs next to the table.",
-     "example_pt": "Tem duas cadeiras ao lado da mesa."
-    },
-    {
-     "en": "chair",
-     "pt": "cadeira",
-     "ipa": "",
-     "example": "There are two chairs next to the table.",
-     "example_pt": "Tem duas cadeiras ao lado da mesa."
-    },
-    {
-     "en": "bedroom",
-     "pt": "quarto",
-     "ipa": "",
-     "example": "There is a big window in my bedroom.",
-     "example_pt": "Tem uma janela grande no meu quarto."
     }
    ],
    "phrase": {
-    "en": "There is a big window in my bedroom.",
-    "pt": "Tem uma janela grande no meu quarto.",
-    "when": "Descrever sua casa e onde as coisas estão."
+    "en": "I can speak a little English.",
+    "pt": "Eu falo um pouco de inglês.",
+    "when": "Falar de habilidades, permissões e fazer pedidos."
    },
    "idiom": {
-    "en": "Break a leg",
-    "pt": "Boa sorte (antes de apresentação)",
-    "example": "You have an interview today? Break a leg!"
+    "en": "It's up to you",
+    "pt": "Você que sabe / depende de você",
+    "example": "Pizza or sushi? It's up to you."
    },
    "grammar_tip": {
-    "title": "Home & there is/are",
-    "explanation_pt": "THERE IS + singular, THERE ARE + plural (= 'tem/há').",
+    "title": "Can & can't",
+    "explanation_pt": "CAN + verbo base, igual para todas as pessoas: 'She can swim'.",
     "examples": [
-     "There is a big window in my bedroom.",
-     "There are two chairs next to the table.",
-     "Is there a bathroom here?"
+     "I can speak a little English.",
+     "Can you help me, please?",
+     "She can't drive."
     ]
    },
    "story": {
@@ -66,94 +66,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "There is a big window in my bedroom.",
-    "There are two chairs next to the table.",
-    "Is there a bathroom here?",
-    "The keys are on the table.",
-    "My apartment has three rooms."
+    "I can speak a little English.",
+    "Can you help me, please?",
+    "She can't drive.",
+    "Could you open the window?",
+    "Can I sit here?"
    ],
    "quiz": [
     {
-     "q": "___ two cats in the garden.",
+     "q": "He ___ play the guitar.",
      "o": [
-      "There is",
-      "There are",
-      "Have"
+      "cans",
+      "can",
+      "can to"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "'Embaixo da cama' =",
+     "q": "Pedido mais educado:",
      "o": [
-      "on the bed",
-      "under the bed",
-      "behind the bed"
+      "Can you…?",
+      "Could you…?",
+      "You help?"
      ],
      "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Casa e there is / there are' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Home & there is/are'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Can / can't: habilidades e pedidos' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Can & can't'.",
    "culture_fact": ""
   },
   "intermediate": {
-   "theme": "Revisão: Gerúndio x infinitivo",
+   "theme": "Revisão: Connected speech: entender nativos",
    "words": [
     {
-     "en": "decide",
-     "pt": "decidir",
+     "en": "kinda",
+     "pt": "kind of",
      "ipa": "",
-     "example": "I decided to change jobs.",
-     "example_pt": "Decidi mudar de emprego."
+     "example": "I dunno, it's kinda weird.",
+     "example_pt": "Sei lá, é meio estranho."
     },
     {
-     "en": "hope",
-     "pt": "esperar (desejo)",
+     "en": "gonna",
+     "pt": "going to",
      "ipa": "",
-     "example": "",
-     "example_pt": ""
+     "example": "I'm gonna grab a coffee. Wanna come?",
+     "example_pt": "Vou pegar um café. Quer vir?"
     },
     {
-     "en": "used to",
-     "pt": "costumava",
+     "en": "wanna",
+     "pt": "want to",
      "ipa": "",
-     "example": "I used to play soccer.",
-     "example_pt": "Eu costumava jogar futebol."
+     "example": "I'm gonna grab a coffee. Wanna come?",
+     "example_pt": "Vou pegar um café. Quer vir?"
     },
     {
-     "en": "avoid",
-     "pt": "evitar",
+     "en": "gotta",
+     "pt": "got to / have got to",
      "ipa": "",
-     "example": "",
-     "example_pt": ""
+     "example": "I gotta go.",
+     "example_pt": "Tenho que ir."
     },
     {
-     "en": "suggest",
-     "pt": "sugerir",
+     "en": "lemme",
+     "pt": "let me",
      "ipa": "",
-     "example": "",
-     "example_pt": ""
+     "example": "Lemme think about it.",
+     "example_pt": "Deixa eu pensar."
     }
    ],
    "phrase": {
-    "en": "I enjoy learning languages.",
-    "pt": "Eu curto aprender idiomas.",
-    "when": "Saber quando usar -ING ou TO depois de verbos."
+    "en": "I'm gonna grab a coffee. Wanna come?",
+    "pt": "Vou pegar um café. Quer vir?",
+    "when": "Entender o inglês falado rápido (reduções e ligações)."
    },
    "idiom": {
-    "en": "Speak of the devil",
-    "pt": "Falando no diabo",
-    "example": "Speak of the devil! We were just talking about you."
+    "en": "Easier said than done",
+    "pt": "Falar é fácil",
+    "example": "Wake up at 5 am every day? Easier said than done."
    },
    "grammar_tip": {
-    "title": "Gerunds vs infinitives",
-    "explanation_pt": "+ ING: enjoy, avoid, finish, mind, keep, suggest ('I enjoy reading').",
+    "title": "Connected speech",
+    "explanation_pt": "Ligação: 'turn it off' → 'tur-ni-toff'.",
     "examples": [
-     "I enjoy learning languages.",
-     "Would you mind closing the door?",
-     "I decided to change jobs."
+     "I'm gonna grab a coffee. Wanna come?",
+     "I dunno, it's kinda weird.",
+     "Lemme think about it."
     ]
    },
    "story": {
@@ -162,94 +162,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "I enjoy learning languages.",
-    "Would you mind closing the door?",
-    "I decided to change jobs.",
-    "I'm looking forward to seeing you.",
-    "I used to play soccer."
+    "I'm gonna grab a coffee. Wanna come?",
+    "I dunno, it's kinda weird.",
+    "Lemme think about it.",
+    "I gotta go.",
+    "Whatcha doing?"
    ],
    "quiz": [
     {
-     "q": "I enjoy ___.",
+     "q": "'Gotta' =",
      "o": [
-      "to swim",
-      "swimming",
-      "swim"
-     ],
-     "a": 1,
-     "explain": ""
-    },
-    {
-     "q": "She decided ___.",
-     "o": [
-      "to leave",
-      "leaving",
-      "leave"
+      "got a / have got to",
+      "go to",
+      "good at"
      ],
      "a": 0,
      "explain": ""
+    },
+    {
+     "q": "Em inglês americano 'water' soa como:",
+     "o": [
+      "wa-ter (T forte)",
+      "wader",
+      "warer com R"
+     ],
+     "a": 1,
+     "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Gerúndio x infinitivo' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Gerunds vs infinitives'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Connected speech: entender nativos' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Connected speech'.",
    "culture_fact": ""
   },
   "advanced": {
-   "theme": "Revisão: Idioms e expressões do dia a dia",
+   "theme": "Revisão: Collocations e vocabulário acadêmico",
    "words": [
     {
-     "en": "call it a day",
-     "pt": "encerrar por hoje",
+     "en": "approach",
+     "pt": "abordagem",
      "ipa": "",
-     "example": "Let's call it a day.",
-     "example_pt": "Vamos encerrar por hoje."
+     "example": "This approach led to a significant outcome.",
+     "example_pt": "Essa abordagem levou a um resultado significativo."
     },
     {
-     "en": "once in a blue moon",
-     "pt": "muito raramente",
+     "en": "outcome",
+     "pt": "resultado",
+     "ipa": "",
+     "example": "This approach led to a significant outcome.",
+     "example_pt": "Essa abordagem levou a um resultado significativo."
+    },
+    {
+     "en": "significant",
+     "pt": "significativo",
+     "ipa": "",
+     "example": "This approach led to a significant outcome.",
+     "example_pt": "Essa abordagem levou a um resultado significativo."
+    },
+    {
+     "en": "pay attention",
+     "pt": "prestar atenção",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "break the ice",
-     "pt": "quebrar o gelo",
+     "en": "assess",
+     "pt": "avaliar",
      "ipa": "",
      "example": "",
      "example_pt": ""
-    },
-    {
-     "en": "get the hang of",
-     "pt": "pegar o jeito",
-     "ipa": "",
-     "example": "You'll get the hang of it.",
-     "example_pt": "Você vai pegar o jeito."
-    },
-    {
-     "en": "piece of cake",
-     "pt": "moleza",
-     "ipa": "",
-     "example": "The test was a piece of cake.",
-     "example_pt": "A prova foi moleza."
     }
    ],
    "phrase": {
-    "en": "The test was a piece of cake.",
-    "pt": "A prova foi moleza.",
-    "when": "Entender e usar as expressões idiomáticas mais frequentes."
+    "en": "We need to make a decision by Friday.",
+    "pt": "Precisamos tomar uma decisão até sexta.",
+    "when": "Soar natural combinando palavras como nativos."
    },
    "idiom": {
-    "en": "Hang in there",
-    "pt": "Aguenta firme",
-    "example": "Exams are almost over. Hang in there!"
+    "en": "Piece of cake",
+    "pt": "Moleza",
+    "example": "The test was a piece of cake."
    },
    "grammar_tip": {
-    "title": "Idioms & everyday expressions",
-    "explanation_pt": "Idioms não se traduzem palavra por palavra.",
+    "title": "Collocations & academic vocabulary",
+    "explanation_pt": "Collocations: make a decision, do homework, take a risk, pay attention.",
     "examples": [
-     "The test was a piece of cake.",
-     "I'm feeling a bit under the weather.",
-     "Let's call it a day."
+     "We need to make a decision by Friday.",
+     "Sometimes you have to take a risk.",
+     "There was heavy traffic on the way."
     ]
    },
    "story": {
@@ -258,36 +258,36 @@
     "translation_pt": ""
    },
    "dictation": [
-    "The test was a piece of cake.",
-    "I'm feeling a bit under the weather.",
-    "Let's call it a day.",
-    "You'll get the hang of it.",
-    "That phone costs an arm and a leg."
+    "We need to make a decision by Friday.",
+    "Sometimes you have to take a risk.",
+    "There was heavy traffic on the way.",
+    "This approach led to a significant outcome.",
+    "The campaign aims to raise awareness."
    ],
    "quiz": [
     {
-     "q": "'Piece of cake' =",
+     "q": "Collocation correta:",
      "o": [
-      "pedaço de bolo literal",
-      "moleza",
-      "festa"
+      "do a decision",
+      "make a decision",
+      "take a decision of"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "'Let's call it a day' =",
+     "q": "Collocation correta:",
      "o": [
-      "vamos ligar amanhã",
-      "vamos encerrar por hoje",
-      "vamos dar nome ao dia"
+      "strong rain",
+      "heavy rain",
+      "big rain"
      ],
      "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Idioms e expressões do dia a dia' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Idioms & everyday expressions'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Collocations e vocabulário acadêmico' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Collocations & academic vocabulary'.",
    "culture_fact": ""
   }
  }
