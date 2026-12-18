@@ -1,63 +1,63 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "source": "bank",
  "levels": {
   "basic": {
-   "theme": "Revisão: Can / can't: habilidades e pedidos",
+   "theme": "Revisão: Presente contínuo",
    "words": [
     {
-     "en": "speak",
-     "pt": "falar",
-     "ipa": "",
-     "example": "I can speak a little English.",
-     "example_pt": "Eu falo um pouco de inglês."
-    },
-    {
-     "en": "help",
-     "pt": "ajudar",
-     "ipa": "",
-     "example": "Can you help me, please?",
-     "example_pt": "Você pode me ajudar?"
-    },
-    {
-     "en": "well",
-     "pt": "bem",
+     "en": "look for",
+     "pt": "procurar",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "drive",
-     "pt": "dirigir",
+     "en": "read",
+     "pt": "ler",
      "ipa": "",
-     "example": "She can't drive.",
-     "example_pt": "Ela não sabe dirigir."
+     "example": "",
+     "example_pt": ""
     },
     {
-     "en": "play",
-     "pt": "jogar/tocar",
+     "en": "wait",
+     "pt": "esperar",
+     "ipa": "",
+     "example": "I'm waiting for the bus.",
+     "example_pt": "Estou esperando o ônibus."
+    },
+    {
+     "en": "listen to",
+     "pt": "escutar",
+     "ipa": "",
+     "example": "Are you listening to me?",
+     "example_pt": "Você está me escutando?"
+    },
+    {
+     "en": "watch",
+     "pt": "assistir",
      "ipa": "",
      "example": "",
      "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "I can speak a little English.",
-    "pt": "Eu falo um pouco de inglês.",
-    "when": "Falar de habilidades, permissões e fazer pedidos."
+    "en": "What are you doing? — I'm cooking.",
+    "pt": "O que você está fazendo? — Cozinhando.",
+    "when": "Falar do que está acontecendo agora e planos próximos."
    },
    "idiom": {
-    "en": "It's up to you",
-    "pt": "Você que sabe / depende de você",
-    "example": "Pizza or sushi? It's up to you."
+    "en": "Better late than never",
+    "pt": "Antes tarde do que nunca",
+    "example": "You started English at 40? Better late than never!"
    },
    "grammar_tip": {
-    "title": "Can & can't",
-    "explanation_pt": "CAN + verbo base, igual para todas as pessoas: 'She can swim'.",
+    "title": "Present continuous",
+    "explanation_pt": "am/is/are + verbo-ING: 'I'm studying now'.",
     "examples": [
-     "I can speak a little English.",
-     "Can you help me, please?",
-     "She can't drive."
+     "What are you doing? — I'm cooking.",
+     "It's raining a lot today.",
+     "I'm waiting for the bus."
     ]
    },
    "story": {
@@ -66,94 +66,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "I can speak a little English.",
-    "Can you help me, please?",
-    "She can't drive.",
-    "Could you open the window?",
-    "Can I sit here?"
+    "What are you doing? — I'm cooking.",
+    "It's raining a lot today.",
+    "I'm waiting for the bus.",
+    "She's working from home this week.",
+    "Are you listening to me?"
    ],
    "quiz": [
     {
-     "q": "He ___ play the guitar.",
+     "q": "Look! It ___.",
      "o": [
-      "cans",
-      "can",
-      "can to"
+      "snows",
+      "is snowing",
+      "snow"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "Pedido mais educado:",
+     "q": "Correta:",
      "o": [
-      "Can you…?",
-      "Could you…?",
-      "You help?"
+      "I'm wanting coffee.",
+      "I want coffee.",
+      "I wanting coffee."
      ],
      "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Can / can't: habilidades e pedidos' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Can & can't'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Presente contínuo' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Present continuous'.",
    "culture_fact": ""
   },
   "intermediate": {
-   "theme": "Revisão: Connected speech: entender nativos",
+   "theme": "Revisão: Passado do to be: was / were",
    "words": [
     {
-     "en": "kinda",
-     "pt": "kind of",
+     "en": "last week",
+     "pt": "semana passada",
      "ipa": "",
-     "example": "I dunno, it's kinda weird.",
-     "example_pt": "Sei lá, é meio estranho."
+     "example": "Where were you last night?",
+     "example_pt": "Onde você estava ontem à noite?"
     },
     {
-     "en": "gonna",
-     "pt": "going to",
+     "en": "party",
+     "pt": "festa",
      "ipa": "",
-     "example": "I'm gonna grab a coffee. Wanna come?",
-     "example_pt": "Vou pegar um café. Quer vir?"
+     "example": "The party was really fun.",
+     "example_pt": "A festa foi muito divertida."
     },
     {
-     "en": "wanna",
-     "pt": "want to",
+     "en": "fun",
+     "pt": "divertido",
      "ipa": "",
-     "example": "I'm gonna grab a coffee. Wanna come?",
-     "example_pt": "Vou pegar um café. Quer vir?"
+     "example": "The party was really fun.",
+     "example_pt": "A festa foi muito divertida."
     },
     {
-     "en": "gotta",
-     "pt": "got to / have got to",
+     "en": "last night",
+     "pt": "ontem à noite",
      "ipa": "",
-     "example": "I gotta go.",
-     "example_pt": "Tenho que ir."
+     "example": "Where were you last night?",
+     "example_pt": "Onde você estava ontem à noite?"
     },
     {
-     "en": "lemme",
-     "pt": "let me",
+     "en": "born",
+     "pt": "nascido",
      "ipa": "",
-     "example": "Lemme think about it.",
-     "example_pt": "Deixa eu pensar."
+     "example": "I was born in 1995.",
+     "example_pt": "Eu nasci em 1995."
     }
    ],
    "phrase": {
-    "en": "I'm gonna grab a coffee. Wanna come?",
-    "pt": "Vou pegar um café. Quer vir?",
-    "when": "Entender o inglês falado rápido (reduções e ligações)."
+    "en": "Where were you last night?",
+    "pt": "Onde você estava ontem à noite?",
+    "when": "Falar de onde estava e como foi."
    },
    "idiom": {
-    "en": "Easier said than done",
-    "pt": "Falar é fácil",
-    "example": "Wake up at 5 am every day? Easier said than done."
+    "en": "Under the weather",
+    "pt": "Indisposto",
+    "example": "I'm a bit under the weather today."
    },
    "grammar_tip": {
-    "title": "Connected speech",
-    "explanation_pt": "Ligação: 'turn it off' → 'tur-ni-toff'.",
+    "title": "Past of to be",
+    "explanation_pt": "I/he/she/it WAS · you/we/they WERE.",
     "examples": [
-     "I'm gonna grab a coffee. Wanna come?",
-     "I dunno, it's kinda weird.",
-     "Lemme think about it."
+     "Where were you last night?",
+     "I was born in 1995.",
+     "The party was really fun."
     ]
    },
    "story": {
@@ -162,94 +162,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "I'm gonna grab a coffee. Wanna come?",
-    "I dunno, it's kinda weird.",
-    "Lemme think about it.",
-    "I gotta go.",
-    "Whatcha doing?"
+    "Where were you last night?",
+    "I was born in 1995.",
+    "The party was really fun.",
+    "There were a lot of people.",
+    "It wasn't my fault."
    ],
    "quiz": [
     {
-     "q": "'Gotta' =",
+     "q": "They ___ at the beach yesterday.",
      "o": [
-      "got a / have got to",
-      "go to",
-      "good at"
+      "was",
+      "were",
+      "are"
      ],
-     "a": 0,
+     "a": 1,
      "explain": ""
     },
     {
-     "q": "Em inglês americano 'water' soa como:",
+     "q": "'Eu nasci em…' =",
      "o": [
-      "wa-ter (T forte)",
-      "wader",
-      "warer com R"
+      "I born in…",
+      "I was born in…",
+      "I am born in…"
      ],
      "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Connected speech: entender nativos' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Connected speech'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Passado do to be: was / were' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Past of to be'.",
    "culture_fact": ""
   },
   "advanced": {
-   "theme": "Revisão: Collocations e vocabulário acadêmico",
+   "theme": "Revisão: Inversão, ênfase e estilo",
    "words": [
     {
-     "en": "approach",
-     "pt": "abordagem",
-     "ipa": "",
-     "example": "This approach led to a significant outcome.",
-     "example_pt": "Essa abordagem levou a um resultado significativo."
-    },
-    {
-     "en": "outcome",
-     "pt": "resultado",
-     "ipa": "",
-     "example": "This approach led to a significant outcome.",
-     "example_pt": "Essa abordagem levou a um resultado significativo."
-    },
-    {
-     "en": "significant",
-     "pt": "significativo",
-     "ipa": "",
-     "example": "This approach led to a significant outcome.",
-     "example_pt": "Essa abordagem levou a um resultado significativo."
-    },
-    {
-     "en": "pay attention",
-     "pt": "prestar atenção",
+     "en": "indeed",
+     "pt": "de fato",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "assess",
-     "pt": "avaliar",
+     "en": "hardly ever",
+     "pt": "quase nunca",
      "ipa": "",
      "example": "",
      "example_pt": ""
+    },
+    {
+     "en": "never have I",
+     "pt": "nunca eu",
+     "ipa": "",
+     "example": "Never have I seen such a beautiful place.",
+     "example_pt": "Nunca vi um lugar tão bonito."
+    },
+    {
+     "en": "no sooner",
+     "pt": "mal… quando",
+     "ipa": "",
+     "example": "Not only is it cheap, but it's also fast.",
+     "example_pt": "Não só é barato, como também é rápido."
+    },
+    {
+     "en": "what I mean is",
+     "pt": "o que quero dizer é",
+     "ipa": "",
+     "example": "What I really need is a vacation.",
+     "example_pt": "O que eu realmente preciso é de férias."
     }
    ],
    "phrase": {
-    "en": "We need to make a decision by Friday.",
-    "pt": "Precisamos tomar uma decisão até sexta.",
-    "when": "Soar natural combinando palavras como nativos."
+    "en": "Never have I seen such a beautiful place.",
+    "pt": "Nunca vi um lugar tão bonito.",
+    "when": "Usar estruturas avançadas para dar ênfase e variar o estilo."
    },
    "idiom": {
-    "en": "Piece of cake",
-    "pt": "Moleza",
-    "example": "The test was a piece of cake."
+    "en": "Let's call it a day",
+    "pt": "Vamos encerrar por hoje",
+    "example": "We've worked enough. Let's call it a day."
    },
    "grammar_tip": {
-    "title": "Collocations & academic vocabulary",
-    "explanation_pt": "Collocations: make a decision, do homework, take a risk, pay attention.",
+    "title": "Inversion, emphasis & style",
+    "explanation_pt": "Inversão negativa: 'Never have I seen…', 'Not only… but also…', 'Rarely do we…'.",
     "examples": [
-     "We need to make a decision by Friday.",
-     "Sometimes you have to take a risk.",
-     "There was heavy traffic on the way."
+     "Never have I seen such a beautiful place.",
+     "Not only is it cheap, but it's also fast.",
+     "What I really need is a vacation."
     ]
    },
    "story": {
@@ -258,36 +258,36 @@
     "translation_pt": ""
    },
    "dictation": [
-    "We need to make a decision by Friday.",
-    "Sometimes you have to take a risk.",
-    "There was heavy traffic on the way.",
-    "This approach led to a significant outcome.",
-    "The campaign aims to raise awareness."
+    "Never have I seen such a beautiful place.",
+    "Not only is it cheap, but it's also fast.",
+    "What I really need is a vacation.",
+    "It was my mother who taught me to cook.",
+    "I do appreciate your help."
    ],
    "quiz": [
     {
-     "q": "Collocation correta:",
+     "q": "Never ___ such a mess.",
      "o": [
-      "do a decision",
-      "make a decision",
-      "take a decision of"
+      "I have seen",
+      "have I seen",
+      "I saw"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "Collocation correta:",
+     "q": "'Foi ela quem ligou' =",
      "o": [
-      "strong rain",
-      "heavy rain",
-      "big rain"
+      "It was her who called.",
+      "Was she called.",
+      "She was who called."
      ],
-     "a": 1,
+     "a": 0,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Collocations e vocabulário acadêmico' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Collocations & academic vocabulary'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Inversão, ênfase e estilo' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Inversion, emphasis & style'.",
    "culture_fact": ""
   }
  }
