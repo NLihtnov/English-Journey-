@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-19",
+ "source": "bank",
+ "levels": {
+  "basic": {
+   "theme": "Revisão: Cidade e direções",
+   "words": [
+    {
+     "en": "supermarket",
+     "pt": "supermercado",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "street",
+     "pt": "rua",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "turn right",
+     "pt": "vire à direita",
+     "ipa": "",
+     "example": "Go straight and turn left at the corner.",
+     "example_pt": "Siga reto e vire à esquerda na esquina."
+    },
+    {
+     "en": "station",
+     "pt": "estação",
+     "ipa": "",
+     "example": "Excuse me, how do I get to the station?",
+     "example_pt": "Com licença, como chego à estação?"
+    },
+    {
+     "en": "corner",
+     "pt": "esquina",
+     "ipa": "",
+     "example": "Go straight and turn left at the corner.",
+     "example_pt": "Siga reto e vire à esquerda na esquina."
+    }
+   ],
+   "phrase": {
+    "en": "Excuse me, how do I get to the station?",
+    "pt": "Com licença, como chego à estação?",
+    "when": "Perguntar e dar direções, nomear lugares."
+   },
+   "idiom": {
+    "en": "Hang in there",
+    "pt": "Aguenta firme",
+    "example": "Exams are almost over. Hang in there!"
+   },
+   "grammar_tip": {
+    "title": "Places & directions",
+    "explanation_pt": "Imperativo para direções: 'Turn left', 'Go straight', 'Take the second right'.",
+    "examples": [
+     "Excuse me, how do I get to the station?",
+     "Go straight and turn left at the corner.",
+     "Is it far from here?"
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "Excuse me, how do I get to the station?",
+    "Go straight and turn left at the corner.",
+    "Is it far from here?",
+    "It's next to the bank.",
+    "It's a ten-minute walk."
+   ],
+   "quiz": [
+    {
+     "q": "'Vire à direita' =",
+     "o": [
+      "Turn right",
+      "Go right",
+      "Return right"
+     ],
+     "a": 0,
+     "explain": ""
+    },
+    {
+     "q": "'São 5 minutos a pé' =",
+     "o": [
+      "It's five minutes of foot.",
+      "It's a five-minute walk.",
+      "It's five walk."
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Cidade e direções' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Places & directions'.",
+   "culture_fact": ""
+  },
+  "intermediate": {
+   "theme": "Revisão: Passado simples: verbos regulares",
+   "words": [
+    {
+     "en": "started",
+     "pt": "começou",
+     "ipa": "",
+     "example": "She started a new job last month.",
+     "example_pt": "Ela começou um emprego novo mês passado."
+    },
+    {
+     "en": "finished",
+     "pt": "terminou",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "tried",
+     "pt": "tentou",
+     "ipa": "",
+     "example": "I tried, but it didn't work.",
+     "example_pt": "Eu tentei, mas não funcionou."
+    },
+    {
+     "en": "watched",
+     "pt": "assistiu",
+     "ipa": "",
+     "example": "I watched a movie last night.",
+     "example_pt": "Eu assisti a um filme ontem à noite."
+    },
+    {
+     "en": "played",
+     "pt": "jogou",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "I watched a movie last night.",
+    "pt": "Eu assisti a um filme ontem à noite.",
+    "when": "Contar ações terminadas no passado."
+   },
+   "idiom": {
+    "en": "Get the hang of it",
+    "pt": "Pegar o jeito",
+    "example": "Driving is hard at first, but you'll get the hang of it."
+   },
+   "grammar_tip": {
+    "title": "Past simple: regular verbs",
+    "explanation_pt": "Regulares: +ED (worked, played, studied).",
+    "examples": [
+     "I watched a movie last night.",
+     "Did you call your mother?",
+     "We didn't finish the project."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "I watched a movie last night.",
+    "Did you call your mother?",
+    "We didn't finish the project.",
+    "She started a new job last month.",
+    "I tried, but it didn't work."
+   ],
+   "quiz": [
+    {
+     "q": "___ you work yesterday?",
+     "o": [
+      "Do",
+      "Did",
+      "Were"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'wanted' termina com som de:",
+     "o": [
+      "/t/",
+      "/d/",
+      "/ɪd/"
+     ],
+     "a": 2,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Passado simples: verbos regulares' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Past simple: regular verbs'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: Sotaques e compreensão nativa",
+   "words": [
+    {
+     "en": "accent",
+     "pt": "sotaque",
+     "ipa": "",
+     "example": "Where are you from? I can't place your accent.",
+     "example_pt": "De onde você é? Não consigo identificar seu sotaque."
+    },
+    {
+     "en": "cheers",
+     "pt": "valeu (UK)",
+     "ipa": "",
+     "example": "Cheers, mate!",
+     "example_pt": "Valeu, amigo!"
+    },
+    {
+     "en": "y'know",
+     "pt": "sabe (marcador)",
+     "ipa": "",
+     "example": "It's, like, really far, y'know?",
+     "example_pt": "É, tipo, muito longe, sabe?"
+    },
+    {
+     "en": "queue",
+     "pt": "fila (UK)",
+     "ipa": "",
+     "example": "I'm in the queue.",
+     "example_pt": "Estou na fila."
+    },
+    {
+     "en": "like",
+     "pt": "tipo (marcador)",
+     "ipa": "",
+     "example": "It's, like, really far, y'know?",
+     "example_pt": "É, tipo, muito longe, sabe?"
+    }
+   ],
+   "phrase": {
+    "en": "Cheers, mate!",
+    "pt": "Valeu, amigo!",
+    "when": "Entender inglês americano, britânico, australiano e não nativo."
+   },
+   "idiom": {
+    "en": "I'm all ears",
+    "pt": "Sou todo ouvidos",
+    "example": "Tell me what happened. I'm all ears."
+   },
+   "grammar_tip": {
+    "title": "Accents & native listening",
+    "explanation_pt": "Americano: R pronunciado, flap T. Britânico (RP): R mudo no final, T claro.",
+    "examples": [
+     "Cheers, mate!",
+     "I'm in the queue.",
+     "Let's take the lift."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "Cheers, mate!",
+    "I'm in the queue.",
+    "Let's take the lift.",
+    "It's, like, really far, y'know?",
+    "Where are you from? I can't place your accent."
+   ],
+   "quiz": [
+    {
+     "q": "'Lift' no Reino Unido =",
+     "o": [
+      "carona",
+      "elevador",
+      "levantar peso"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "No inglês britânico padrão, o R final em 'car':",
+     "o": [
+      "é pronunciado forte",
+      "geralmente não é pronunciado",
+      "vira L"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Sotaques e compreensão nativa' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Accents & native listening'.",
+   "culture_fact": ""
+  }
+ }
+}
