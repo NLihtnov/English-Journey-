@@ -1,63 +1,63 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "source": "bank",
  "levels": {
   "basic": {
-   "theme": "Revisão: Cidade e direções",
+   "theme": "Revisão: Sons do inglês e alfabeto",
    "words": [
     {
-     "en": "supermarket",
-     "pt": "supermercado",
+     "en": "listen",
+     "pt": "ouvir",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "street",
-     "pt": "rua",
+     "en": "word",
+     "pt": "palavra",
+     "ipa": "",
+     "example": "What does this word mean?",
+     "example_pt": "O que essa palavra significa?"
+    },
+    {
+     "en": "spell",
+     "pt": "soletrar",
+     "ipa": "",
+     "example": "How do you spell your name?",
+     "example_pt": "Como se soletra o seu nome?"
+    },
+    {
+     "en": "sound",
+     "pt": "som",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "turn right",
-     "pt": "vire à direita",
+     "en": "name",
+     "pt": "nome",
      "ipa": "",
-     "example": "Go straight and turn left at the corner.",
-     "example_pt": "Siga reto e vire à esquerda na esquina."
-    },
-    {
-     "en": "station",
-     "pt": "estação",
-     "ipa": "",
-     "example": "Excuse me, how do I get to the station?",
-     "example_pt": "Com licença, como chego à estação?"
-    },
-    {
-     "en": "corner",
-     "pt": "esquina",
-     "ipa": "",
-     "example": "Go straight and turn left at the corner.",
-     "example_pt": "Siga reto e vire à esquerda na esquina."
+     "example": "How do you spell your name?",
+     "example_pt": "Como se soletra o seu nome?"
     }
    ],
    "phrase": {
-    "en": "Excuse me, how do I get to the station?",
-    "pt": "Com licença, como chego à estação?",
-    "when": "Perguntar e dar direções, nomear lugares."
+    "en": "How do you spell your name?",
+    "pt": "Como se soletra o seu nome?",
+    "when": "Reconhecer o alfabeto, soletrar seu nome e perceber os sons que não existem em português (TH, R, vogais curtas/longas)."
    },
    "idiom": {
-    "en": "Hang in there",
-    "pt": "Aguenta firme",
-    "example": "Exams are almost over. Hang in there!"
+    "en": "Piece of cake",
+    "pt": "Moleza",
+    "example": "The test was a piece of cake."
    },
    "grammar_tip": {
-    "title": "Places & directions",
-    "explanation_pt": "Imperativo para direções: 'Turn left', 'Go straight', 'Take the second right'.",
+    "title": "Sounds & the alphabet",
+    "explanation_pt": "O alfabeto em inglês tem 26 letras, mas cerca de 44 sons.",
     "examples": [
-     "Excuse me, how do I get to the station?",
-     "Go straight and turn left at the corner.",
-     "Is it far from here?"
+     "How do you spell your name?",
+     "Can you repeat, please?",
+     "Can you speak slowly?"
     ]
    },
    "story": {
@@ -66,94 +66,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "Excuse me, how do I get to the station?",
-    "Go straight and turn left at the corner.",
-    "Is it far from here?",
-    "It's next to the bank.",
-    "It's a ten-minute walk."
+    "How do you spell your name?",
+    "Can you repeat, please?",
+    "Can you speak slowly?",
+    "What does this word mean?",
+    "I don't understand."
    ],
    "quiz": [
     {
-     "q": "'Vire à direita' =",
+     "q": "Como se pergunta 'Como se soletra?'",
      "o": [
-      "Turn right",
-      "Go right",
-      "Return right"
+      "How do you spell it?",
+      "How you write it?",
+      "What is spell?"
      ],
      "a": 0,
      "explain": ""
     },
     {
-     "q": "'São 5 minutos a pé' =",
+     "q": "Qual palavra tem o som TH?",
      "o": [
-      "It's five minutes of foot.",
-      "It's a five-minute walk.",
-      "It's five walk."
+      "think",
+      "tank",
+      "sink"
      ],
-     "a": 1,
+     "a": 0,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Cidade e direções' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Places & directions'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Sons do inglês e alfabeto' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Sounds & the alphabet'.",
    "culture_fact": ""
   },
   "intermediate": {
-   "theme": "Revisão: Passado simples: verbos regulares",
+   "theme": "Revisão: Passado simples: irregulares",
    "words": [
     {
-     "en": "started",
-     "pt": "começou",
-     "ipa": "",
-     "example": "She started a new job last month.",
-     "example_pt": "Ela começou um emprego novo mês passado."
-    },
-    {
-     "en": "finished",
-     "pt": "terminou",
+     "en": "made",
+     "pt": "fez",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "tried",
-     "pt": "tentou",
+     "en": "went",
+     "pt": "foi",
      "ipa": "",
-     "example": "I tried, but it didn't work.",
-     "example_pt": "Eu tentei, mas não funcionou."
+     "example": "I went to the beach on Sunday.",
+     "example_pt": "Fui à praia no domingo."
     },
     {
-     "en": "watched",
-     "pt": "assistiu",
+     "en": "said",
+     "pt": "disse",
      "ipa": "",
-     "example": "I watched a movie last night.",
-     "example_pt": "Eu assisti a um filme ontem à noite."
+     "example": "",
+     "example_pt": ""
     },
     {
-     "en": "played",
-     "pt": "jogou",
+     "en": "had",
+     "pt": "teve/comeu",
+     "ipa": "",
+     "example": "We had dinner at a new restaurant.",
+     "example_pt": "Jantamos num restaurante novo."
+    },
+    {
+     "en": "got",
+     "pt": "conseguiu/recebeu",
      "ipa": "",
      "example": "",
      "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "I watched a movie last night.",
-    "pt": "Eu assisti a um filme ontem à noite.",
-    "when": "Contar ações terminadas no passado."
+    "en": "I went to the beach on Sunday.",
+    "pt": "Fui à praia no domingo.",
+    "when": "Dominar os 30 verbos irregulares mais usados."
    },
    "idiom": {
-    "en": "Get the hang of it",
-    "pt": "Pegar o jeito",
-    "example": "Driving is hard at first, but you'll get the hang of it."
+    "en": "On the same page",
+    "pt": "Na mesma página",
+    "example": "Let's talk to make sure we're on the same page."
    },
    "grammar_tip": {
-    "title": "Past simple: regular verbs",
-    "explanation_pt": "Regulares: +ED (worked, played, studied).",
+    "title": "Past simple: irregular verbs",
+    "explanation_pt": "Os mais comuns: go→went, have→had, do→did, make→made, get→got, see→saw, say→said, come→came, take→took, buy→bought.",
     "examples": [
-     "I watched a movie last night.",
-     "Did you call your mother?",
-     "We didn't finish the project."
+     "I went to the beach on Sunday.",
+     "We had dinner at a new restaurant.",
+     "Did you see the game?"
     ]
    },
    "story": {
@@ -162,94 +162,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "I watched a movie last night.",
-    "Did you call your mother?",
-    "We didn't finish the project.",
-    "She started a new job last month.",
-    "I tried, but it didn't work."
+    "I went to the beach on Sunday.",
+    "We had dinner at a new restaurant.",
+    "Did you see the game?",
+    "She bought a new phone.",
+    "I thought it was easy."
    ],
    "quiz": [
     {
-     "q": "___ you work yesterday?",
+     "q": "Passado de 'buy':",
      "o": [
-      "Do",
-      "Did",
-      "Were"
+      "buyed",
+      "bought",
+      "brought"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "'wanted' termina com som de:",
+     "q": "Did she ___ to the party?",
      "o": [
-      "/t/",
-      "/d/",
-      "/ɪd/"
+      "went",
+      "go",
+      "goes"
      ],
-     "a": 2,
+     "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Passado simples: verbos regulares' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Past simple: regular verbs'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Passado simples: irregulares' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Past simple: irregular verbs'.",
    "culture_fact": ""
   },
   "advanced": {
-   "theme": "Revisão: Sotaques e compreensão nativa",
+   "theme": "Revisão: Apresentações e falar em público",
    "words": [
     {
-     "en": "accent",
-     "pt": "sotaque",
+     "en": "audience",
+     "pt": "público",
      "ipa": "",
-     "example": "Where are you from? I can't place your accent.",
-     "example_pt": "De onde você é? Não consigo identificar seu sotaque."
+     "example": "",
+     "example_pt": ""
     },
     {
-     "en": "cheers",
-     "pt": "valeu (UK)",
+     "en": "slide",
+     "pt": "slide",
      "ipa": "",
-     "example": "Cheers, mate!",
-     "example_pt": "Valeu, amigo!"
+     "example": "",
+     "example_pt": ""
     },
     {
-     "en": "y'know",
-     "pt": "sabe (marcador)",
+     "en": "wrap up",
+     "pt": "concluir",
      "ipa": "",
-     "example": "It's, like, really far, y'know?",
-     "example_pt": "É, tipo, muito longe, sabe?"
+     "example": "",
+     "example_pt": ""
     },
     {
-     "en": "queue",
-     "pt": "fila (UK)",
+     "en": "outline",
+     "pt": "estrutura/roteiro",
      "ipa": "",
-     "example": "I'm in the queue.",
-     "example_pt": "Estou na fila."
+     "example": "",
+     "example_pt": ""
     },
     {
-     "en": "like",
-     "pt": "tipo (marcador)",
+     "en": "key point",
+     "pt": "ponto principal",
      "ipa": "",
-     "example": "It's, like, really far, y'know?",
-     "example_pt": "É, tipo, muito longe, sabe?"
+     "example": "The key takeaway is…",
+     "example_pt": "A principal lição é…"
     }
    ],
    "phrase": {
-    "en": "Cheers, mate!",
-    "pt": "Valeu, amigo!",
-    "when": "Entender inglês americano, britânico, australiano e não nativo."
+    "en": "Today I'd like to talk about three things.",
+    "pt": "Hoje gostaria de falar sobre três coisas.",
+    "when": "Fazer apresentações claras e persuasivas em inglês."
    },
    "idiom": {
-    "en": "I'm all ears",
-    "pt": "Sou todo ouvidos",
-    "example": "Tell me what happened. I'm all ears."
+    "en": "Speak of the devil",
+    "pt": "Falando no diabo",
+    "example": "Speak of the devil! We were just talking about you."
    },
    "grammar_tip": {
-    "title": "Accents & native listening",
-    "explanation_pt": "Americano: R pronunciado, flap T. Britânico (RP): R mudo no final, T claro.",
+    "title": "Presentations & public speaking",
+    "explanation_pt": "Estrutura: hook → roadmap ('Today I'll cover three points') → conteúdo → conclusão.",
     "examples": [
-     "Cheers, mate!",
-     "I'm in the queue.",
-     "Let's take the lift."
+     "Today I'd like to talk about three things.",
+     "Let me give you an example.",
+     "Moving on to my next point…"
     ]
    },
    "story": {
@@ -258,36 +258,36 @@
     "translation_pt": ""
    },
    "dictation": [
-    "Cheers, mate!",
-    "I'm in the queue.",
-    "Let's take the lift.",
-    "It's, like, really far, y'know?",
-    "Where are you from? I can't place your accent."
+    "Today I'd like to talk about three things.",
+    "Let me give you an example.",
+    "Moving on to my next point…",
+    "The key takeaway is…",
+    "That's a great question. Let me get back to you on that."
    ],
    "quiz": [
     {
-     "q": "'Lift' no Reino Unido =",
+     "q": "'Takeaway' numa apresentação =",
      "o": [
-      "carona",
-      "elevador",
-      "levantar peso"
+      "comida para viagem",
+      "lição principal",
+      "pausa"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "No inglês britânico padrão, o R final em 'car':",
+     "q": "Para concluir:",
      "o": [
-      "é pronunciado forte",
-      "geralmente não é pronunciado",
-      "vira L"
+      "To wrap up…",
+      "To wrap on…",
+      "To finish up me…"
      ],
-     "a": 1,
+     "a": 0,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Sotaques e compreensão nativa' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Accents & native listening'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Apresentações e falar em público' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Presentations & public speaking'.",
    "culture_fact": ""
   }
  }
