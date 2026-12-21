@@ -1,63 +1,63 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "bank",
  "levels": {
   "basic": {
-   "theme": "Revisão: Sons do inglês e alfabeto",
+   "theme": "Revisão: Cumprimentos e apresentações",
    "words": [
     {
-     "en": "listen",
-     "pt": "ouvir",
+     "en": "hello",
+     "pt": "olá",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "word",
-     "pt": "palavra",
-     "ipa": "",
-     "example": "What does this word mean?",
-     "example_pt": "O que essa palavra significa?"
-    },
-    {
-     "en": "spell",
-     "pt": "soletrar",
-     "ipa": "",
-     "example": "How do you spell your name?",
-     "example_pt": "Como se soletra o seu nome?"
-    },
-    {
-     "en": "sound",
-     "pt": "som",
+     "en": "good night",
+     "pt": "boa noite (despedida)",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "name",
-     "pt": "nome",
+     "en": "good afternoon",
+     "pt": "boa tarde",
      "ipa": "",
-     "example": "How do you spell your name?",
-     "example_pt": "Como se soletra o seu nome?"
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "good evening",
+     "pt": "boa noite (chegando)",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "good morning",
+     "pt": "bom dia",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "How do you spell your name?",
-    "pt": "Como se soletra o seu nome?",
-    "when": "Reconhecer o alfabeto, soletrar seu nome e perceber os sons que não existem em português (TH, R, vogais curtas/longas)."
+    "en": "Hi, I'm Ana. What's your name?",
+    "pt": "Oi, sou a Ana. Qual é o seu nome?",
+    "when": "Cumprimentar, se apresentar e encerrar uma conversa curta."
    },
    "idiom": {
-    "en": "Piece of cake",
-    "pt": "Moleza",
-    "example": "The test was a piece of cake."
+    "en": "Let's call it a day",
+    "pt": "Vamos encerrar por hoje",
+    "example": "We've worked enough. Let's call it a day."
    },
    "grammar_tip": {
-    "title": "Sounds & the alphabet",
-    "explanation_pt": "O alfabeto em inglês tem 26 letras, mas cerca de 44 sons.",
+    "title": "Greetings & introductions",
+    "explanation_pt": "Formal x informal: 'Good morning' (formal) / 'Hi', 'Hey' (informal).",
     "examples": [
-     "How do you spell your name?",
-     "Can you repeat, please?",
-     "Can you speak slowly?"
+     "Hi, I'm Ana. What's your name?",
+     "Nice to meet you.",
+     "How are you? — I'm fine, thanks. And you?"
     ]
    },
    "story": {
@@ -66,94 +66,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "How do you spell your name?",
-    "Can you repeat, please?",
-    "Can you speak slowly?",
-    "What does this word mean?",
-    "I don't understand."
+    "Hi, I'm Ana. What's your name?",
+    "Nice to meet you.",
+    "How are you? — I'm fine, thanks. And you?",
+    "Where are you from? — I'm from Brazil.",
+    "See you later!"
    ],
    "quiz": [
     {
-     "q": "Como se pergunta 'Como se soletra?'",
+     "q": "Você vai dormir. Diz:",
      "o": [
-      "How do you spell it?",
-      "How you write it?",
-      "What is spell?"
+      "Good evening",
+      "Good night",
+      "Good afternoon"
      ],
-     "a": 0,
+     "a": 1,
      "explain": ""
     },
     {
-     "q": "Qual palavra tem o som TH?",
+     "q": "'Prazer em te conhecer' =",
      "o": [
-      "think",
-      "tank",
-      "sink"
+      "Nice to meet you",
+      "Nice to see you again",
+      "Good to go"
      ],
      "a": 0,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Sons do inglês e alfabeto' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Sounds & the alphabet'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Cumprimentos e apresentações' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Greetings & introductions'.",
    "culture_fact": ""
   },
   "intermediate": {
-   "theme": "Revisão: Passado simples: irregulares",
+   "theme": "Revisão: Futuro: going to e will",
    "words": [
     {
-     "en": "made",
-     "pt": "fez",
+     "en": "future",
+     "pt": "futuro",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "went",
-     "pt": "foi",
-     "ipa": "",
-     "example": "I went to the beach on Sunday.",
-     "example_pt": "Fui à praia no domingo."
-    },
-    {
-     "en": "said",
-     "pt": "disse",
+     "en": "maybe",
+     "pt": "talvez",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "had",
-     "pt": "teve/comeu",
+     "en": "promise",
+     "pt": "prometer",
      "ipa": "",
-     "example": "We had dinner at a new restaurant.",
-     "example_pt": "Jantamos num restaurante novo."
+     "example": "",
+     "example_pt": ""
     },
     {
-     "en": "got",
-     "pt": "conseguiu/recebeu",
+     "en": "plan",
+     "pt": "plano",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "goal",
+     "pt": "meta",
      "ipa": "",
      "example": "",
      "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "I went to the beach on Sunday.",
-    "pt": "Fui à praia no domingo.",
-    "when": "Dominar os 30 verbos irregulares mais usados."
+    "en": "I'm going to learn English this year.",
+    "pt": "Vou aprender inglês este ano.",
+    "when": "Falar de planos, previsões e decisões na hora."
    },
    "idiom": {
-    "en": "On the same page",
-    "pt": "Na mesma página",
-    "example": "Let's talk to make sure we're on the same page."
+    "en": "Once in a blue moon",
+    "pt": "Muito raramente",
+    "example": "I eat fast food once in a blue moon."
    },
    "grammar_tip": {
-    "title": "Past simple: irregular verbs",
-    "explanation_pt": "Os mais comuns: go→went, have→had, do→did, make→made, get→got, see→saw, say→said, come→came, take→took, buy→bought.",
+    "title": "Future: going to & will",
+    "explanation_pt": "GOING TO = plano já decidido: 'I'm going to travel in July'.",
     "examples": [
-     "I went to the beach on Sunday.",
-     "We had dinner at a new restaurant.",
-     "Did you see the game?"
+     "I'm going to learn English this year.",
+     "I'll call you later.",
+     "It will probably rain tomorrow."
     ]
    },
    "story": {
@@ -162,132 +162,132 @@
     "translation_pt": ""
    },
    "dictation": [
-    "I went to the beach on Sunday.",
-    "We had dinner at a new restaurant.",
-    "Did you see the game?",
-    "She bought a new phone.",
-    "I thought it was easy."
+    "I'm going to learn English this year.",
+    "I'll call you later.",
+    "It will probably rain tomorrow.",
+    "What are you going to do this weekend?",
+    "Don't worry, I won't forget."
    ],
    "quiz": [
     {
-     "q": "Passado de 'buy':",
+     "q": "O telefone tocou. 'Eu atendo!' =",
      "o": [
-      "buyed",
-      "bought",
-      "brought"
+      "I'm going to get it!",
+      "I'll get it!",
+      "I get it!"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "Did she ___ to the party?",
+     "q": "'Gonna' significa:",
      "o": [
-      "went",
-      "go",
-      "goes"
-     ],
-     "a": 1,
-     "explain": ""
-    }
-   ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Passado simples: irregulares' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Past simple: irregular verbs'.",
-   "culture_fact": ""
-  },
-  "advanced": {
-   "theme": "Revisão: Apresentações e falar em público",
-   "words": [
-    {
-     "en": "audience",
-     "pt": "público",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
-    },
-    {
-     "en": "slide",
-     "pt": "slide",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
-    },
-    {
-     "en": "wrap up",
-     "pt": "concluir",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
-    },
-    {
-     "en": "outline",
-     "pt": "estrutura/roteiro",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
-    },
-    {
-     "en": "key point",
-     "pt": "ponto principal",
-     "ipa": "",
-     "example": "The key takeaway is…",
-     "example_pt": "A principal lição é…"
-    }
-   ],
-   "phrase": {
-    "en": "Today I'd like to talk about three things.",
-    "pt": "Hoje gostaria de falar sobre três coisas.",
-    "when": "Fazer apresentações claras e persuasivas em inglês."
-   },
-   "idiom": {
-    "en": "Speak of the devil",
-    "pt": "Falando no diabo",
-    "example": "Speak of the devil! We were just talking about you."
-   },
-   "grammar_tip": {
-    "title": "Presentations & public speaking",
-    "explanation_pt": "Estrutura: hook → roadmap ('Today I'll cover three points') → conteúdo → conclusão.",
-    "examples": [
-     "Today I'd like to talk about three things.",
-     "Let me give you an example.",
-     "Moving on to my next point…"
-    ]
-   },
-   "story": {
-    "title": "",
-    "text": "",
-    "translation_pt": ""
-   },
-   "dictation": [
-    "Today I'd like to talk about three things.",
-    "Let me give you an example.",
-    "Moving on to my next point…",
-    "The key takeaway is…",
-    "That's a great question. Let me get back to you on that."
-   ],
-   "quiz": [
-    {
-     "q": "'Takeaway' numa apresentação =",
-     "o": [
-      "comida para viagem",
-      "lição principal",
-      "pausa"
-     ],
-     "a": 1,
-     "explain": ""
-    },
-    {
-     "q": "Para concluir:",
-     "o": [
-      "To wrap up…",
-      "To wrap on…",
-      "To finish up me…"
+      "going to",
+      "got to",
+      "want to"
      ],
      "a": 0,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Apresentações e falar em público' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Presentations & public speaking'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Futuro: going to e will' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Future: going to & will'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: Escrita avançada",
+   "words": [
+    {
+     "en": "essay",
+     "pt": "ensaio/redação",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "thesis",
+     "pt": "tese",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "in conclusion",
+     "pt": "em conclusão",
+     "ipa": "",
+     "example": "In conclusion, both sides have valid points.",
+     "example_pt": "Em conclusão, ambos os lados têm pontos válidos."
+    },
+    {
+     "en": "evidence",
+     "pt": "evidência",
+     "ipa": "",
+     "example": "This evidence suggests a clear trend.",
+     "example_pt": "Esta evidência sugere uma tendência clara."
+    },
+    {
+     "en": "furthermore",
+     "pt": "além disso",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "It could be argued that technology isolates people.",
+    "pt": "Pode-se argumentar que a tecnologia isola as pessoas.",
+    "when": "Escrever ensaios, relatórios e textos claros e coesos."
+   },
+   "idiom": {
+    "en": "Easier said than done",
+    "pt": "Falar é fácil",
+    "example": "Wake up at 5 am every day? Easier said than done."
+   },
+   "grammar_tip": {
+    "title": "Advanced writing",
+    "explanation_pt": "Parágrafo: topic sentence → suporte → exemplo → conclusão.",
+    "examples": [
+     "It could be argued that technology isolates people.",
+     "This evidence suggests a clear trend.",
+     "Consequently, prices have risen."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "It could be argued that technology isolates people.",
+    "This evidence suggests a clear trend.",
+    "Consequently, prices have risen.",
+    "In conclusion, both sides have valid points.",
+    "I'll proofread the draft tonight."
+   ],
+   "quiz": [
+    {
+     "q": "Mais formal:",
+     "o": [
+      "find out",
+      "discover",
+      "figure out"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'Consequently' =",
+     "o": [
+      "consequentemente",
+      "constantemente",
+      "conscientemente"
+     ],
+     "a": 0,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Escrita avançada' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Advanced writing'.",
    "culture_fact": ""
   }
  }

@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-21",
+ "source": "bank",
+ "levels": {
+  "basic": {
+   "theme": "Revisão: Cumprimentos e apresentações",
+   "words": [
+    {
+     "en": "hello",
+     "pt": "olá",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "good night",
+     "pt": "boa noite (despedida)",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "good afternoon",
+     "pt": "boa tarde",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "good evening",
+     "pt": "boa noite (chegando)",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "good morning",
+     "pt": "bom dia",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "Hi, I'm Ana. What's your name?",
+    "pt": "Oi, sou a Ana. Qual é o seu nome?",
+    "when": "Cumprimentar, se apresentar e encerrar uma conversa curta."
+   },
+   "idiom": {
+    "en": "Let's call it a day",
+    "pt": "Vamos encerrar por hoje",
+    "example": "We've worked enough. Let's call it a day."
+   },
+   "grammar_tip": {
+    "title": "Greetings & introductions",
+    "explanation_pt": "Formal x informal: 'Good morning' (formal) / 'Hi', 'Hey' (informal).",
+    "examples": [
+     "Hi, I'm Ana. What's your name?",
+     "Nice to meet you.",
+     "How are you? — I'm fine, thanks. And you?"
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "Hi, I'm Ana. What's your name?",
+    "Nice to meet you.",
+    "How are you? — I'm fine, thanks. And you?",
+    "Where are you from? — I'm from Brazil.",
+    "See you later!"
+   ],
+   "quiz": [
+    {
+     "q": "Você vai dormir. Diz:",
+     "o": [
+      "Good evening",
+      "Good night",
+      "Good afternoon"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'Prazer em te conhecer' =",
+     "o": [
+      "Nice to meet you",
+      "Nice to see you again",
+      "Good to go"
+     ],
+     "a": 0,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Cumprimentos e apresentações' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Greetings & introductions'.",
+   "culture_fact": ""
+  },
+  "intermediate": {
+   "theme": "Revisão: Futuro: going to e will",
+   "words": [
+    {
+     "en": "future",
+     "pt": "futuro",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "maybe",
+     "pt": "talvez",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "promise",
+     "pt": "prometer",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "plan",
+     "pt": "plano",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "goal",
+     "pt": "meta",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "I'm going to learn English this year.",
+    "pt": "Vou aprender inglês este ano.",
+    "when": "Falar de planos, previsões e decisões na hora."
+   },
+   "idiom": {
+    "en": "Once in a blue moon",
+    "pt": "Muito raramente",
+    "example": "I eat fast food once in a blue moon."
+   },
+   "grammar_tip": {
+    "title": "Future: going to & will",
+    "explanation_pt": "GOING TO = plano já decidido: 'I'm going to travel in July'.",
+    "examples": [
+     "I'm going to learn English this year.",
+     "I'll call you later.",
+     "It will probably rain tomorrow."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "I'm going to learn English this year.",
+    "I'll call you later.",
+    "It will probably rain tomorrow.",
+    "What are you going to do this weekend?",
+    "Don't worry, I won't forget."
+   ],
+   "quiz": [
+    {
+     "q": "O telefone tocou. 'Eu atendo!' =",
+     "o": [
+      "I'm going to get it!",
+      "I'll get it!",
+      "I get it!"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'Gonna' significa:",
+     "o": [
+      "going to",
+      "got to",
+      "want to"
+     ],
+     "a": 0,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Futuro: going to e will' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Future: going to & will'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: Escrita avançada",
+   "words": [
+    {
+     "en": "essay",
+     "pt": "ensaio/redação",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "thesis",
+     "pt": "tese",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "in conclusion",
+     "pt": "em conclusão",
+     "ipa": "",
+     "example": "In conclusion, both sides have valid points.",
+     "example_pt": "Em conclusão, ambos os lados têm pontos válidos."
+    },
+    {
+     "en": "evidence",
+     "pt": "evidência",
+     "ipa": "",
+     "example": "This evidence suggests a clear trend.",
+     "example_pt": "Esta evidência sugere uma tendência clara."
+    },
+    {
+     "en": "furthermore",
+     "pt": "além disso",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "It could be argued that technology isolates people.",
+    "pt": "Pode-se argumentar que a tecnologia isola as pessoas.",
+    "when": "Escrever ensaios, relatórios e textos claros e coesos."
+   },
+   "idiom": {
+    "en": "Easier said than done",
+    "pt": "Falar é fácil",
+    "example": "Wake up at 5 am every day? Easier said than done."
+   },
+   "grammar_tip": {
+    "title": "Advanced writing",
+    "explanation_pt": "Parágrafo: topic sentence → suporte → exemplo → conclusão.",
+    "examples": [
+     "It could be argued that technology isolates people.",
+     "This evidence suggests a clear trend.",
+     "Consequently, prices have risen."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "It could be argued that technology isolates people.",
+    "This evidence suggests a clear trend.",
+    "Consequently, prices have risen.",
+    "In conclusion, both sides have valid points.",
+    "I'll proofread the draft tonight."
+   ],
+   "quiz": [
+    {
+     "q": "Mais formal:",
+     "o": [
+      "find out",
+      "discover",
+      "figure out"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'Consequently' =",
+     "o": [
+      "consequentemente",
+      "constantemente",
+      "conscientemente"
+     ],
+     "a": 0,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Escrita avançada' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Advanced writing'.",
+   "culture_fact": ""
+  }
+ }
+}
