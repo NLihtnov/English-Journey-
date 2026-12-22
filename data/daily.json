@@ -1,63 +1,63 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "source": "bank",
  "levels": {
   "basic": {
-   "theme": "Revisão: Cumprimentos e apresentações",
+   "theme": "Revisão: Verbo TO BE",
    "words": [
     {
-     "en": "hello",
-     "pt": "olá",
+     "en": "tired",
+     "pt": "cansado",
+     "ipa": "",
+     "example": "She is not tired.",
+     "example_pt": "Ela não está cansada."
+    },
+    {
+     "en": "student",
+     "pt": "estudante",
+     "ipa": "",
+     "example": "I am a student.",
+     "example_pt": "Eu sou estudante."
+    },
+    {
+     "en": "happy",
+     "pt": "feliz",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "good night",
-     "pt": "boa noite (despedida)",
+     "en": "busy",
+     "pt": "ocupado",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "good afternoon",
-     "pt": "boa tarde",
+     "en": "ready",
+     "pt": "pronto",
      "ipa": "",
-     "example": "",
-     "example_pt": ""
-    },
-    {
-     "en": "good evening",
-     "pt": "boa noite (chegando)",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
-    },
-    {
-     "en": "good morning",
-     "pt": "bom dia",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
+     "example": "Are you ready?",
+     "example_pt": "Você está pronto?"
     }
    ],
    "phrase": {
-    "en": "Hi, I'm Ana. What's your name?",
-    "pt": "Oi, sou a Ana. Qual é o seu nome?",
-    "when": "Cumprimentar, se apresentar e encerrar uma conversa curta."
+    "en": "I am a student.",
+    "pt": "Eu sou estudante.",
+    "when": "Usar am / is / are em afirmações, negações e perguntas."
    },
    "idiom": {
-    "en": "Let's call it a day",
-    "pt": "Vamos encerrar por hoje",
-    "example": "We've worked enough. Let's call it a day."
+    "en": "I'm all ears",
+    "pt": "Sou todo ouvidos",
+    "example": "Tell me what happened. I'm all ears."
    },
    "grammar_tip": {
-    "title": "Greetings & introductions",
-    "explanation_pt": "Formal x informal: 'Good morning' (formal) / 'Hi', 'Hey' (informal).",
+    "title": "The verb to be",
+    "explanation_pt": "I am (I'm) · you are (you're) · he/she/it is (he's) · we/they are (we're).",
     "examples": [
-     "Hi, I'm Ana. What's your name?",
-     "Nice to meet you.",
-     "How are you? — I'm fine, thanks. And you?"
+     "I am a student.",
+     "She is not tired.",
+     "Are you ready?"
     ]
    },
    "story": {
@@ -66,94 +66,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "Hi, I'm Ana. What's your name?",
-    "Nice to meet you.",
-    "How are you? — I'm fine, thanks. And you?",
-    "Where are you from? — I'm from Brazil.",
-    "See you later!"
+    "I am a student.",
+    "She is not tired.",
+    "Are you ready?",
+    "It is very hot today.",
+    "We are friends."
    ],
    "quiz": [
     {
-     "q": "Você vai dormir. Diz:",
+     "q": "They ___ from Brazil.",
      "o": [
-      "Good evening",
-      "Good night",
-      "Good afternoon"
+      "is",
+      "are",
+      "am"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "'Prazer em te conhecer' =",
+     "q": "'Está frio' em inglês:",
      "o": [
-      "Nice to meet you",
-      "Nice to see you again",
-      "Good to go"
+      "Is cold.",
+      "It is cold.",
+      "Cold is."
      ],
-     "a": 0,
+     "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Cumprimentos e apresentações' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Greetings & introductions'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Verbo TO BE' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'The verb to be'.",
    "culture_fact": ""
   },
   "intermediate": {
-   "theme": "Revisão: Futuro: going to e will",
+   "theme": "Revisão: Comparativos e superlativos",
    "words": [
     {
-     "en": "future",
-     "pt": "futuro",
+     "en": "cheaper",
+     "pt": "mais barato",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "maybe",
-     "pt": "talvez",
+     "en": "than",
+     "pt": "do que",
+     "ipa": "",
+     "example": "São Paulo is bigger than Rio.",
+     "example_pt": "São Paulo é maior que o Rio."
+    },
+    {
+     "en": "fast",
+     "pt": "rápido",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "promise",
-     "pt": "prometer",
+     "en": "the best",
+     "pt": "o melhor",
      "ipa": "",
-     "example": "",
-     "example_pt": ""
+     "example": "This is the best pizza in town.",
+     "example_pt": "Esta é a melhor pizza da cidade."
     },
     {
-     "en": "plan",
-     "pt": "plano",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
-    },
-    {
-     "en": "goal",
-     "pt": "meta",
+     "en": "beautiful",
+     "pt": "bonito",
      "ipa": "",
      "example": "",
      "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "I'm going to learn English this year.",
-    "pt": "Vou aprender inglês este ano.",
-    "when": "Falar de planos, previsões e decisões na hora."
+    "en": "São Paulo is bigger than Rio.",
+    "pt": "São Paulo é maior que o Rio.",
+    "when": "Comparar pessoas, lugares e coisas."
    },
    "idiom": {
-    "en": "Once in a blue moon",
-    "pt": "Muito raramente",
-    "example": "I eat fast food once in a blue moon."
+    "en": "No worries",
+    "pt": "Sem problemas",
+    "example": "— Sorry I'm late! — No worries."
    },
    "grammar_tip": {
-    "title": "Future: going to & will",
-    "explanation_pt": "GOING TO = plano já decidido: 'I'm going to travel in July'.",
+    "title": "Comparatives & superlatives",
+    "explanation_pt": "Curtos: +ER / the +EST (cheap → cheaper → the cheapest).",
     "examples": [
-     "I'm going to learn English this year.",
-     "I'll call you later.",
-     "It will probably rain tomorrow."
+     "São Paulo is bigger than Rio.",
+     "This is the best pizza in town.",
+     "English is easier than I thought."
     ]
    },
    "story": {
@@ -162,94 +162,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "I'm going to learn English this year.",
-    "I'll call you later.",
-    "It will probably rain tomorrow.",
-    "What are you going to do this weekend?",
-    "Don't worry, I won't forget."
+    "São Paulo is bigger than Rio.",
+    "This is the best pizza in town.",
+    "English is easier than I thought.",
+    "It's not as expensive as you think.",
+    "Today is worse than yesterday."
    ],
    "quiz": [
     {
-     "q": "O telefone tocou. 'Eu atendo!' =",
+     "q": "This car is ___ than mine.",
      "o": [
-      "I'm going to get it!",
-      "I'll get it!",
-      "I get it!"
+      "more fast",
+      "faster",
+      "fastest"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "'Gonna' significa:",
+     "q": "good → better → ___",
      "o": [
-      "going to",
-      "got to",
-      "want to"
+      "the goodest",
+      "the best",
+      "the better"
      ],
-     "a": 0,
+     "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Futuro: going to e will' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Future: going to & will'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Comparativos e superlativos' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Comparatives & superlatives'.",
    "culture_fact": ""
   },
   "advanced": {
-   "theme": "Revisão: Escrita avançada",
+   "theme": "Revisão: Fluência: pensar em inglês",
    "words": [
     {
-     "en": "essay",
-     "pt": "ensaio/redação",
+     "en": "basically",
+     "pt": "basicamente",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "thesis",
-     "pt": "tese",
+     "en": "filler",
+     "pt": "muleta de fala",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "in conclusion",
-     "pt": "em conclusão",
+     "en": "how can I put it",
+     "pt": "como posso dizer",
      "ipa": "",
-     "example": "In conclusion, both sides have valid points.",
-     "example_pt": "Em conclusão, ambos os lados têm pontos válidos."
+     "example": "How can I put it… it's complicated.",
+     "example_pt": "Como posso dizer… é complicado."
     },
     {
-     "en": "evidence",
-     "pt": "evidência",
-     "ipa": "",
-     "example": "This evidence suggests a clear trend.",
-     "example_pt": "Esta evidência sugere uma tendência clara."
-    },
-    {
-     "en": "furthermore",
-     "pt": "além disso",
+     "en": "fluent",
+     "pt": "fluente",
      "ipa": "",
      "example": "",
      "example_pt": ""
+    },
+    {
+     "en": "you know what I mean",
+     "pt": "sabe o que quero dizer",
+     "ipa": "",
+     "example": "It's a kind of tool you use to open bottles.",
+     "example_pt": "É um tipo de ferramenta que se usa para abrir garrafas."
     }
    ],
    "phrase": {
-    "en": "It could be argued that technology isolates people.",
-    "pt": "Pode-se argumentar que a tecnologia isola as pessoas.",
-    "when": "Escrever ensaios, relatórios e textos claros e coesos."
+    "en": "How can I put it… it's complicated.",
+    "pt": "Como posso dizer… é complicado.",
+    "when": "Parar de traduzir mentalmente e manter o inglês para a vida."
    },
    "idiom": {
-    "en": "Easier said than done",
-    "pt": "Falar é fácil",
-    "example": "Wake up at 5 am every day? Easier said than done."
+    "en": "Under the weather",
+    "pt": "Indisposto",
+    "example": "I'm a bit under the weather today."
    },
    "grammar_tip": {
-    "title": "Advanced writing",
-    "explanation_pt": "Parágrafo: topic sentence → suporte → exemplo → conclusão.",
+    "title": "Fluency: thinking in English",
+    "explanation_pt": "Fillers naturais para ganhar tempo: 'Well…', 'Let me think…', 'How can I put it…'.",
     "examples": [
-     "It could be argued that technology isolates people.",
-     "This evidence suggests a clear trend.",
-     "Consequently, prices have risen."
+     "How can I put it… it's complicated.",
+     "It's on the tip of my tongue.",
+     "It's a kind of tool you use to open bottles."
     ]
    },
    "story": {
@@ -258,36 +258,36 @@
     "translation_pt": ""
    },
    "dictation": [
-    "It could be argued that technology isolates people.",
-    "This evidence suggests a clear trend.",
-    "Consequently, prices have risen.",
-    "In conclusion, both sides have valid points.",
-    "I'll proofread the draft tonight."
+    "How can I put it… it's complicated.",
+    "It's on the tip of my tongue.",
+    "It's a kind of tool you use to open bottles.",
+    "Let me think about that for a second.",
+    "You know what I mean?"
    ],
    "quiz": [
     {
-     "q": "Mais formal:",
+     "q": "'Está na ponta da língua' =",
      "o": [
-      "find out",
-      "discover",
-      "figure out"
-     ],
-     "a": 1,
-     "explain": ""
-    },
-    {
-     "q": "'Consequently' =",
-     "o": [
-      "consequentemente",
-      "constantemente",
-      "conscientemente"
+      "It's on the tip of my tongue.",
+      "It's in my mouth end.",
+      "It's my tongue point."
      ],
      "a": 0,
      "explain": ""
+    },
+    {
+     "q": "Quando não sabe a palavra, o ideal é:",
+     "o": [
+      "parar de falar",
+      "parafrasear",
+      "falar em português"
+     ],
+     "a": 1,
+     "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Escrita avançada' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Advanced writing'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Fluência: pensar em inglês' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Fluency: thinking in English'.",
    "culture_fact": ""
   }
  }

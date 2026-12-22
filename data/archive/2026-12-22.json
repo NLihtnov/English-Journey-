@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-22",
+ "source": "bank",
+ "levels": {
+  "basic": {
+   "theme": "Revisão: Verbo TO BE",
+   "words": [
+    {
+     "en": "tired",
+     "pt": "cansado",
+     "ipa": "",
+     "example": "She is not tired.",
+     "example_pt": "Ela não está cansada."
+    },
+    {
+     "en": "student",
+     "pt": "estudante",
+     "ipa": "",
+     "example": "I am a student.",
+     "example_pt": "Eu sou estudante."
+    },
+    {
+     "en": "happy",
+     "pt": "feliz",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "busy",
+     "pt": "ocupado",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "ready",
+     "pt": "pronto",
+     "ipa": "",
+     "example": "Are you ready?",
+     "example_pt": "Você está pronto?"
+    }
+   ],
+   "phrase": {
+    "en": "I am a student.",
+    "pt": "Eu sou estudante.",
+    "when": "Usar am / is / are em afirmações, negações e perguntas."
+   },
+   "idiom": {
+    "en": "I'm all ears",
+    "pt": "Sou todo ouvidos",
+    "example": "Tell me what happened. I'm all ears."
+   },
+   "grammar_tip": {
+    "title": "The verb to be",
+    "explanation_pt": "I am (I'm) · you are (you're) · he/she/it is (he's) · we/they are (we're).",
+    "examples": [
+     "I am a student.",
+     "She is not tired.",
+     "Are you ready?"
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "I am a student.",
+    "She is not tired.",
+    "Are you ready?",
+    "It is very hot today.",
+    "We are friends."
+   ],
+   "quiz": [
+    {
+     "q": "They ___ from Brazil.",
+     "o": [
+      "is",
+      "are",
+      "am"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'Está frio' em inglês:",
+     "o": [
+      "Is cold.",
+      "It is cold.",
+      "Cold is."
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Verbo TO BE' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'The verb to be'.",
+   "culture_fact": ""
+  },
+  "intermediate": {
+   "theme": "Revisão: Comparativos e superlativos",
+   "words": [
+    {
+     "en": "cheaper",
+     "pt": "mais barato",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "than",
+     "pt": "do que",
+     "ipa": "",
+     "example": "São Paulo is bigger than Rio.",
+     "example_pt": "São Paulo é maior que o Rio."
+    },
+    {
+     "en": "fast",
+     "pt": "rápido",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "the best",
+     "pt": "o melhor",
+     "ipa": "",
+     "example": "This is the best pizza in town.",
+     "example_pt": "Esta é a melhor pizza da cidade."
+    },
+    {
+     "en": "beautiful",
+     "pt": "bonito",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "São Paulo is bigger than Rio.",
+    "pt": "São Paulo é maior que o Rio.",
+    "when": "Comparar pessoas, lugares e coisas."
+   },
+   "idiom": {
+    "en": "No worries",
+    "pt": "Sem problemas",
+    "example": "— Sorry I'm late! — No worries."
+   },
+   "grammar_tip": {
+    "title": "Comparatives & superlatives",
+    "explanation_pt": "Curtos: +ER / the +EST (cheap → cheaper → the cheapest).",
+    "examples": [
+     "São Paulo is bigger than Rio.",
+     "This is the best pizza in town.",
+     "English is easier than I thought."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "São Paulo is bigger than Rio.",
+    "This is the best pizza in town.",
+    "English is easier than I thought.",
+    "It's not as expensive as you think.",
+    "Today is worse than yesterday."
+   ],
+   "quiz": [
+    {
+     "q": "This car is ___ than mine.",
+     "o": [
+      "more fast",
+      "faster",
+      "fastest"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "good → better → ___",
+     "o": [
+      "the goodest",
+      "the best",
+      "the better"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Comparativos e superlativos' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Comparatives & superlatives'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: Fluência: pensar em inglês",
+   "words": [
+    {
+     "en": "basically",
+     "pt": "basicamente",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "filler",
+     "pt": "muleta de fala",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "how can I put it",
+     "pt": "como posso dizer",
+     "ipa": "",
+     "example": "How can I put it… it's complicated.",
+     "example_pt": "Como posso dizer… é complicado."
+    },
+    {
+     "en": "fluent",
+     "pt": "fluente",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "you know what I mean",
+     "pt": "sabe o que quero dizer",
+     "ipa": "",
+     "example": "It's a kind of tool you use to open bottles.",
+     "example_pt": "É um tipo de ferramenta que se usa para abrir garrafas."
+    }
+   ],
+   "phrase": {
+    "en": "How can I put it… it's complicated.",
+    "pt": "Como posso dizer… é complicado.",
+    "when": "Parar de traduzir mentalmente e manter o inglês para a vida."
+   },
+   "idiom": {
+    "en": "Under the weather",
+    "pt": "Indisposto",
+    "example": "I'm a bit under the weather today."
+   },
+   "grammar_tip": {
+    "title": "Fluency: thinking in English",
+    "explanation_pt": "Fillers naturais para ganhar tempo: 'Well…', 'Let me think…', 'How can I put it…'.",
+    "examples": [
+     "How can I put it… it's complicated.",
+     "It's on the tip of my tongue.",
+     "It's a kind of tool you use to open bottles."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "How can I put it… it's complicated.",
+    "It's on the tip of my tongue.",
+    "It's a kind of tool you use to open bottles.",
+    "Let me think about that for a second.",
+    "You know what I mean?"
+   ],
+   "quiz": [
+    {
+     "q": "'Está na ponta da língua' =",
+     "o": [
+      "It's on the tip of my tongue.",
+      "It's in my mouth end.",
+      "It's my tongue point."
+     ],
+     "a": 0,
+     "explain": ""
+    },
+    {
+     "q": "Quando não sabe a palavra, o ideal é:",
+     "o": [
+      "parar de falar",
+      "parafrasear",
+      "falar em português"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Fluência: pensar em inglês' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Fluency: thinking in English'.",
+   "culture_fact": ""
+  }
+ }
+}
