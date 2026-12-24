@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-24",
+ "source": "bank",
+ "levels": {
+  "basic": {
+   "theme": "Revisão: Pronomes, artigos e plural",
+   "words": [
+    {
+     "en": "woman",
+     "pt": "mulher",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "house",
+     "pt": "casa",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "city",
+     "pt": "cidade",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "apple",
+     "pt": "maçã",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "dog",
+     "pt": "cachorro",
+     "ipa": "",
+     "example": "Where is the dog?",
+     "example_pt": "Onde está o cachorro?"
+    }
+   ],
+   "phrase": {
+    "en": "I have a car and an old bike.",
+    "pt": "Eu tenho um carro e uma bicicleta velha.",
+    "when": "Usar I/you/he/she/it/we/they, a/an/the e formar o plural."
+   },
+   "idiom": {
+    "en": "Easier said than done",
+    "pt": "Falar é fácil",
+    "example": "Wake up at 5 am every day? Easier said than done."
+   },
+   "grammar_tip": {
+    "title": "Pronouns, articles & plurals",
+    "explanation_pt": "A antes de som de consoante (a book), AN antes de som de vogal (an apple, an hour).",
+    "examples": [
+     "I have a car and an old bike.",
+     "The children are at school.",
+     "It's an interesting book."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "I have a car and an old bike.",
+    "The children are at school.",
+    "It's an interesting book.",
+    "They are good people.",
+    "Where is the dog?"
+   ],
+   "quiz": [
+    {
+     "q": "___ hour",
+     "o": [
+      "a",
+      "an",
+      "—"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "Plural de 'child':",
+     "o": [
+      "childs",
+      "children",
+      "childes"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Pronomes, artigos e plural' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Pronouns, articles & plurals'.",
+   "culture_fact": ""
+  },
+  "intermediate": {
+   "theme": "Revisão: Viagem, aeroporto e hotel",
+   "words": [
+    {
+     "en": "luggage",
+     "pt": "bagagem",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "trip",
+     "pt": "viagem",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "delay",
+     "pt": "atraso",
+     "ipa": "",
+     "example": "My flight was delayed.",
+     "example_pt": "Meu voo atrasou."
+    },
+    {
+     "en": "flight",
+     "pt": "voo",
+     "ipa": "",
+     "example": "My flight was delayed.",
+     "example_pt": "Meu voo atrasou."
+    },
+    {
+     "en": "check in",
+     "pt": "fazer check-in",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "I have a reservation under the name Silva.",
+    "pt": "Tenho uma reserva no nome Silva.",
+    "when": "Sobreviver em aeroporto, imigração e hotel."
+   },
+   "idiom": {
+    "en": "It's up to you",
+    "pt": "Você que sabe / depende de você",
+    "example": "Pizza or sushi? It's up to you."
+   },
+   "grammar_tip": {
+    "title": "Travel, airport & hotel",
+    "explanation_pt": "Perguntas com WH: what, where, when, how long, how often.",
+    "examples": [
+     "I have a reservation under the name Silva.",
+     "What's the purpose of your visit? — Tourism.",
+     "My flight was delayed."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "I have a reservation under the name Silva.",
+    "What's the purpose of your visit? — Tourism.",
+    "My flight was delayed.",
+    "Where is gate twelve?",
+    "Is breakfast included?"
+   ],
+   "quiz": [
+    {
+     "q": "'Bagagem' =",
+     "o": [
+      "baggages",
+      "luggage",
+      "lugages"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'How long are you staying?' pergunta sobre:",
+     "o": [
+      "tempo de estadia",
+      "tamanho da mala",
+      "distância"
+     ],
+     "a": 0,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Viagem, aeroporto e hotel' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Travel, airport & hotel'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: Discurso indireto",
+   "words": [
+    {
+     "en": "mentioned",
+     "pt": "mencionou",
+     "ipa": "",
+     "example": "My boss mentioned that the project had changed.",
+     "example_pt": "Meu chefe mencionou que o projeto tinha mudado."
+    },
+    {
+     "en": "admitted",
+     "pt": "admitiu",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "warned",
+     "pt": "avisou",
+     "ipa": "",
+     "example": "She warned me not to go.",
+     "example_pt": "Ela me avisou para não ir."
+    },
+    {
+     "en": "denied",
+     "pt": "negou",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "told",
+     "pt": "contou/disse a",
+     "ipa": "",
+     "example": "He told me he would call.",
+     "example_pt": "Ele me disse que ligaria."
+    }
+   ],
+   "phrase": {
+    "en": "She said she was running late.",
+    "pt": "Ela disse que estava atrasada.",
+    "when": "Relatar o que outras pessoas disseram."
+   },
+   "idiom": {
+    "en": "On the same page",
+    "pt": "Na mesma página",
+    "example": "Let's talk to make sure we're on the same page."
+   },
+   "grammar_tip": {
+    "title": "Reported speech",
+    "explanation_pt": "Recua um tempo: 'I'm tired' → She said (that) she was tired.",
+    "examples": [
+     "She said she was running late.",
+     "He told me he would call.",
+     "They asked where I worked."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "She said she was running late.",
+    "He told me he would call.",
+    "They asked where I worked.",
+    "My boss mentioned that the project had changed.",
+    "She warned me not to go."
+   ],
+   "quiz": [
+    {
+     "q": "'I can swim.' → He said he ___ swim.",
+     "o": [
+      "can",
+      "could",
+      "can to"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "She ___ me the truth.",
+     "o": [
+      "said",
+      "told",
+      "say"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Discurso indireto' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Reported speech'.",
+   "culture_fact": ""
+  }
+ }
+}

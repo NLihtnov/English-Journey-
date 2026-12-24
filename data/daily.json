@@ -1,63 +1,63 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "source": "bank",
  "levels": {
   "basic": {
-   "theme": "Revisão: Números, idade e telefone",
+   "theme": "Revisão: Pronomes, artigos e plural",
    "words": [
     {
-     "en": "one",
-     "pt": "um",
-     "ipa": "",
-     "example": "What's your phone number?",
-     "example_pt": "Qual é o seu telefone?"
-    },
-    {
-     "en": "hundred",
-     "pt": "cem",
+     "en": "woman",
+     "pt": "mulher",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "how many",
-     "pt": "quantos",
-     "ipa": "",
-     "example": "How old are you? — I'm twenty-five.",
-     "example_pt": "Quantos anos você tem? — Tenho 25."
-    },
-    {
-     "en": "ten",
-     "pt": "dez",
-     "ipa": "",
-     "example": "How much is it? — It's ten dollars.",
-     "example_pt": "Quanto custa? — Dez dólares."
-    },
-    {
-     "en": "age",
-     "pt": "idade",
+     "en": "house",
+     "pt": "casa",
      "ipa": "",
      "example": "",
      "example_pt": ""
+    },
+    {
+     "en": "city",
+     "pt": "cidade",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "apple",
+     "pt": "maçã",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "dog",
+     "pt": "cachorro",
+     "ipa": "",
+     "example": "Where is the dog?",
+     "example_pt": "Onde está o cachorro?"
     }
    ],
    "phrase": {
-    "en": "How old are you? — I'm twenty-five.",
-    "pt": "Quantos anos você tem? — Tenho 25.",
-    "when": "Contar até 100, dizer idade, telefone e preços simples."
+    "en": "I have a car and an old bike.",
+    "pt": "Eu tenho um carro e uma bicicleta velha.",
+    "when": "Usar I/you/he/she/it/we/they, a/an/the e formar o plural."
    },
    "idiom": {
-    "en": "Speak of the devil",
-    "pt": "Falando no diabo",
-    "example": "Speak of the devil! We were just talking about you."
+    "en": "Easier said than done",
+    "pt": "Falar é fácil",
+    "example": "Wake up at 5 am every day? Easier said than done."
    },
    "grammar_tip": {
-    "title": "Numbers, age & phone",
-    "explanation_pt": "Idade usa TO BE: 'I am 30 (years old)' — nunca 'I have 30'.",
+    "title": "Pronouns, articles & plurals",
+    "explanation_pt": "A antes de som de consoante (a book), AN antes de som de vogal (an apple, an hour).",
     "examples": [
-     "How old are you? — I'm twenty-five.",
-     "What's your phone number?",
-     "How much is it? — It's ten dollars."
+     "I have a car and an old bike.",
+     "The children are at school.",
+     "It's an interesting book."
     ]
    },
    "story": {
@@ -66,94 +66,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "How old are you? — I'm twenty-five.",
-    "What's your phone number?",
-    "How much is it? — It's ten dollars.",
-    "I have two brothers.",
-    "Fifteen, not fifty."
+    "I have a car and an old bike.",
+    "The children are at school.",
+    "It's an interesting book.",
+    "They are good people.",
+    "Where is the dog?"
    ],
    "quiz": [
     {
-     "q": "'Eu tenho 20 anos' =",
+     "q": "___ hour",
      "o": [
-      "I have 20 years.",
-      "I am 20 years old.",
-      "I'm with 20."
+      "a",
+      "an",
+      "—"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "Onde fica a sílaba forte em 'fifteen'?",
+     "q": "Plural de 'child':",
      "o": [
-      "FIF-teen",
-      "fif-TEEN",
-      "igual"
+      "childs",
+      "children",
+      "childes"
      ],
      "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Números, idade e telefone' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Numbers, age & phone'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Pronomes, artigos e plural' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Pronouns, articles & plurals'.",
    "culture_fact": ""
   },
   "intermediate": {
-   "theme": "Revisão: Compras e dinheiro",
+   "theme": "Revisão: Viagem, aeroporto e hotel",
    "words": [
     {
-     "en": "credit card",
-     "pt": "cartão de crédito",
+     "en": "luggage",
+     "pt": "bagagem",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "sale",
-     "pt": "liquidação",
+     "en": "trip",
+     "pt": "viagem",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "discount",
-     "pt": "desconto",
+     "en": "delay",
+     "pt": "atraso",
+     "ipa": "",
+     "example": "My flight was delayed.",
+     "example_pt": "Meu voo atrasou."
+    },
+    {
+     "en": "flight",
+     "pt": "voo",
+     "ipa": "",
+     "example": "My flight was delayed.",
+     "example_pt": "Meu voo atrasou."
+    },
+    {
+     "en": "check in",
+     "pt": "fazer check-in",
      "ipa": "",
      "example": "",
      "example_pt": ""
-    },
-    {
-     "en": "change",
-     "pt": "troco",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
-    },
-    {
-     "en": "try on",
-     "pt": "experimentar",
-     "ipa": "",
-     "example": "Can I try it on?",
-     "example_pt": "Posso experimentar?"
     }
    ],
    "phrase": {
-    "en": "How much is this jacket?",
-    "pt": "Quanto custa esta jaqueta?",
-    "when": "Comprar, perguntar preço, tamanho e trocar produtos."
+    "en": "I have a reservation under the name Silva.",
+    "pt": "Tenho uma reserva no nome Silva.",
+    "when": "Sobreviver em aeroporto, imigração e hotel."
    },
    "idiom": {
-    "en": "Break a leg",
-    "pt": "Boa sorte (antes de apresentação)",
-    "example": "You have an interview today? Break a leg!"
+    "en": "It's up to you",
+    "pt": "Você que sabe / depende de você",
+    "example": "Pizza or sushi? It's up to you."
    },
    "grammar_tip": {
-    "title": "Shopping & money",
-    "explanation_pt": "How much (incontáveis/preço) x How many (contáveis).",
+    "title": "Travel, airport & hotel",
+    "explanation_pt": "Perguntas com WH: what, where, when, how long, how often.",
     "examples": [
-     "How much is this jacket?",
-     "Can I try it on?",
-     "Do you have it in a smaller size?"
+     "I have a reservation under the name Silva.",
+     "What's the purpose of your visit? — Tourism.",
+     "My flight was delayed."
     ]
    },
    "story": {
@@ -162,94 +162,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "How much is this jacket?",
-    "Can I try it on?",
-    "Do you have it in a smaller size?",
-    "It's too expensive for me.",
-    "Can I pay by card?"
+    "I have a reservation under the name Silva.",
+    "What's the purpose of your visit? — Tourism.",
+    "My flight was delayed.",
+    "Where is gate twelve?",
+    "Is breakfast included?"
    ],
    "quiz": [
     {
-     "q": "How ___ apples do you want?",
+     "q": "'Bagagem' =",
      "o": [
-      "much",
-      "many",
-      "more"
+      "baggages",
+      "luggage",
+      "lugages"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "'Grande demais' =",
+     "q": "'How long are you staying?' pergunta sobre:",
      "o": [
-      "too big",
-      "very big enough",
-      "big too"
+      "tempo de estadia",
+      "tamanho da mala",
+      "distância"
      ],
      "a": 0,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Compras e dinheiro' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Shopping & money'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Viagem, aeroporto e hotel' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Travel, airport & hotel'.",
    "culture_fact": ""
   },
   "advanced": {
-   "theme": "Revisão: Voz passiva",
+   "theme": "Revisão: Discurso indireto",
    "words": [
     {
-     "en": "launched",
-     "pt": "lançado",
+     "en": "mentioned",
+     "pt": "mencionou",
+     "ipa": "",
+     "example": "My boss mentioned that the project had changed.",
+     "example_pt": "Meu chefe mencionou que o projeto tinha mudado."
+    },
+    {
+     "en": "admitted",
+     "pt": "admitiu",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "invented",
-     "pt": "inventado",
+     "en": "warned",
+     "pt": "avisou",
+     "ipa": "",
+     "example": "She warned me not to go.",
+     "example_pt": "Ela me avisou para não ir."
+    },
+    {
+     "en": "denied",
+     "pt": "negou",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "built",
-     "pt": "construído",
+     "en": "told",
+     "pt": "contou/disse a",
      "ipa": "",
-     "example": "",
-     "example_pt": ""
-    },
-    {
-     "en": "required",
-     "pt": "exigido",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
-    },
-    {
-     "en": "made",
-     "pt": "feito",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
+     "example": "He told me he would call.",
+     "example_pt": "Ele me disse que ligaria."
     }
    ],
    "phrase": {
-    "en": "The company was founded in 2010.",
-    "pt": "A empresa foi fundada em 2010.",
-    "when": "Usar a voz passiva em notícias, processos e textos formais."
+    "en": "She said she was running late.",
+    "pt": "Ela disse que estava atrasada.",
+    "when": "Relatar o que outras pessoas disseram."
    },
    "idiom": {
-    "en": "Get the hang of it",
-    "pt": "Pegar o jeito",
-    "example": "Driving is hard at first, but you'll get the hang of it."
+    "en": "On the same page",
+    "pt": "Na mesma página",
+    "example": "Let's talk to make sure we're on the same page."
    },
    "grammar_tip": {
-    "title": "The passive voice",
-    "explanation_pt": "to be + particípio: 'The house was built in 1990'.",
+    "title": "Reported speech",
+    "explanation_pt": "Recua um tempo: 'I'm tired' → She said (that) she was tired.",
     "examples": [
-     "The company was founded in 2010.",
-     "English is spoken all over the world.",
-     "The meeting has been cancelled."
+     "She said she was running late.",
+     "He told me he would call.",
+     "They asked where I worked."
     ]
    },
    "story": {
@@ -258,36 +258,36 @@
     "translation_pt": ""
    },
    "dictation": [
-    "The company was founded in 2010.",
-    "English is spoken all over the world.",
-    "The meeting has been cancelled.",
-    "My car was stolen last night.",
-    "You will be contacted soon."
+    "She said she was running late.",
+    "He told me he would call.",
+    "They asked where I worked.",
+    "My boss mentioned that the project had changed.",
+    "She warned me not to go."
    ],
    "quiz": [
     {
-     "q": "The book ___ in 1899.",
+     "q": "'I can swim.' → He said he ___ swim.",
      "o": [
-      "wrote",
-      "was written",
-      "has write"
+      "can",
+      "could",
+      "can to"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "The meeting ___ cancelled.",
+     "q": "She ___ me the truth.",
      "o": [
-      "has been",
-      "has",
-      "was be"
+      "said",
+      "told",
+      "say"
      ],
-     "a": 0,
+     "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Voz passiva' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'The passive voice'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Discurso indireto' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Reported speech'.",
    "culture_fact": ""
   }
  }
