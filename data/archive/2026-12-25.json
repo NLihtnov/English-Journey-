@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-25",
+ "source": "bank",
+ "levels": {
+  "basic": {
+   "theme": "Revisão: Cores, objetos e this/that",
+   "words": [
+    {
+     "en": "red",
+     "pt": "vermelho",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "blue",
+     "pt": "azul",
+     "ipa": "",
+     "example": "I like this blue shirt.",
+     "example_pt": "Eu gosto desta camisa azul."
+    },
+    {
+     "en": "green",
+     "pt": "verde",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "big",
+     "pt": "grande",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "white",
+     "pt": "branco",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "What is this? — It's a phone.",
+    "pt": "O que é isto? — É um telefone.",
+    "when": "Descrever objetos e apontar coisas perto/longe."
+   },
+   "idiom": {
+    "en": "Under the weather",
+    "pt": "Indisposto",
+    "example": "I'm a bit under the weather today."
+   },
+   "grammar_tip": {
+    "title": "Colors, things & this/that",
+    "explanation_pt": "THIS/THESE = perto; THAT/THOSE = longe.",
+    "examples": [
+     "What is this? — It's a phone.",
+     "Those shoes are black.",
+     "I like this blue shirt."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "What is this? — It's a phone.",
+    "Those shoes are black.",
+    "I like this blue shirt.",
+    "Is that your bag?",
+    "These apples are cheap."
+   ],
+   "quiz": [
+    {
+     "q": "'Um carro vermelho' =",
+     "o": [
+      "a car red",
+      "a red car",
+      "red a car"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "Plural de 'that':",
+     "o": [
+      "thats",
+      "these",
+      "those"
+     ],
+     "a": 2,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Cores, objetos e this/that' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Colors, things & this/that'.",
+   "culture_fact": ""
+  },
+  "intermediate": {
+   "theme": "Revisão: Saúde, corpo e conselhos",
+   "words": [
+    {
+     "en": "headache",
+     "pt": "dor de cabeça",
+     "ipa": "",
+     "example": "I have a terrible headache.",
+     "example_pt": "Estou com uma dor de cabeça terrível."
+    },
+    {
+     "en": "feel",
+     "pt": "sentir(-se)",
+     "ipa": "",
+     "example": "I don't feel well.",
+     "example_pt": "Não estou me sentindo bem."
+    },
+    {
+     "en": "medicine",
+     "pt": "remédio",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "sore throat",
+     "pt": "dor de garganta",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "hurt",
+     "pt": "doer",
+     "ipa": "",
+     "example": "My back hurts.",
+     "example_pt": "Minhas costas doem."
+    }
+   ],
+   "phrase": {
+    "en": "I don't feel well.",
+    "pt": "Não estou me sentindo bem.",
+    "when": "Dizer o que sente e dar conselhos com should."
+   },
+   "idiom": {
+    "en": "Better late than never",
+    "pt": "Antes tarde do que nunca",
+    "example": "You started English at 40? Better late than never!"
+   },
+   "grammar_tip": {
+    "title": "Health & advice",
+    "explanation_pt": "SHOULD + verbo base = conselho: 'You should rest'.",
+    "examples": [
+     "I don't feel well.",
+     "I have a terrible headache.",
+     "You should see a doctor."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "I don't feel well.",
+    "I have a terrible headache.",
+    "You should see a doctor.",
+    "My back hurts.",
+    "I'd like to make an appointment."
+   ],
+   "quiz": [
+    {
+     "q": "You ___ drink more water.",
+     "o": [
+      "should to",
+      "should",
+      "shoulds"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'Estou com febre' =",
+     "o": [
+      "I am fever.",
+      "I have a fever.",
+      "I feel fever."
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Saúde, corpo e conselhos' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Health & advice'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: 3º condicional, wish e arrependimentos",
+   "words": [
+    {
+     "en": "could have",
+     "pt": "poderia ter",
+     "ipa": "",
+     "example": "I could have done better.",
+     "example_pt": "Eu poderia ter feito melhor."
+    },
+    {
+     "en": "chance",
+     "pt": "chance",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "if only",
+     "pt": "se ao menos",
+     "ipa": "",
+     "example": "If I had known, I would have helped.",
+     "example_pt": "Se eu soubesse, teria ajudado."
+    },
+    {
+     "en": "missed",
+     "pt": "perdeu",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "mistake",
+     "pt": "erro",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "If I had known, I would have helped.",
+    "pt": "Se eu soubesse, teria ajudado.",
+    "when": "Falar de passado hipotético e arrependimentos."
+   },
+   "idiom": {
+    "en": "Once in a blue moon",
+    "pt": "Muito raramente",
+    "example": "I eat fast food once in a blue moon."
+   },
+   "grammar_tip": {
+    "title": "Third conditional & wish",
+    "explanation_pt": "3º: If + past perfect, would have + particípio: 'If I had studied, I would have passed'.",
+    "examples": [
+     "If I had known, I would have helped.",
+     "I wish I had more free time.",
+     "You should have told me earlier."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "If I had known, I would have helped.",
+    "I wish I had more free time.",
+    "You should have told me earlier.",
+    "I could have done better.",
+    "If only I had listened!"
+   ],
+   "quiz": [
+    {
+     "q": "If I had left earlier, I ___ the train.",
+     "o": [
+      "would catch",
+      "would have caught",
+      "will catch"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "I wish I ___ taller. (presente)",
+     "o": [
+      "am",
+      "were",
+      "will be"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema '3º condicional, wish e arrependimentos' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Third conditional & wish'.",
+   "culture_fact": ""
+  }
+ }
+}

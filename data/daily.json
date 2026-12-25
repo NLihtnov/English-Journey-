@@ -1,63 +1,63 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "source": "bank",
  "levels": {
   "basic": {
-   "theme": "Revisão: Pronomes, artigos e plural",
+   "theme": "Revisão: Cores, objetos e this/that",
    "words": [
     {
-     "en": "woman",
-     "pt": "mulher",
+     "en": "red",
+     "pt": "vermelho",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "house",
-     "pt": "casa",
+     "en": "blue",
+     "pt": "azul",
+     "ipa": "",
+     "example": "I like this blue shirt.",
+     "example_pt": "Eu gosto desta camisa azul."
+    },
+    {
+     "en": "green",
+     "pt": "verde",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "city",
-     "pt": "cidade",
+     "en": "big",
+     "pt": "grande",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "apple",
-     "pt": "maçã",
+     "en": "white",
+     "pt": "branco",
      "ipa": "",
      "example": "",
      "example_pt": ""
-    },
-    {
-     "en": "dog",
-     "pt": "cachorro",
-     "ipa": "",
-     "example": "Where is the dog?",
-     "example_pt": "Onde está o cachorro?"
     }
    ],
    "phrase": {
-    "en": "I have a car and an old bike.",
-    "pt": "Eu tenho um carro e uma bicicleta velha.",
-    "when": "Usar I/you/he/she/it/we/they, a/an/the e formar o plural."
+    "en": "What is this? — It's a phone.",
+    "pt": "O que é isto? — É um telefone.",
+    "when": "Descrever objetos e apontar coisas perto/longe."
    },
    "idiom": {
-    "en": "Easier said than done",
-    "pt": "Falar é fácil",
-    "example": "Wake up at 5 am every day? Easier said than done."
+    "en": "Under the weather",
+    "pt": "Indisposto",
+    "example": "I'm a bit under the weather today."
    },
    "grammar_tip": {
-    "title": "Pronouns, articles & plurals",
-    "explanation_pt": "A antes de som de consoante (a book), AN antes de som de vogal (an apple, an hour).",
+    "title": "Colors, things & this/that",
+    "explanation_pt": "THIS/THESE = perto; THAT/THOSE = longe.",
     "examples": [
-     "I have a car and an old bike.",
-     "The children are at school.",
-     "It's an interesting book."
+     "What is this? — It's a phone.",
+     "Those shoes are black.",
+     "I like this blue shirt."
     ]
    },
    "story": {
@@ -66,94 +66,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "I have a car and an old bike.",
-    "The children are at school.",
-    "It's an interesting book.",
-    "They are good people.",
-    "Where is the dog?"
+    "What is this? — It's a phone.",
+    "Those shoes are black.",
+    "I like this blue shirt.",
+    "Is that your bag?",
+    "These apples are cheap."
    ],
    "quiz": [
     {
-     "q": "___ hour",
+     "q": "'Um carro vermelho' =",
      "o": [
-      "a",
-      "an",
-      "—"
+      "a car red",
+      "a red car",
+      "red a car"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "Plural de 'child':",
+     "q": "Plural de 'that':",
      "o": [
-      "childs",
-      "children",
-      "childes"
+      "thats",
+      "these",
+      "those"
      ],
-     "a": 1,
+     "a": 2,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Pronomes, artigos e plural' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Pronouns, articles & plurals'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Cores, objetos e this/that' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Colors, things & this/that'.",
    "culture_fact": ""
   },
   "intermediate": {
-   "theme": "Revisão: Viagem, aeroporto e hotel",
+   "theme": "Revisão: Saúde, corpo e conselhos",
    "words": [
     {
-     "en": "luggage",
-     "pt": "bagagem",
+     "en": "headache",
+     "pt": "dor de cabeça",
+     "ipa": "",
+     "example": "I have a terrible headache.",
+     "example_pt": "Estou com uma dor de cabeça terrível."
+    },
+    {
+     "en": "feel",
+     "pt": "sentir(-se)",
+     "ipa": "",
+     "example": "I don't feel well.",
+     "example_pt": "Não estou me sentindo bem."
+    },
+    {
+     "en": "medicine",
+     "pt": "remédio",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "trip",
-     "pt": "viagem",
+     "en": "sore throat",
+     "pt": "dor de garganta",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "delay",
-     "pt": "atraso",
+     "en": "hurt",
+     "pt": "doer",
      "ipa": "",
-     "example": "My flight was delayed.",
-     "example_pt": "Meu voo atrasou."
-    },
-    {
-     "en": "flight",
-     "pt": "voo",
-     "ipa": "",
-     "example": "My flight was delayed.",
-     "example_pt": "Meu voo atrasou."
-    },
-    {
-     "en": "check in",
-     "pt": "fazer check-in",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
+     "example": "My back hurts.",
+     "example_pt": "Minhas costas doem."
     }
    ],
    "phrase": {
-    "en": "I have a reservation under the name Silva.",
-    "pt": "Tenho uma reserva no nome Silva.",
-    "when": "Sobreviver em aeroporto, imigração e hotel."
+    "en": "I don't feel well.",
+    "pt": "Não estou me sentindo bem.",
+    "when": "Dizer o que sente e dar conselhos com should."
    },
    "idiom": {
-    "en": "It's up to you",
-    "pt": "Você que sabe / depende de você",
-    "example": "Pizza or sushi? It's up to you."
+    "en": "Better late than never",
+    "pt": "Antes tarde do que nunca",
+    "example": "You started English at 40? Better late than never!"
    },
    "grammar_tip": {
-    "title": "Travel, airport & hotel",
-    "explanation_pt": "Perguntas com WH: what, where, when, how long, how often.",
+    "title": "Health & advice",
+    "explanation_pt": "SHOULD + verbo base = conselho: 'You should rest'.",
     "examples": [
-     "I have a reservation under the name Silva.",
-     "What's the purpose of your visit? — Tourism.",
-     "My flight was delayed."
+     "I don't feel well.",
+     "I have a terrible headache.",
+     "You should see a doctor."
     ]
    },
    "story": {
@@ -162,94 +162,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "I have a reservation under the name Silva.",
-    "What's the purpose of your visit? — Tourism.",
-    "My flight was delayed.",
-    "Where is gate twelve?",
-    "Is breakfast included?"
+    "I don't feel well.",
+    "I have a terrible headache.",
+    "You should see a doctor.",
+    "My back hurts.",
+    "I'd like to make an appointment."
    ],
    "quiz": [
     {
-     "q": "'Bagagem' =",
+     "q": "You ___ drink more water.",
      "o": [
-      "baggages",
-      "luggage",
-      "lugages"
+      "should to",
+      "should",
+      "shoulds"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "'How long are you staying?' pergunta sobre:",
+     "q": "'Estou com febre' =",
      "o": [
-      "tempo de estadia",
-      "tamanho da mala",
-      "distância"
+      "I am fever.",
+      "I have a fever.",
+      "I feel fever."
      ],
-     "a": 0,
+     "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Viagem, aeroporto e hotel' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Travel, airport & hotel'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Saúde, corpo e conselhos' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Health & advice'.",
    "culture_fact": ""
   },
   "advanced": {
-   "theme": "Revisão: Discurso indireto",
+   "theme": "Revisão: 3º condicional, wish e arrependimentos",
    "words": [
     {
-     "en": "mentioned",
-     "pt": "mencionou",
+     "en": "could have",
+     "pt": "poderia ter",
      "ipa": "",
-     "example": "My boss mentioned that the project had changed.",
-     "example_pt": "Meu chefe mencionou que o projeto tinha mudado."
+     "example": "I could have done better.",
+     "example_pt": "Eu poderia ter feito melhor."
     },
     {
-     "en": "admitted",
-     "pt": "admitiu",
+     "en": "chance",
+     "pt": "chance",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "warned",
-     "pt": "avisou",
+     "en": "if only",
+     "pt": "se ao menos",
      "ipa": "",
-     "example": "She warned me not to go.",
-     "example_pt": "Ela me avisou para não ir."
+     "example": "If I had known, I would have helped.",
+     "example_pt": "Se eu soubesse, teria ajudado."
     },
     {
-     "en": "denied",
-     "pt": "negou",
+     "en": "missed",
+     "pt": "perdeu",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "told",
-     "pt": "contou/disse a",
+     "en": "mistake",
+     "pt": "erro",
      "ipa": "",
-     "example": "He told me he would call.",
-     "example_pt": "Ele me disse que ligaria."
+     "example": "",
+     "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "She said she was running late.",
-    "pt": "Ela disse que estava atrasada.",
-    "when": "Relatar o que outras pessoas disseram."
+    "en": "If I had known, I would have helped.",
+    "pt": "Se eu soubesse, teria ajudado.",
+    "when": "Falar de passado hipotético e arrependimentos."
    },
    "idiom": {
-    "en": "On the same page",
-    "pt": "Na mesma página",
-    "example": "Let's talk to make sure we're on the same page."
+    "en": "Once in a blue moon",
+    "pt": "Muito raramente",
+    "example": "I eat fast food once in a blue moon."
    },
    "grammar_tip": {
-    "title": "Reported speech",
-    "explanation_pt": "Recua um tempo: 'I'm tired' → She said (that) she was tired.",
+    "title": "Third conditional & wish",
+    "explanation_pt": "3º: If + past perfect, would have + particípio: 'If I had studied, I would have passed'.",
     "examples": [
-     "She said she was running late.",
-     "He told me he would call.",
-     "They asked where I worked."
+     "If I had known, I would have helped.",
+     "I wish I had more free time.",
+     "You should have told me earlier."
     ]
    },
    "story": {
@@ -258,36 +258,36 @@
     "translation_pt": ""
    },
    "dictation": [
-    "She said she was running late.",
-    "He told me he would call.",
-    "They asked where I worked.",
-    "My boss mentioned that the project had changed.",
-    "She warned me not to go."
+    "If I had known, I would have helped.",
+    "I wish I had more free time.",
+    "You should have told me earlier.",
+    "I could have done better.",
+    "If only I had listened!"
    ],
    "quiz": [
     {
-     "q": "'I can swim.' → He said he ___ swim.",
+     "q": "If I had left earlier, I ___ the train.",
      "o": [
-      "can",
-      "could",
-      "can to"
+      "would catch",
+      "would have caught",
+      "will catch"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "She ___ me the truth.",
+     "q": "I wish I ___ taller. (presente)",
      "o": [
-      "said",
-      "told",
-      "say"
+      "am",
+      "were",
+      "will be"
      ],
      "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Discurso indireto' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Reported speech'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema '3º condicional, wish e arrependimentos' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Third conditional & wish'.",
    "culture_fact": ""
   }
  }
