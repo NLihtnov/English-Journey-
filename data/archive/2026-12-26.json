@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-26",
+ "source": "bank",
+ "levels": {
+  "basic": {
+   "theme": "Revisão: Família e possessivos",
+   "words": [
+    {
+     "en": "mother",
+     "pt": "mãe",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "son",
+     "pt": "filho",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "brother",
+     "pt": "irmão",
+     "ipa": "",
+     "example": "This is my brother's wife.",
+     "example_pt": "Esta é a esposa do meu irmão."
+    },
+    {
+     "en": "cousin",
+     "pt": "primo(a)",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "wife",
+     "pt": "esposa",
+     "ipa": "",
+     "example": "This is my brother's wife.",
+     "example_pt": "Esta é a esposa do meu irmão."
+    }
+   ],
+   "phrase": {
+    "en": "This is my brother's wife.",
+    "pt": "Esta é a esposa do meu irmão.",
+    "when": "Falar da família e de posse (my, your, 's)."
+   },
+   "idiom": {
+    "en": "Get the hang of it",
+    "pt": "Pegar o jeito",
+    "example": "Driving is hard at first, but you'll get the hang of it."
+   },
+   "grammar_tip": {
+    "title": "Family & possessives",
+    "explanation_pt": "my, your, his, her, its, our, their.",
+    "examples": [
+     "This is my brother's wife.",
+     "Do you have any children?",
+     "Her parents live in Rio."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "This is my brother's wife.",
+    "Do you have any children?",
+    "Her parents live in Rio.",
+    "I'm an only child.",
+    "Our family is small."
+   ],
+   "quiz": [
+    {
+     "q": "'O carro do João' =",
+     "o": [
+      "the car of João",
+      "João's car",
+      "João car's"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "She ___ two kids.",
+     "o": [
+      "have",
+      "has",
+      "is"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Família e possessivos' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Family & possessives'.",
+   "culture_fact": ""
+  },
+  "intermediate": {
+   "theme": "Revisão: Present perfect",
+   "words": [
+    {
+     "en": "just",
+     "pt": "acabou de",
+     "ipa": "",
+     "example": "She has just left.",
+     "example_pt": "Ela acabou de sair."
+    },
+    {
+     "en": "been",
+     "pt": "estado/ido",
+     "ipa": "",
+     "example": "Have you ever been to the US?",
+     "example_pt": "Você já foi aos EUA?"
+    },
+    {
+     "en": "since",
+     "pt": "desde",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "already",
+     "pt": "já",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "experience",
+     "pt": "experiência",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "Have you ever been to the US?",
+    "pt": "Você já foi aos EUA?",
+    "when": "Falar de experiências e de coisas que ligam passado e presente."
+   },
+   "idiom": {
+    "en": "Hang in there",
+    "pt": "Aguenta firme",
+    "example": "Exams are almost over. Hang in there!"
+   },
+   "grammar_tip": {
+    "title": "Present perfect",
+    "explanation_pt": "have/has + particípio: 'I have visited London'.",
+    "examples": [
+     "Have you ever been to the US?",
+     "I've never tried sushi.",
+     "She has just left."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "Have you ever been to the US?",
+    "I've never tried sushi.",
+    "She has just left.",
+    "I've lived here for five years.",
+    "Have you finished yet?"
+   ],
+   "quiz": [
+    {
+     "q": "I ___ here since 2020.",
+     "o": [
+      "live",
+      "have lived",
+      "lived"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "Correta:",
+     "o": [
+      "I have seen him yesterday.",
+      "I saw him yesterday.",
+      "I have saw him yesterday."
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Present perfect' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Present perfect'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: Past perfect e perfect continuous",
+   "words": [
+    {
+     "en": "after",
+     "pt": "depois",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "by the time",
+     "pt": "quando / até o momento em que",
+     "ipa": "",
+     "example": "By the time we arrived, the movie had already started.",
+     "example_pt": "Quando chegamos, o filme já tinha começado."
+    },
+    {
+     "en": "before",
+     "pt": "antes",
+     "ipa": "",
+     "example": "She had never seen snow before.",
+     "example_pt": "Ela nunca tinha visto neve."
+    },
+    {
+     "en": "lately",
+     "pt": "ultimamente",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "had already",
+     "pt": "já tinha",
+     "ipa": "",
+     "example": "By the time we arrived, the movie had already started.",
+     "example_pt": "Quando chegamos, o filme já tinha começado."
+    }
+   ],
+   "phrase": {
+    "en": "By the time we arrived, the movie had already started.",
+    "pt": "Quando chegamos, o filme já tinha começado.",
+    "when": "Mostrar a ordem dos eventos e a duração."
+   },
+   "idiom": {
+    "en": "No worries",
+    "pt": "Sem problemas",
+    "example": "— Sorry I'm late! — No worries."
+   },
+   "grammar_tip": {
+    "title": "Perfect tenses",
+    "explanation_pt": "Past perfect (had + particípio) = passado do passado: 'When I arrived, the film had started'.",
+    "examples": [
+     "By the time we arrived, the movie had already started.",
+     "I've been learning English for six months.",
+     "She had never seen snow before."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "By the time we arrived, the movie had already started.",
+    "I've been learning English for six months.",
+    "She had never seen snow before.",
+    "How long have you been waiting?",
+    "So far, so good."
+   ],
+   "quiz": [
+    {
+     "q": "I ___ for two hours. (e ainda estou)",
+     "o": [
+      "studied",
+      "have been studying",
+      "had studied"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "When I got there, she ___.",
+     "o": [
+      "had left",
+      "has left",
+      "leaves"
+     ],
+     "a": 0,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Past perfect e perfect continuous' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Perfect tenses'.",
+   "culture_fact": ""
+  }
+ }
+}

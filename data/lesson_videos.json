@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "lessons": {
   "u01": {
    "English alphabet pronunciation for beginners English with Lucy": {
@@ -648,7 +648,7 @@
   "u08": {
    "present simple tense English grammar lesson beginners": {
     "label": "Present simple completo",
-    "checked": "2026-11-24",
+    "checked": "2026-12-26",
     "results": [
      {
       "id": "nvVdIJ0las0",
@@ -657,22 +657,22 @@
       "duration": "4:50"
      },
      {
-      "id": "Z19NAX_gWxI",
-      "title": "Learn English Tenses: PRESENT SIMPLE",
-      "channel": "Learn English with Rebecca · engVid",
-      "duration": "36:09"
-     },
-     {
       "id": "47LEelX7nhg",
       "title": "Learn Present Simple Tense | English Grammar Course 1",
       "channel": "Shaw English Online",
       "duration": "10:27"
      },
      {
-      "id": "PbLITiBi8uY",
-      "title": "Basic English Grammar Course 1 | Present Simple Tense | Learn and Practice",
-      "channel": "Shaw English Online",
-      "duration": "23:45"
+      "id": "dAz3UmAKvDU",
+      "title": "Learn English Tenses: The Present Simple",
+      "channel": "Learn English with Bob the Canadian",
+      "duration": "8:28"
+     },
+     {
+      "id": "R0j9KiW_uBo",
+      "title": "English Simple Present Tense | Learn English Grammar",
+      "channel": "Learn English with EnglishClass101.com",
+      "duration": "19:25"
      }
     ]
    },
@@ -1574,7 +1574,7 @@
    },
    "airport English conversation immigration questions": {
     "label": "Airport English",
-    "checked": "2026-11-25",
+    "checked": "2026-12-26",
     "results": [
      {
       "id": "IlnDJSqxYrU",
@@ -1589,16 +1589,16 @@
       "duration": "24:49"
      },
      {
-      "id": "VjElqVLzo1k",
-      "title": "English Speaking Practice at the Airport | What to Say at Immigration | English Practice",
-      "channel": "English to Fluency ",
-      "duration": "14:03"
-     },
-     {
       "id": "RBym5oLUM1A",
       "title": "Airport Immigration Questions You MUST Know (with Answers)",
       "channel": "iVisa",
       "duration": "6:04"
+     },
+     {
+      "id": "hpQtaZ3EBNo",
+      "title": "Going Through Customs & Immigration | Real Airport English Conversation Practice (Beginner A1–A2)",
+      "channel": "Travel English: The Podcast",
+      "duration": "19:46"
      }
     ]
    }
@@ -1790,31 +1790,31 @@
    },
    "most common phrasal verbs English conversation": {
     "label": "Phrasal verbs mais comuns",
-    "checked": "2026-11-25",
+    "checked": "2026-12-26",
     "results": [
      {
-      "id": "B0heWo1XGhc",
-      "title": "A Fun Way to Learn 50 English Phrasal Verbs with Examples!",
-      "channel": "Learn English with Bob the Canadian",
-      "duration": "7:57"
+      "id": "VtLGxZu09bM",
+      "title": "Learn 100 Daily Phrasal Verbs in Real English Conversation | English Listening Practice",
+      "channel": "Leo English Podcast",
+      "duration": "38:26"
      },
      {
-      "id": "r7VKVXbaj_Y",
-      "title": "50+ COMMON ENGLISH PHRASAL VERBS (with workbook!)",
-      "channel": "mmmEnglish",
-      "duration": "33:36"
+      "id": "Z12hu-K8Fio",
+      "title": "100 Must-Know English Phrasal Verbs for Beginners (Speak Like a Native)",
+      "channel": "Easy English Training",
+      "duration": "13:04"
      },
      {
-      "id": "z1KVcYIg0HU",
-      "title": "Top 10 Important Phrasal Verbs for Your Daily Routine",
-      "channel": "English with Emma · engVid",
-      "duration": "15:00"
+      "id": "H6Dn0DyyfJc",
+      "title": "20 Essential Phrasal Verbs for Daily English | Real English Conversation | Easy English Podcast",
+      "channel": "Mr. English Channel",
+      "duration": "15:09"
      },
      {
-      "id": "7_JqsJKf3qE",
-      "title": "21 Phrasal Verbs for Daily English Conversation | Vocabulary Booster",
-      "channel": "Speak Confident English",
-      "duration": "20:54"
+      "id": "S1849w7UAFY",
+      "title": "30 Phrasal Verbs to Take Your English to the Next Level | Speak English With J & May",
+      "channel": "Speak English with J & May",
+      "duration": "17:27"
      }
     ]
    }
