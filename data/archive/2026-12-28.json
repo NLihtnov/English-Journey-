@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-28",
+ "source": "bank",
+ "levels": {
+  "basic": {
+   "theme": "Revisão: Horas, dias e meses",
+   "words": [
+    {
+     "en": "o'clock",
+     "pt": "em ponto",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "yesterday",
+     "pt": "ontem",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "week",
+     "pt": "semana",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "month",
+     "pt": "mês",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "tomorrow",
+     "pt": "amanhã",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "What time is it? — It's half past three.",
+    "pt": "Que horas são? — Três e meia.",
+    "when": "Dizer horas, datas e usar in/on/at."
+   },
+   "idiom": {
+    "en": "Once in a blue moon",
+    "pt": "Muito raramente",
+    "example": "I eat fast food once in a blue moon."
+   },
+   "grammar_tip": {
+    "title": "Time, days & months",
+    "explanation_pt": "AT + horas (at 5 pm), ON + dias/datas (on Monday), IN + meses/anos/partes do dia (in July, in the morning).",
+    "examples": [
+     "What time is it? — It's half past three.",
+     "My birthday is in May.",
+     "See you on Friday at eight."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "What time is it? — It's half past three.",
+    "My birthday is in May.",
+    "See you on Friday at eight.",
+    "I study in the evening.",
+    "What's the date today?"
+   ],
+   "quiz": [
+    {
+     "q": "___ Monday",
+     "o": [
+      "in",
+      "on",
+      "at"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "8:45 =",
+     "o": [
+      "quarter past eight",
+      "quarter to nine",
+      "half past eight"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Horas, dias e meses' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Time, days & months'.",
+   "culture_fact": ""
+  },
+  "intermediate": {
+   "theme": "Revisão: Modais: must, have to, might",
+   "words": [
+    {
+     "en": "allowed",
+     "pt": "permitido",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "may",
+     "pt": "talvez/poder",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "might",
+     "pt": "pode ser que",
+     "ipa": "",
+     "example": "It might be a good idea.",
+     "example_pt": "Pode ser uma boa ideia."
+    },
+    {
+     "en": "mustn't",
+     "pt": "não pode (proibido)",
+     "ipa": "",
+     "example": "You mustn't smoke here.",
+     "example_pt": "Você não pode fumar aqui."
+    },
+    {
+     "en": "necessary",
+     "pt": "necessário",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "I have to work tomorrow.",
+    "pt": "Tenho que trabalhar amanhã.",
+    "when": "Expressar obrigação, proibição e possibilidade."
+   },
+   "idiom": {
+    "en": "Let's call it a day",
+    "pt": "Vamos encerrar por hoje",
+    "example": "We've worked enough. Let's call it a day."
+   },
+   "grammar_tip": {
+    "title": "Modals of obligation & possibility",
+    "explanation_pt": "HAVE TO = obrigação externa; MUST = obrigação forte/pessoal ou regra escrita.",
+    "examples": [
+     "I have to work tomorrow.",
+     "You mustn't smoke here.",
+     "You don't have to come if you don't want to."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "I have to work tomorrow.",
+    "You mustn't smoke here.",
+    "You don't have to come if you don't want to.",
+    "It might be a good idea.",
+    "She must be exhausted."
+   ],
+   "quiz": [
+    {
+     "q": "'Você não precisa pagar' =",
+     "o": [
+      "You mustn't pay.",
+      "You don't have to pay.",
+      "You can't pay."
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "It ___ rain later. (talvez)",
+     "o": [
+      "might",
+      "must",
+      "has to"
+     ],
+     "a": 0,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Modais: must, have to, might' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Modals of obligation & possibility'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: Inglês profissional: e-mails e reuniões",
+   "words": [
+    {
+     "en": "ASAP",
+     "pt": "o quanto antes",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "stakeholder",
+     "pt": "parte interessada",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "follow up",
+     "pt": "dar seguimento",
+     "ipa": "",
+     "example": "I'm just following up on my last email.",
+     "example_pt": "Estou retomando meu último e-mail."
+    },
+    {
+     "en": "update",
+     "pt": "atualização",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "proposal",
+     "pt": "proposta",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "Please find attached the report.",
+    "pt": "Segue em anexo o relatório.",
+    "when": "Escrever e-mails, participar e conduzir reuniões."
+   },
+   "idiom": {
+    "en": "It's up to you",
+    "pt": "Você que sabe / depende de você",
+    "example": "Pizza or sushi? It's up to you."
+   },
+   "grammar_tip": {
+    "title": "Business English",
+    "explanation_pt": "Abrir e-mail: 'I hope this email finds you well' / 'I'm writing to…'.",
+    "examples": [
+     "Please find attached the report.",
+     "I'm just following up on my last email.",
+     "Could we schedule a call for Thursday?"
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "Please find attached the report.",
+    "I'm just following up on my last email.",
+    "Could we schedule a call for Thursday?",
+    "Sorry to interrupt, can I add something?",
+    "Let's circle back to this next week."
+   ],
+   "quiz": [
+    {
+     "q": "'Segue em anexo' =",
+     "o": [
+      "Follow attached",
+      "Please find attached",
+      "Attached go"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'Follow up' significa:",
+     "o": [
+      "seguir alguém",
+      "dar seguimento",
+      "subir"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Inglês profissional: e-mails e reuniões' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Business English'.",
+   "culture_fact": ""
+  }
+ }
+}

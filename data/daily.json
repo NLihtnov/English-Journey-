@@ -1,63 +1,63 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "source": "bank",
  "levels": {
   "basic": {
-   "theme": "Revisão: Rotina: presente simples",
+   "theme": "Revisão: Horas, dias e meses",
    "words": [
     {
-     "en": "cook",
-     "pt": "cozinhar",
+     "en": "o'clock",
+     "pt": "em ponto",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "wake up",
-     "pt": "acordar",
-     "ipa": "",
-     "example": "I usually wake up at seven.",
-     "example_pt": "Eu geralmente acordo às sete."
-    },
-    {
-     "en": "work",
-     "pt": "trabalhar",
-     "ipa": "",
-     "example": "Do you work on Saturdays?",
-     "example_pt": "Você trabalha aos sábados?"
-    },
-    {
-     "en": "get up",
-     "pt": "levantar",
+     "en": "yesterday",
+     "pt": "ontem",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "study",
-     "pt": "estudar",
+     "en": "week",
+     "pt": "semana",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "month",
+     "pt": "mês",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "tomorrow",
+     "pt": "amanhã",
      "ipa": "",
      "example": "",
      "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "I usually wake up at seven.",
-    "pt": "Eu geralmente acordo às sete.",
-    "when": "Descrever hábitos e rotina."
+    "en": "What time is it? — It's half past three.",
+    "pt": "Que horas são? — Três e meia.",
+    "when": "Dizer horas, datas e usar in/on/at."
    },
    "idiom": {
-    "en": "On the same page",
-    "pt": "Na mesma página",
-    "example": "Let's talk to make sure we're on the same page."
+    "en": "Once in a blue moon",
+    "pt": "Muito raramente",
+    "example": "I eat fast food once in a blue moon."
    },
    "grammar_tip": {
-    "title": "Daily routine: simple present",
-    "explanation_pt": "I/you/we/they work · he/she/it works (+s!).",
+    "title": "Time, days & months",
+    "explanation_pt": "AT + horas (at 5 pm), ON + dias/datas (on Monday), IN + meses/anos/partes do dia (in July, in the morning).",
     "examples": [
-     "I usually wake up at seven.",
-     "She doesn't drink coffee.",
-     "Do you work on Saturdays?"
+     "What time is it? — It's half past three.",
+     "My birthday is in May.",
+     "See you on Friday at eight."
     ]
    },
    "story": {
@@ -66,94 +66,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "I usually wake up at seven.",
-    "She doesn't drink coffee.",
-    "Do you work on Saturdays?",
-    "He always takes the bus.",
-    "What do you do? — I'm a nurse."
+    "What time is it? — It's half past three.",
+    "My birthday is in May.",
+    "See you on Friday at eight.",
+    "I study in the evening.",
+    "What's the date today?"
    ],
    "quiz": [
     {
-     "q": "He ___ in a bank.",
+     "q": "___ Monday",
      "o": [
-      "work",
-      "works",
-      "working"
+      "in",
+      "on",
+      "at"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "___ she like pizza?",
+     "q": "8:45 =",
      "o": [
-      "Do",
-      "Does",
-      "Is"
+      "quarter past eight",
+      "quarter to nine",
+      "half past eight"
      ],
      "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Rotina: presente simples' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Daily routine: simple present'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Horas, dias e meses' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Time, days & months'.",
    "culture_fact": ""
   },
   "intermediate": {
-   "theme": "Revisão: Phrasal verbs essenciais",
+   "theme": "Revisão: Modais: must, have to, might",
    "words": [
     {
-     "en": "find out",
-     "pt": "descobrir",
+     "en": "allowed",
+     "pt": "permitido",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "look for",
-     "pt": "procurar",
+     "en": "may",
+     "pt": "talvez/poder",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "come back",
-     "pt": "voltar",
+     "en": "might",
+     "pt": "pode ser que",
      "ipa": "",
-     "example": "",
-     "example_pt": ""
+     "example": "It might be a good idea.",
+     "example_pt": "Pode ser uma boa ideia."
     },
     {
-     "en": "turn off",
-     "pt": "desligar",
+     "en": "mustn't",
+     "pt": "não pode (proibido)",
      "ipa": "",
-     "example": "",
-     "example_pt": ""
+     "example": "You mustn't smoke here.",
+     "example_pt": "Você não pode fumar aqui."
     },
     {
-     "en": "turn on",
-     "pt": "ligar",
+     "en": "necessary",
+     "pt": "necessário",
      "ipa": "",
      "example": "",
      "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "Don't give up!",
-    "pt": "Não desista!",
-    "when": "Usar os 20 phrasal verbs mais comuns da fala."
+    "en": "I have to work tomorrow.",
+    "pt": "Tenho que trabalhar amanhã.",
+    "when": "Expressar obrigação, proibição e possibilidade."
    },
    "idiom": {
-    "en": "Piece of cake",
-    "pt": "Moleza",
-    "example": "The test was a piece of cake."
+    "en": "Let's call it a day",
+    "pt": "Vamos encerrar por hoje",
+    "example": "We've worked enough. Let's call it a day."
    },
    "grammar_tip": {
-    "title": "Essential phrasal verbs",
-    "explanation_pt": "Verbo + partícula muda o sentido: give up (desistir), find out (descobrir).",
+    "title": "Modals of obligation & possibility",
+    "explanation_pt": "HAVE TO = obrigação externa; MUST = obrigação forte/pessoal ou regra escrita.",
     "examples": [
-     "Don't give up!",
-     "I found out the truth.",
-     "Can you pick me up at six?"
+     "I have to work tomorrow.",
+     "You mustn't smoke here.",
+     "You don't have to come if you don't want to."
     ]
    },
    "story": {
@@ -162,94 +162,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "Don't give up!",
-    "I found out the truth.",
-    "Can you pick me up at six?",
-    "We ran out of coffee.",
-    "Let's hang out this weekend."
+    "I have to work tomorrow.",
+    "You mustn't smoke here.",
+    "You don't have to come if you don't want to.",
+    "It might be a good idea.",
+    "She must be exhausted."
    ],
    "quiz": [
     {
-     "q": "'Descobrir' =",
+     "q": "'Você não precisa pagar' =",
      "o": [
-      "find out",
-      "find up",
-      "look out"
-     ],
-     "a": 0,
-     "explain": ""
-    },
-    {
-     "q": "Correta:",
-     "o": [
-      "Turn off it.",
-      "Turn it off.",
-      "Turn of it."
+      "You mustn't pay.",
+      "You don't have to pay.",
+      "You can't pay."
      ],
      "a": 1,
      "explain": ""
+    },
+    {
+     "q": "It ___ rain later. (talvez)",
+     "o": [
+      "might",
+      "must",
+      "has to"
+     ],
+     "a": 0,
+     "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Phrasal verbs essenciais' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Essential phrasal verbs'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Modais: must, have to, might' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Modals of obligation & possibility'.",
    "culture_fact": ""
   },
   "advanced": {
-   "theme": "Revisão: Opinião, debate e conectores",
+   "theme": "Revisão: Inglês profissional: e-mails e reuniões",
    "words": [
     {
-     "en": "however",
-     "pt": "no entanto",
+     "en": "ASAP",
+     "pt": "o quanto antes",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "agree",
-     "pt": "concordar",
-     "ipa": "",
-     "example": "I see your point, but I don't fully agree.",
-     "example_pt": "Entendo seu ponto, mas não concordo totalmente."
-    },
-    {
-     "en": "point of view",
-     "pt": "ponto de vista",
-     "ipa": "",
-     "example": "I see your point, but I don't fully agree.",
-     "example_pt": "Entendo seu ponto, mas não concordo totalmente."
-    },
-    {
-     "en": "moreover",
-     "pt": "além disso",
+     "en": "stakeholder",
+     "pt": "parte interessada",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "despite",
-     "pt": "apesar de",
+     "en": "follow up",
+     "pt": "dar seguimento",
+     "ipa": "",
+     "example": "I'm just following up on my last email.",
+     "example_pt": "Estou retomando meu último e-mail."
+    },
+    {
+     "en": "update",
+     "pt": "atualização",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "proposal",
+     "pt": "proposta",
      "ipa": "",
      "example": "",
      "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "In my opinion, remote work is more productive.",
-    "pt": "Na minha opinião, o trabalho remoto é mais produtivo.",
-    "when": "Defender opiniões e organizar ideias."
+    "en": "Please find attached the report.",
+    "pt": "Segue em anexo o relatório.",
+    "when": "Escrever e-mails, participar e conduzir reuniões."
    },
    "idiom": {
-    "en": "Break a leg",
-    "pt": "Boa sorte (antes de apresentação)",
-    "example": "You have an interview today? Break a leg!"
+    "en": "It's up to you",
+    "pt": "Você que sabe / depende de você",
+    "example": "Pizza or sushi? It's up to you."
    },
    "grammar_tip": {
-    "title": "Opinions & linking words",
-    "explanation_pt": "Opinião: In my opinion / I believe / As far as I'm concerned.",
+    "title": "Business English",
+    "explanation_pt": "Abrir e-mail: 'I hope this email finds you well' / 'I'm writing to…'.",
     "examples": [
-     "In my opinion, remote work is more productive.",
-     "I see your point, but I don't fully agree.",
-     "Although it's expensive, it's worth it."
+     "Please find attached the report.",
+     "I'm just following up on my last email.",
+     "Could we schedule a call for Thursday?"
     ]
    },
    "story": {
@@ -258,36 +258,36 @@
     "translation_pt": ""
    },
    "dictation": [
-    "In my opinion, remote work is more productive.",
-    "I see your point, but I don't fully agree.",
-    "Although it's expensive, it's worth it.",
-    "On the other hand, there are some risks.",
-    "That's a fair point."
+    "Please find attached the report.",
+    "I'm just following up on my last email.",
+    "Could we schedule a call for Thursday?",
+    "Sorry to interrupt, can I add something?",
+    "Let's circle back to this next week."
    ],
    "quiz": [
     {
-     "q": "'Embora' =",
+     "q": "'Segue em anexo' =",
      "o": [
-      "although",
-      "therefore",
-      "moreover"
+      "Follow attached",
+      "Please find attached",
+      "Attached go"
      ],
-     "a": 0,
+     "a": 1,
      "explain": ""
     },
     {
-     "q": "___ the rain, we went out.",
+     "q": "'Follow up' significa:",
      "o": [
-      "Although",
-      "Despite",
-      "However"
+      "seguir alguém",
+      "dar seguimento",
+      "subir"
      ],
      "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Opinião, debate e conectores' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Opinions & linking words'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Inglês profissional: e-mails e reuniões' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Business English'.",
    "culture_fact": ""
   }
  }
