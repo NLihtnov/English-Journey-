@@ -1,63 +1,63 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "source": "bank",
  "levels": {
   "basic": {
-   "theme": "Revisão: Horas, dias e meses",
+   "theme": "Revisão: Comida e pedidos",
    "words": [
     {
-     "en": "o'clock",
-     "pt": "em ponto",
+     "en": "water",
+     "pt": "água",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "yesterday",
-     "pt": "ontem",
+     "en": "delicious",
+     "pt": "delicioso",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "week",
-     "pt": "semana",
+     "en": "meat",
+     "pt": "carne",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "month",
-     "pt": "mês",
+     "en": "vegetables",
+     "pt": "legumes",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "tomorrow",
-     "pt": "amanhã",
+     "en": "bill",
+     "pt": "conta",
      "ipa": "",
-     "example": "",
-     "example_pt": ""
+     "example": "Could we have the bill, please?",
+     "example_pt": "Pode trazer a conta, por favor?"
     }
    ],
    "phrase": {
-    "en": "What time is it? — It's half past three.",
-    "pt": "Que horas são? — Três e meia.",
-    "when": "Dizer horas, datas e usar in/on/at."
+    "en": "Can I have a coffee, please?",
+    "pt": "Pode me ver um café, por favor?",
+    "when": "Pedir em restaurante/café e falar do que gosta."
    },
    "idiom": {
-    "en": "Once in a blue moon",
-    "pt": "Muito raramente",
-    "example": "I eat fast food once in a blue moon."
+    "en": "No worries",
+    "pt": "Sem problemas",
+    "example": "— Sorry I'm late! — No worries."
    },
    "grammar_tip": {
-    "title": "Time, days & months",
-    "explanation_pt": "AT + horas (at 5 pm), ON + dias/datas (on Monday), IN + meses/anos/partes do dia (in July, in the morning).",
+    "title": "Food & ordering",
+    "explanation_pt": "Pedido educado: 'Can I have…?' / 'I'd like…' (I would like).",
     "examples": [
-     "What time is it? — It's half past three.",
-     "My birthday is in May.",
-     "See you on Friday at eight."
+     "Can I have a coffee, please?",
+     "I'd like the chicken with rice.",
+     "Could we have the bill, please?"
     ]
    },
    "story": {
@@ -66,94 +66,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "What time is it? — It's half past three.",
-    "My birthday is in May.",
-    "See you on Friday at eight.",
-    "I study in the evening.",
-    "What's the date today?"
+    "Can I have a coffee, please?",
+    "I'd like the chicken with rice.",
+    "Could we have the bill, please?",
+    "Do you have any vegetarian options?",
+    "For here or to go?"
    ],
    "quiz": [
     {
-     "q": "___ Monday",
+     "q": "Is there ___ milk?",
      "o": [
-      "in",
-      "on",
-      "at"
+      "some",
+      "any",
+      "a"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "8:45 =",
+     "q": "Forma mais educada:",
      "o": [
-      "quarter past eight",
-      "quarter to nine",
-      "half past eight"
+      "I want water.",
+      "Give me water.",
+      "Could I have some water?"
      ],
-     "a": 1,
+     "a": 2,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Horas, dias e meses' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Time, days & months'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Comida e pedidos' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Food & ordering'.",
    "culture_fact": ""
   },
   "intermediate": {
-   "theme": "Revisão: Modais: must, have to, might",
+   "theme": "Revisão: Condicionais 0, 1 e 2",
    "words": [
     {
-     "en": "allowed",
-     "pt": "permitido",
+     "en": "lottery",
+     "pt": "loteria",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "may",
-     "pt": "talvez/poder",
+     "en": "if",
+     "pt": "se",
+     "ipa": "",
+     "example": "If it rains, I'll stay home.",
+     "example_pt": "Se chover, vou ficar em casa."
+    },
+    {
+     "en": "rich",
+     "pt": "rico",
+     "ipa": "",
+     "example": "What would you do if you were rich?",
+     "example_pt": "O que você faria se fosse rico?"
+    },
+    {
+     "en": "otherwise",
+     "pt": "caso contrário",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "might",
-     "pt": "pode ser que",
+     "en": "as long as",
+     "pt": "desde que",
      "ipa": "",
-     "example": "It might be a good idea.",
-     "example_pt": "Pode ser uma boa ideia."
-    },
-    {
-     "en": "mustn't",
-     "pt": "não pode (proibido)",
-     "ipa": "",
-     "example": "You mustn't smoke here.",
-     "example_pt": "Você não pode fumar aqui."
-    },
-    {
-     "en": "necessary",
-     "pt": "necessário",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
+     "example": "Unless you study, you won't pass.",
+     "example_pt": "A menos que estude, você não vai passar."
     }
    ],
    "phrase": {
-    "en": "I have to work tomorrow.",
-    "pt": "Tenho que trabalhar amanhã.",
-    "when": "Expressar obrigação, proibição e possibilidade."
+    "en": "If it rains, I'll stay home.",
+    "pt": "Se chover, vou ficar em casa.",
+    "when": "Falar de verdades, possibilidades reais e hipóteses."
    },
    "idiom": {
-    "en": "Let's call it a day",
-    "pt": "Vamos encerrar por hoje",
-    "example": "We've worked enough. Let's call it a day."
+    "en": "I'm all ears",
+    "pt": "Sou todo ouvidos",
+    "example": "Tell me what happened. I'm all ears."
    },
    "grammar_tip": {
-    "title": "Modals of obligation & possibility",
-    "explanation_pt": "HAVE TO = obrigação externa; MUST = obrigação forte/pessoal ou regra escrita.",
+    "title": "Zero, first & second conditionals",
+    "explanation_pt": "Zero: If + presente, presente (verdades): 'If you heat ice, it melts'.",
     "examples": [
-     "I have to work tomorrow.",
-     "You mustn't smoke here.",
-     "You don't have to come if you don't want to."
+     "If it rains, I'll stay home.",
+     "If I had more time, I would learn to play the piano.",
+     "If I were you, I'd accept the offer."
     ]
    },
    "story": {
@@ -162,94 +162,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "I have to work tomorrow.",
-    "You mustn't smoke here.",
-    "You don't have to come if you don't want to.",
-    "It might be a good idea.",
-    "She must be exhausted."
+    "If it rains, I'll stay home.",
+    "If I had more time, I would learn to play the piano.",
+    "If I were you, I'd accept the offer.",
+    "Unless you study, you won't pass.",
+    "What would you do if you were rich?"
    ],
    "quiz": [
     {
-     "q": "'Você não precisa pagar' =",
+     "q": "If I ___ rich, I would buy a boat.",
      "o": [
-      "You mustn't pay.",
-      "You don't have to pay.",
-      "You can't pay."
+      "am",
+      "was/were",
+      "will be"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "It ___ rain later. (talvez)",
+     "q": "If you study, you ___ pass.",
      "o": [
-      "might",
-      "must",
-      "has to"
+      "would",
+      "will",
+      "would have"
      ],
-     "a": 0,
+     "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Modais: must, have to, might' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Modals of obligation & possibility'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Condicionais 0, 1 e 2' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Zero, first & second conditionals'.",
    "culture_fact": ""
   },
   "advanced": {
-   "theme": "Revisão: Inglês profissional: e-mails e reuniões",
+   "theme": "Revisão: Idioms e expressões do dia a dia",
    "words": [
     {
-     "en": "ASAP",
-     "pt": "o quanto antes",
+     "en": "hit the road",
+     "pt": "pegar a estrada",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "stakeholder",
-     "pt": "parte interessada",
+     "en": "cost an arm and a leg",
+     "pt": "custar os olhos da cara",
+     "ipa": "",
+     "example": "That phone costs an arm and a leg.",
+     "example_pt": "Aquele celular custa os olhos da cara."
+    },
+    {
+     "en": "once in a blue moon",
+     "pt": "muito raramente",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "follow up",
-     "pt": "dar seguimento",
-     "ipa": "",
-     "example": "I'm just following up on my last email.",
-     "example_pt": "Estou retomando meu último e-mail."
-    },
-    {
-     "en": "update",
-     "pt": "atualização",
+     "en": "no big deal",
+     "pt": "nada demais",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "proposal",
-     "pt": "proposta",
+     "en": "break the ice",
+     "pt": "quebrar o gelo",
      "ipa": "",
      "example": "",
      "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "Please find attached the report.",
-    "pt": "Segue em anexo o relatório.",
-    "when": "Escrever e-mails, participar e conduzir reuniões."
+    "en": "The test was a piece of cake.",
+    "pt": "A prova foi moleza.",
+    "when": "Entender e usar as expressões idiomáticas mais frequentes."
    },
    "idiom": {
-    "en": "It's up to you",
-    "pt": "Você que sabe / depende de você",
-    "example": "Pizza or sushi? It's up to you."
+    "en": "Better late than never",
+    "pt": "Antes tarde do que nunca",
+    "example": "You started English at 40? Better late than never!"
    },
    "grammar_tip": {
-    "title": "Business English",
-    "explanation_pt": "Abrir e-mail: 'I hope this email finds you well' / 'I'm writing to…'.",
+    "title": "Idioms & everyday expressions",
+    "explanation_pt": "Idioms não se traduzem palavra por palavra.",
     "examples": [
-     "Please find attached the report.",
-     "I'm just following up on my last email.",
-     "Could we schedule a call for Thursday?"
+     "The test was a piece of cake.",
+     "I'm feeling a bit under the weather.",
+     "Let's call it a day."
     ]
    },
    "story": {
@@ -258,36 +258,36 @@
     "translation_pt": ""
    },
    "dictation": [
-    "Please find attached the report.",
-    "I'm just following up on my last email.",
-    "Could we schedule a call for Thursday?",
-    "Sorry to interrupt, can I add something?",
-    "Let's circle back to this next week."
+    "The test was a piece of cake.",
+    "I'm feeling a bit under the weather.",
+    "Let's call it a day.",
+    "You'll get the hang of it.",
+    "That phone costs an arm and a leg."
    ],
    "quiz": [
     {
-     "q": "'Segue em anexo' =",
+     "q": "'Piece of cake' =",
      "o": [
-      "Follow attached",
-      "Please find attached",
-      "Attached go"
+      "pedaço de bolo literal",
+      "moleza",
+      "festa"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "'Follow up' significa:",
+     "q": "'Let's call it a day' =",
      "o": [
-      "seguir alguém",
-      "dar seguimento",
-      "subir"
+      "vamos ligar amanhã",
+      "vamos encerrar por hoje",
+      "vamos dar nome ao dia"
      ],
      "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Inglês profissional: e-mails e reuniões' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Business English'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Idioms e expressões do dia a dia' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Idioms & everyday expressions'.",
    "culture_fact": ""
   }
  }
