@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-30",
+ "source": "bank",
+ "levels": {
+  "basic": {
+   "theme": "Revisão: Casa e there is / there are",
+   "words": [
+    {
+     "en": "bathroom",
+     "pt": "banheiro",
+     "ipa": "",
+     "example": "Is there a bathroom here?",
+     "example_pt": "Tem um banheiro aqui?"
+    },
+    {
+     "en": "living room",
+     "pt": "sala",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "kitchen",
+     "pt": "cozinha",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "chair",
+     "pt": "cadeira",
+     "ipa": "",
+     "example": "There are two chairs next to the table.",
+     "example_pt": "Tem duas cadeiras ao lado da mesa."
+    },
+    {
+     "en": "window",
+     "pt": "janela",
+     "ipa": "",
+     "example": "There is a big window in my bedroom.",
+     "example_pt": "Tem uma janela grande no meu quarto."
+    }
+   ],
+   "phrase": {
+    "en": "There is a big window in my bedroom.",
+    "pt": "Tem uma janela grande no meu quarto.",
+    "when": "Descrever sua casa e onde as coisas estão."
+   },
+   "idiom": {
+    "en": "Break a leg",
+    "pt": "Boa sorte (antes de apresentação)",
+    "example": "You have an interview today? Break a leg!"
+   },
+   "grammar_tip": {
+    "title": "Home & there is/are",
+    "explanation_pt": "THERE IS + singular, THERE ARE + plural (= 'tem/há').",
+    "examples": [
+     "There is a big window in my bedroom.",
+     "There are two chairs next to the table.",
+     "Is there a bathroom here?"
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "There is a big window in my bedroom.",
+    "There are two chairs next to the table.",
+    "Is there a bathroom here?",
+    "The keys are on the table.",
+    "My apartment has three rooms."
+   ],
+   "quiz": [
+    {
+     "q": "___ two cats in the garden.",
+     "o": [
+      "There is",
+      "There are",
+      "Have"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "'Embaixo da cama' =",
+     "o": [
+      "on the bed",
+      "under the bed",
+      "behind the bed"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Casa e there is / there are' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Home & there is/are'.",
+   "culture_fact": ""
+  },
+  "intermediate": {
+   "theme": "Revisão: Trabalho e entrevista de emprego",
+   "words": [
+    {
+     "en": "strength",
+     "pt": "ponto forte",
+     "ipa": "",
+     "example": "My biggest strength is problem-solving.",
+     "example_pt": "Meu maior ponto forte é resolver problemas."
+    },
+    {
+     "en": "manager",
+     "pt": "gerente",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "weakness",
+     "pt": "ponto fraco",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "career",
+     "pt": "carreira",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "experience",
+     "pt": "experiência",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "Tell me about yourself.",
+    "pt": "Fale sobre você.",
+    "when": "Falar da sua profissão e responder perguntas de entrevista."
+   },
+   "idiom": {
+    "en": "Speak of the devil",
+    "pt": "Falando no diabo",
+    "example": "Speak of the devil! We were just talking about you."
+   },
+   "grammar_tip": {
+    "title": "Work & job interviews",
+    "explanation_pt": "'I'm in charge of…' / 'I'm responsible for…' / 'I work in/at/for…'.",
+    "examples": [
+     "Tell me about yourself.",
+     "I'm responsible for managing a team of five.",
+     "My biggest strength is problem-solving."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "Tell me about yourself.",
+    "I'm responsible for managing a team of five.",
+    "My biggest strength is problem-solving.",
+    "I work well under pressure.",
+    "Where do you see yourself in five years?"
+   ],
+   "quiz": [
+    {
+     "q": "'Prazo' =",
+     "o": [
+      "deadline",
+      "dateline",
+      "timeline"
+     ],
+     "a": 0,
+     "explain": ""
+    },
+    {
+     "q": "'I'm in charge of' significa:",
+     "o": [
+      "estou cobrando",
+      "sou responsável por",
+      "estou carregando"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Trabalho e entrevista de emprego' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Work & job interviews'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: Collocations e vocabulário acadêmico",
+   "words": [
+    {
+     "en": "consistent",
+     "pt": "consistente",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "significant",
+     "pt": "significativo",
+     "ipa": "",
+     "example": "This approach led to a significant outcome.",
+     "example_pt": "Essa abordagem levou a um resultado significativo."
+    },
+    {
+     "en": "outcome",
+     "pt": "resultado",
+     "ipa": "",
+     "example": "This approach led to a significant outcome.",
+     "example_pt": "Essa abordagem levou a um resultado significativo."
+    },
+    {
+     "en": "raise awareness",
+     "pt": "conscientizar",
+     "ipa": "",
+     "example": "The campaign aims to raise awareness.",
+     "example_pt": "A campanha busca conscientizar."
+    },
+    {
+     "en": "assess",
+     "pt": "avaliar",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "We need to make a decision by Friday.",
+    "pt": "Precisamos tomar uma decisão até sexta.",
+    "when": "Soar natural combinando palavras como nativos."
+   },
+   "idiom": {
+    "en": "Hang in there",
+    "pt": "Aguenta firme",
+    "example": "Exams are almost over. Hang in there!"
+   },
+   "grammar_tip": {
+    "title": "Collocations & academic vocabulary",
+    "explanation_pt": "Collocations: make a decision, do homework, take a risk, pay attention.",
+    "examples": [
+     "We need to make a decision by Friday.",
+     "Sometimes you have to take a risk.",
+     "There was heavy traffic on the way."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "We need to make a decision by Friday.",
+    "Sometimes you have to take a risk.",
+    "There was heavy traffic on the way.",
+    "This approach led to a significant outcome.",
+    "The campaign aims to raise awareness."
+   ],
+   "quiz": [
+    {
+     "q": "Collocation correta:",
+     "o": [
+      "do a decision",
+      "make a decision",
+      "take a decision of"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "Collocation correta:",
+     "o": [
+      "strong rain",
+      "heavy rain",
+      "big rain"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Collocations e vocabulário acadêmico' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Collocations & academic vocabulary'.",
+   "culture_fact": ""
+  }
+ }
+}
