@@ -1,0 +1,294 @@
+{
+ "date": "2027-01-01",
+ "source": "bank",
+ "levels": {
+  "basic": {
+   "theme": "Revisão: Presente contínuo",
+   "words": [
+    {
+     "en": "look for",
+     "pt": "procurar",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "rain",
+     "pt": "chover",
+     "ipa": "",
+     "example": "It's raining a lot today.",
+     "example_pt": "Está chovendo muito hoje."
+    },
+    {
+     "en": "wait",
+     "pt": "esperar",
+     "ipa": "",
+     "example": "I'm waiting for the bus.",
+     "example_pt": "Estou esperando o ônibus."
+    },
+    {
+     "en": "now",
+     "pt": "agora",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "right now",
+     "pt": "neste momento",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "What are you doing? — I'm cooking.",
+    "pt": "O que você está fazendo? — Cozinhando.",
+    "when": "Falar do que está acontecendo agora e planos próximos."
+   },
+   "idiom": {
+    "en": "Better late than never",
+    "pt": "Antes tarde do que nunca",
+    "example": "You started English at 40? Better late than never!"
+   },
+   "grammar_tip": {
+    "title": "Present continuous",
+    "explanation_pt": "am/is/are + verbo-ING: 'I'm studying now'.",
+    "examples": [
+     "What are you doing? — I'm cooking.",
+     "It's raining a lot today.",
+     "I'm waiting for the bus."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "What are you doing? — I'm cooking.",
+    "It's raining a lot today.",
+    "I'm waiting for the bus.",
+    "She's working from home this week.",
+    "Are you listening to me?"
+   ],
+   "quiz": [
+    {
+     "q": "Look! It ___.",
+     "o": [
+      "snows",
+      "is snowing",
+      "snow"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "Correta:",
+     "o": [
+      "I'm wanting coffee.",
+      "I want coffee.",
+      "I wanting coffee."
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Presente contínuo' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Present continuous'.",
+   "culture_fact": ""
+  },
+  "intermediate": {
+   "theme": "Revisão: Gerúndio x infinitivo",
+   "words": [
+    {
+     "en": "look forward to",
+     "pt": "aguardar ansiosamente",
+     "ipa": "",
+     "example": "I'm looking forward to seeing you.",
+     "example_pt": "Estou ansioso para te ver."
+    },
+    {
+     "en": "afford",
+     "pt": "ter condições de pagar",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "mind",
+     "pt": "se importar",
+     "ipa": "",
+     "example": "Would you mind closing the door?",
+     "example_pt": "Você se importaria de fechar a porta?"
+    },
+    {
+     "en": "decide",
+     "pt": "decidir",
+     "ipa": "",
+     "example": "I decided to change jobs.",
+     "example_pt": "Decidi mudar de emprego."
+    },
+    {
+     "en": "suggest",
+     "pt": "sugerir",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "I enjoy learning languages.",
+    "pt": "Eu curto aprender idiomas.",
+    "when": "Saber quando usar -ING ou TO depois de verbos."
+   },
+   "idiom": {
+    "en": "Under the weather",
+    "pt": "Indisposto",
+    "example": "I'm a bit under the weather today."
+   },
+   "grammar_tip": {
+    "title": "Gerunds vs infinitives",
+    "explanation_pt": "+ ING: enjoy, avoid, finish, mind, keep, suggest ('I enjoy reading').",
+    "examples": [
+     "I enjoy learning languages.",
+     "Would you mind closing the door?",
+     "I decided to change jobs."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "I enjoy learning languages.",
+    "Would you mind closing the door?",
+    "I decided to change jobs.",
+    "I'm looking forward to seeing you.",
+    "I used to play soccer."
+   ],
+   "quiz": [
+    {
+     "q": "I enjoy ___.",
+     "o": [
+      "to swim",
+      "swimming",
+      "swim"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "She decided ___.",
+     "o": [
+      "to leave",
+      "leaving",
+      "leave"
+     ],
+     "a": 0,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Gerúndio x infinitivo' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Gerunds vs infinitives'.",
+   "culture_fact": ""
+  },
+  "advanced": {
+   "theme": "Revisão: Sotaques e compreensão nativa",
+   "words": [
+    {
+     "en": "mate",
+     "pt": "amigo (UK/AU)",
+     "ipa": "",
+     "example": "Cheers, mate!",
+     "example_pt": "Valeu, amigo!"
+    },
+    {
+     "en": "dialect",
+     "pt": "dialeto",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "gotten",
+     "pt": "particípio de get (US)",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    },
+    {
+     "en": "accent",
+     "pt": "sotaque",
+     "ipa": "",
+     "example": "Where are you from? I can't place your accent.",
+     "example_pt": "De onde você é? Não consigo identificar seu sotaque."
+    },
+    {
+     "en": "flat",
+     "pt": "apartamento (UK)",
+     "ipa": "",
+     "example": "",
+     "example_pt": ""
+    }
+   ],
+   "phrase": {
+    "en": "Cheers, mate!",
+    "pt": "Valeu, amigo!",
+    "when": "Entender inglês americano, britânico, australiano e não nativo."
+   },
+   "idiom": {
+    "en": "Let's call it a day",
+    "pt": "Vamos encerrar por hoje",
+    "example": "We've worked enough. Let's call it a day."
+   },
+   "grammar_tip": {
+    "title": "Accents & native listening",
+    "explanation_pt": "Americano: R pronunciado, flap T. Britânico (RP): R mudo no final, T claro.",
+    "examples": [
+     "Cheers, mate!",
+     "I'm in the queue.",
+     "Let's take the lift."
+    ]
+   },
+   "story": {
+    "title": "",
+    "text": "",
+    "translation_pt": ""
+   },
+   "dictation": [
+    "Cheers, mate!",
+    "I'm in the queue.",
+    "Let's take the lift.",
+    "It's, like, really far, y'know?",
+    "Where are you from? I can't place your accent."
+   ],
+   "quiz": [
+    {
+     "q": "'Lift' no Reino Unido =",
+     "o": [
+      "carona",
+      "elevador",
+      "levantar peso"
+     ],
+     "a": 1,
+     "explain": ""
+    },
+    {
+     "q": "No inglês britânico padrão, o R final em 'car':",
+     "o": [
+      "é pronunciado forte",
+      "geralmente não é pronunciado",
+      "vira L"
+     ],
+     "a": 1,
+     "explain": ""
+    }
+   ],
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Sotaques e compreensão nativa' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Accents & native listening'.",
+   "culture_fact": ""
+  }
+ }
+}

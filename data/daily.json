@@ -1,63 +1,63 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "source": "bank",
  "levels": {
   "basic": {
-   "theme": "Revisão: Can / can't: habilidades e pedidos",
+   "theme": "Revisão: Presente contínuo",
    "words": [
     {
-     "en": "close",
-     "pt": "fechar",
+     "en": "look for",
+     "pt": "procurar",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "sing",
-     "pt": "cantar",
+     "en": "rain",
+     "pt": "chover",
+     "ipa": "",
+     "example": "It's raining a lot today.",
+     "example_pt": "Está chovendo muito hoje."
+    },
+    {
+     "en": "wait",
+     "pt": "esperar",
+     "ipa": "",
+     "example": "I'm waiting for the bus.",
+     "example_pt": "Estou esperando o ônibus."
+    },
+    {
+     "en": "now",
+     "pt": "agora",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "speak",
-     "pt": "falar",
-     "ipa": "",
-     "example": "I can speak a little English.",
-     "example_pt": "Eu falo um pouco de inglês."
-    },
-    {
-     "en": "swim",
-     "pt": "nadar",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
-    },
-    {
-     "en": "dance",
-     "pt": "dançar",
+     "en": "right now",
+     "pt": "neste momento",
      "ipa": "",
      "example": "",
      "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "I can speak a little English.",
-    "pt": "Eu falo um pouco de inglês.",
-    "when": "Falar de habilidades, permissões e fazer pedidos."
+    "en": "What are you doing? — I'm cooking.",
+    "pt": "O que você está fazendo? — Cozinhando.",
+    "when": "Falar do que está acontecendo agora e planos próximos."
    },
    "idiom": {
-    "en": "It's up to you",
-    "pt": "Você que sabe / depende de você",
-    "example": "Pizza or sushi? It's up to you."
+    "en": "Better late than never",
+    "pt": "Antes tarde do que nunca",
+    "example": "You started English at 40? Better late than never!"
    },
    "grammar_tip": {
-    "title": "Can & can't",
-    "explanation_pt": "CAN + verbo base, igual para todas as pessoas: 'She can swim'.",
+    "title": "Present continuous",
+    "explanation_pt": "am/is/are + verbo-ING: 'I'm studying now'.",
     "examples": [
-     "I can speak a little English.",
-     "Can you help me, please?",
-     "She can't drive."
+     "What are you doing? — I'm cooking.",
+     "It's raining a lot today.",
+     "I'm waiting for the bus."
     ]
    },
    "story": {
@@ -66,94 +66,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "I can speak a little English.",
-    "Can you help me, please?",
-    "She can't drive.",
-    "Could you open the window?",
-    "Can I sit here?"
+    "What are you doing? — I'm cooking.",
+    "It's raining a lot today.",
+    "I'm waiting for the bus.",
+    "She's working from home this week.",
+    "Are you listening to me?"
    ],
    "quiz": [
     {
-     "q": "He ___ play the guitar.",
+     "q": "Look! It ___.",
      "o": [
-      "cans",
-      "can",
-      "can to"
+      "snows",
+      "is snowing",
+      "snow"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "Pedido mais educado:",
+     "q": "Correta:",
      "o": [
-      "Can you…?",
-      "Could you…?",
-      "You help?"
+      "I'm wanting coffee.",
+      "I want coffee.",
+      "I wanting coffee."
      ],
      "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Can / can't: habilidades e pedidos' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Can & can't'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Presente contínuo' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Present continuous'.",
    "culture_fact": ""
   },
   "intermediate": {
-   "theme": "Revisão: Contar histórias: past continuous",
+   "theme": "Revisão: Gerúndio x infinitivo",
    "words": [
     {
-     "en": "then",
-     "pt": "então",
+     "en": "look forward to",
+     "pt": "aguardar ansiosamente",
+     "ipa": "",
+     "example": "I'm looking forward to seeing you.",
+     "example_pt": "Estou ansioso para te ver."
+    },
+    {
+     "en": "afford",
+     "pt": "ter condições de pagar",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "scared",
-     "pt": "assustado",
+     "en": "mind",
+     "pt": "se importar",
+     "ipa": "",
+     "example": "Would you mind closing the door?",
+     "example_pt": "Você se importaria de fechar a porta?"
+    },
+    {
+     "en": "decide",
+     "pt": "decidir",
+     "ipa": "",
+     "example": "I decided to change jobs.",
+     "example_pt": "Decidi mudar de emprego."
+    },
+    {
+     "en": "suggest",
+     "pt": "sugerir",
      "ipa": "",
      "example": "",
      "example_pt": ""
-    },
-    {
-     "en": "accident",
-     "pt": "acidente",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
-    },
-    {
-     "en": "surprised",
-     "pt": "surpreso",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
-    },
-    {
-     "en": "when",
-     "pt": "quando",
-     "ipa": "",
-     "example": "I was walking home when it started to rain.",
-     "example_pt": "Eu estava voltando para casa quando começou a chover."
     }
    ],
    "phrase": {
-    "en": "I was walking home when it started to rain.",
-    "pt": "Eu estava voltando para casa quando começou a chover.",
-    "when": "Narrar histórias com cenário e interrupções."
+    "en": "I enjoy learning languages.",
+    "pt": "Eu curto aprender idiomas.",
+    "when": "Saber quando usar -ING ou TO depois de verbos."
    },
    "idiom": {
-    "en": "Easier said than done",
-    "pt": "Falar é fácil",
-    "example": "Wake up at 5 am every day? Easier said than done."
+    "en": "Under the weather",
+    "pt": "Indisposto",
+    "example": "I'm a bit under the weather today."
    },
    "grammar_tip": {
-    "title": "Storytelling: past continuous",
-    "explanation_pt": "was/were + ING = ação em andamento no passado: 'I was sleeping'.",
+    "title": "Gerunds vs infinitives",
+    "explanation_pt": "+ ING: enjoy, avoid, finish, mind, keep, suggest ('I enjoy reading').",
     "examples": [
-     "I was walking home when it started to rain.",
-     "While she was sleeping, someone called.",
-     "Suddenly, the lights went out."
+     "I enjoy learning languages.",
+     "Would you mind closing the door?",
+     "I decided to change jobs."
     ]
    },
    "story": {
@@ -162,94 +162,94 @@
     "translation_pt": ""
    },
    "dictation": [
-    "I was walking home when it started to rain.",
-    "While she was sleeping, someone called.",
-    "Suddenly, the lights went out.",
-    "What were you doing at 10 pm?",
-    "In the end, everything worked out."
+    "I enjoy learning languages.",
+    "Would you mind closing the door?",
+    "I decided to change jobs.",
+    "I'm looking forward to seeing you.",
+    "I used to play soccer."
    ],
    "quiz": [
     {
-     "q": "I ___ TV when you called.",
+     "q": "I enjoy ___.",
      "o": [
-      "watched",
-      "was watching",
-      "am watching"
+      "to swim",
+      "swimming",
+      "swim"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "'De repente' =",
+     "q": "She decided ___.",
      "o": [
-      "suddenly",
-      "slowly",
-      "already"
+      "to leave",
+      "leaving",
+      "leave"
      ],
      "a": 0,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Contar histórias: past continuous' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Storytelling: past continuous'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Gerúndio x infinitivo' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Gerunds vs infinitives'.",
    "culture_fact": ""
   },
   "advanced": {
-   "theme": "Revisão: Inversão, ênfase e estilo",
+   "theme": "Revisão: Sotaques e compreensão nativa",
    "words": [
     {
-     "en": "it was … who",
-     "pt": "foi … quem",
+     "en": "mate",
+     "pt": "amigo (UK/AU)",
      "ipa": "",
-     "example": "Not only is it cheap, but it's also fast.",
-     "example_pt": "Não só é barato, como também é rápido."
+     "example": "Cheers, mate!",
+     "example_pt": "Valeu, amigo!"
     },
     {
-     "en": "rarely",
-     "pt": "raramente",
-     "ipa": "",
-     "example": "",
-     "example_pt": ""
-    },
-    {
-     "en": "by no means",
-     "pt": "de forma alguma",
+     "en": "dialect",
+     "pt": "dialeto",
      "ipa": "",
      "example": "",
      "example_pt": ""
     },
     {
-     "en": "what I mean is",
-     "pt": "o que quero dizer é",
+     "en": "gotten",
+     "pt": "particípio de get (US)",
      "ipa": "",
-     "example": "What I really need is a vacation.",
-     "example_pt": "O que eu realmente preciso é de férias."
+     "example": "",
+     "example_pt": ""
     },
     {
-     "en": "indeed",
-     "pt": "de fato",
+     "en": "accent",
+     "pt": "sotaque",
+     "ipa": "",
+     "example": "Where are you from? I can't place your accent.",
+     "example_pt": "De onde você é? Não consigo identificar seu sotaque."
+    },
+    {
+     "en": "flat",
+     "pt": "apartamento (UK)",
      "ipa": "",
      "example": "",
      "example_pt": ""
     }
    ],
    "phrase": {
-    "en": "Never have I seen such a beautiful place.",
-    "pt": "Nunca vi um lugar tão bonito.",
-    "when": "Usar estruturas avançadas para dar ênfase e variar o estilo."
+    "en": "Cheers, mate!",
+    "pt": "Valeu, amigo!",
+    "when": "Entender inglês americano, britânico, australiano e não nativo."
    },
    "idiom": {
-    "en": "Piece of cake",
-    "pt": "Moleza",
-    "example": "The test was a piece of cake."
+    "en": "Let's call it a day",
+    "pt": "Vamos encerrar por hoje",
+    "example": "We've worked enough. Let's call it a day."
    },
    "grammar_tip": {
-    "title": "Inversion, emphasis & style",
-    "explanation_pt": "Inversão negativa: 'Never have I seen…', 'Not only… but also…', 'Rarely do we…'.",
+    "title": "Accents & native listening",
+    "explanation_pt": "Americano: R pronunciado, flap T. Britânico (RP): R mudo no final, T claro.",
     "examples": [
-     "Never have I seen such a beautiful place.",
-     "Not only is it cheap, but it's also fast.",
-     "What I really need is a vacation."
+     "Cheers, mate!",
+     "I'm in the queue.",
+     "Let's take the lift."
     ]
    },
    "story": {
@@ -258,36 +258,36 @@
     "translation_pt": ""
    },
    "dictation": [
-    "Never have I seen such a beautiful place.",
-    "Not only is it cheap, but it's also fast.",
-    "What I really need is a vacation.",
-    "It was my mother who taught me to cook.",
-    "I do appreciate your help."
+    "Cheers, mate!",
+    "I'm in the queue.",
+    "Let's take the lift.",
+    "It's, like, really far, y'know?",
+    "Where are you from? I can't place your accent."
    ],
    "quiz": [
     {
-     "q": "Never ___ such a mess.",
+     "q": "'Lift' no Reino Unido =",
      "o": [
-      "I have seen",
-      "have I seen",
-      "I saw"
+      "carona",
+      "elevador",
+      "levantar peso"
      ],
      "a": 1,
      "explain": ""
     },
     {
-     "q": "'Foi ela quem ligou' =",
+     "q": "No inglês britânico padrão, o R final em 'car':",
      "o": [
-      "It was her who called.",
-      "Was she called.",
-      "She was who called."
+      "é pronunciado forte",
+      "geralmente não é pronunciado",
+      "vira L"
      ],
-     "a": 0,
+     "a": 1,
      "explain": ""
     }
    ],
-   "speaking_challenge": "Fale 1 minuto sobre o tema 'Inversão, ênfase e estilo' usando as palavras do dia.",
-   "writing_prompt": "Escreva 5 frases sobre 'Inversion, emphasis & style'.",
+   "speaking_challenge": "Fale 1 minuto sobre o tema 'Sotaques e compreensão nativa' usando as palavras do dia.",
+   "writing_prompt": "Escreva 5 frases sobre 'Accents & native listening'.",
    "culture_fact": ""
   }
  }
